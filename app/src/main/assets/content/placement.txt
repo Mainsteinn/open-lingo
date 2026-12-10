@@ -1,0 +1,48 @@
+A1 | My sister ___ a nurse. | is | are | am | be
+A1 | ___ you like chocolate? | Do | Does | Are | Is
+A1 | There ___ two books on the desk. | are | is | am | be
+A1 | He ___ to work every day. | goes | go | going | is go
+A1 | This is ___ umbrella. | an | a | the | some
+A1 | I can't find ___ keys. (benim) | my | me | I | mine
+A1 | The opposite of "cold" is ___. | hot | small | new | slow
+A1 | We have lunch ___ one o'clock. | at | in | on | by
+A2 | I ___ to Paris last year. | went | go | have go | going
+A2 | She ___ TV when I arrived. | was watching | watched | watches | is watching
+A2 | This is the ___ restaurant in town. | best | better | goodest | most good
+A2 | How ___ water do you drink? | much | many | lot | few
+A2 | You ___ smoke in the hospital. | mustn't | don't have to | needn't | aren't
+A2 | I'm ___ to visit my grandparents next week. | going | will | go | gone
+A2 | Have you ever ___ sushi? | eaten | ate | eat | eating
+A2 | I enjoy ___ in the park. | walking | to walk | walk | walked
+B1 | If it rains, we ___ at home. | will stay | would stay | stayed | stay will
+B1 | I've lived here ___ 2015. | since | for | from | ago
+B1 | The book ___ by a famous author. | was written | wrote | is writing | has write
+B1 | The man ___ car was stolen called the police. | whose | who | which | that's
+B1 | I ___ play tennis, but now I don't. | used to | use to | was used | am used to
+B1 | She told me that she ___ tired. | was | is | be | has
+B1 | He must ___ very tired after the race. | be | to be | being | been
+B1 | I'm not tall ___ to reach it. | enough | too | very | so
+B2 | If I ___ you, I would accept the offer. | were | am | will be | have been
+B2 | By the time we arrived, the film ___. | had started | started | has started | starts
+B2 | I wish I ___ more time to travel. | had | have | would have | will have
+B2 | ___ the bad weather, the flight left on time. | Despite | Although | However | Because
+B2 | She asked me where ___. | I lived | did I live | I do live | do I live
+B2 | You ___ told me earlier! Now it's too late. | should have | must have | could | would
+B2 | I need to have my car ___. | repaired | repair | repairing | to repair
+B2 | Remember ___ the lights when you leave. | to turn off | turning off | turn off | turned off
+C1 | Never ___ such an amazing performance. | have I seen | I have seen | I saw | saw I
+C1 | ___ I need is a long holiday. | What | That | Which | It
+C1 | If I had taken that job, I ___ rich now. | would be | would have been | will be | had been
+C1 | ___ the report, she sent it to her boss. | Having finished | Finished | To finish | Have finished
+C1 | It's essential that he ___ on time. | be | is | will be | was
+C1 | The results appear ___ the theory. | to support | supporting | support | supported
+C1 | "Hit the nail on the head" means ___. | to be exactly right | to work hard | to be violent | to fail
+C1 | The medicine helped to ___ the pain. | alleviate | exacerbate | undermine | foster
+C2 | ___ you need any assistance, please contact us. | Should | Would | Had | Were
+C2 | The evidence was weak; ___, he was convicted. | nevertheless | moreover | namely | hence
+C2 | ___ as it may, we must find a solution. | Be that | Be it | That be | Being
+C2 | Fame is often ___, lasting only a short time. | ephemeral | ubiquitous | meticulous | candid
+C2 | The witness ___ his story, so the police believed him. | corroborated | obfuscated | relinquished | circumvented
+C2 | A "blessing in disguise" is ___. | something bad that turns out to be good | a hidden gift | a secret | a lucky charm
+C2 | The formal equivalent of "put off" is ___. | postpone | delay off | set aside | hold on
+C2 | There is no evidence ___. | whatsoever | at all whatever | anyhow | however

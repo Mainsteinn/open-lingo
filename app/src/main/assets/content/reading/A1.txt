@@ -1,0 +1,29 @@
+## a1-r1 | My Family | Ailem
+My name is Elif. I am twelve years old and I live in Bursa. I have a small family.
+My father's name is Murat. He is a doctor and he works in a big hospital. My mother's name is Zeynep. She is a teacher.
+I have one brother. His name is Can. He is eight. He likes football and computer games. We also have a cat. Her name is Pamuk because she is white.
+On Sundays, we have breakfast together. My mother makes eggs and my father makes tea. I love Sundays!
+? How old is Elif? | twelve | eight | ten | twenty
+? What is her father's job? | doctor | teacher | student | driver
+? Why is the cat's name Pamuk? | She is white. | She is small. | She is old. | She likes milk.
+? What does Can like? | football and computer games | music | books | tea
+
+## a1-r2 | A Day in the City | Şehirde bir gün
+Today is Saturday. Tom and Anna are in London. It is a sunny day.
+In the morning, they go to a big park. There are many people and dogs in the park. Then they have lunch in a small cafe. Tom eats a sandwich and Anna eats a salad. They drink orange juice.
+In the afternoon, they go to a museum. The museum is free. They see old pictures and they buy a book in the museum shop.
+In the evening, they take a bus to their hotel. They are tired but happy.
+? What day is it? | Saturday | Sunday | Monday | Friday
+? What does Anna eat? | a salad | a sandwich | a pizza | fish
+? How much is the museum? | It is free. | ten pounds | five pounds | It is expensive.
+? How do they go to the hotel? | by bus | by taxi | on foot | by train
+
+## a1-r3 | My House | Evim
+I live in a flat in Izmir. It is on the fourth floor. There are three rooms, a kitchen and a bathroom.
+My room is small, but I like it. There is a bed, a desk and a chair. There are many books on the desk. My window is big and I can see the sea.
+The kitchen is my favourite room. It is yellow and very bright. We eat dinner there every evening.
+There isn't a garden, but there is a small balcony with flowers.
+? Where is the flat? | Izmir | Istanbul | Ankara | Bursa
+? How many rooms are there? | three | two | four | five
+? What can the writer see from the window? | the sea | a park | a garden | the street
+? What colour is the kitchen? | yellow | white | blue | green

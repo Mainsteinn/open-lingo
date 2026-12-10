@@ -1,0 +1,106 @@
+## b1-pp-vs-past | Present Perfect vs Past Simple | Yakın geçmiş mi, geçmiş zaman mı?
+Zaman belirtilmişse (yesterday, last year, in 2010, ago) Past Simple kullanılır. Zaman önemli değilse ya da etkisi şimdide sürüyorsa Present Perfect kullanılır.
+> I have lost my phone. (Şu an yok) = Telefonumu kaybettim.
+> I lost my phone last week. = Geçen hafta telefonumu kaybettim.
+for (süre) ve since (başlangıç noktası) ile süregelen durumlar anlatılır.
+> I have lived here for ten years. = On yıldır burada yaşıyorum.
+> She has worked here since 2018. = 2018'den beri burada çalışıyor.
+? I ___ him yesterday. | saw | have seen | see | had see
+? She ___ in this company since 2015. | has worked | worked | works | is working
+? We have known each other ___ ten years. | for | since | ago | during
+? ___ you ever been to Spain? | Have | Did | Were | Do
+? They got married three years ___. | ago | since | for | before
+? I ___ my homework. Can I go out now? | have finished | finished yesterday | finish | had finish
+
+## b1-past-continuous | Past Continuous | Geçmişte süren eylem
+was / were + fiil-ing. Geçmişte belli bir anda devam eden olayı anlatır. Genellikle "when" ile kısa bir olayın araya girmesi anlatılır.
+> I was watching TV when the phone rang. = Telefon çaldığında televizyon izliyordum.
+> What were you doing at 8 pm? = Akşam 8'de ne yapıyordun?
+while: iki uzun eylem aynı anda.
+> While I was cooking, he was cleaning. = Ben yemek yaparken o temizlik yapıyordu.
+? I ___ when you called. | was sleeping | slept | am sleeping | sleep
+? While she ___ , she saw an accident. | was driving | drove | drives | is driving
+? What ___ you doing at ten last night? | were | was | did | are
+? It ___ when we left the house. | was raining | rained | rains | is raining
+? He fell while he ___ the stairs. | was climbing | climbed | climbs | was climb
+
+## b1-first-conditional | Zero and first conditional | 0. ve 1. tip koşul
+Zero conditional genel gerçekler içindir: If + present, present.
+> If you heat ice, it melts. = Buzu ısıtırsan erir.
+First conditional gerçek, olası gelecek durumlar içindir: If + present simple, will + fiil.
+> If it rains, we will stay at home. = Yağmur yağarsa evde kalacağız.
+- if cümlesinde "will" kullanılmaz: If it rains (If it will rain değil)
+- unless = if not
+> Unless you hurry, you will miss the bus. = Acele etmezsen otobüsü kaçıracaksın.
+? If you ___ hard, you will pass. | study | will study | studied | studying
+? If it ___ tomorrow, we'll go to the beach. | is sunny | will be sunny | was sunny | sunny
+? If you mix red and white, you ___ pink. | get | will got | got | getting
+? I ___ you if I need help. | will call | call | called | am call
+? ___ you leave now, you'll be late. | Unless | If not | Without | Except
+
+## b1-passive-intro | The passive (present and past) | Edilgen yapı (giriş)
+Eylemi kimin yaptığı önemli değilse ya da bilinmiyorsa edilgen kullanılır: be + V3.
+> English is spoken all over the world. = İngilizce tüm dünyada konuşulur.
+> The bridge was built in 1973. = Köprü 1973'te inşa edildi.
+Eylemi yapan "by" ile belirtilebilir.
+> The book was written by Orhan Pamuk. = Kitap Orhan Pamuk tarafından yazıldı.
+? Rice ___ in many countries. | is grown | grows | is grow | grown
+? The letter ___ yesterday. | was sent | is sent | sent | was send
+? This house was built ___ my grandfather. | by | from | with | of
+? These cars ___ in Germany. | are made | make | are making | made
+? The thief ___ by the police last night. | was caught | caught | is caught | was catch
+
+## b1-relative | Relative clauses | İlgi cümleleri (who, which, that, where)
+Bir ismi tanımlamak için kullanılır. who insanlar, which nesneler, where yerler için; that hem insan hem nesne için kullanılabilir.
+> The man who lives next door is a pilot. = Yan evde oturan adam pilot.
+> This is the book which I told you about. = Bu sana bahsettiğim kitap.
+> That's the restaurant where we met. = Orası tanıştığımız restoran.
+whose sahiplik bildirir.
+> She's the girl whose father is a famous actor. = Babası ünlü bir oyuncu olan kız o.
+? The woman ___ works here is my aunt. | who | which | where | whose
+? This is the town ___ I was born. | where | which | who | that
+? I lost the watch ___ you gave me. | that | who | where | whose
+? He's the student ___ bike was stolen. | whose | who | which | who's
+? The film ___ we watched was great. | which | who | where | whom
+
+## b1-used-to | Used to | Eskiden yapardım
+Geçmişteki alışkanlıklar ve artık olmayan durumlar için used to + fiil kullanılır.
+> I used to play football every day. = Eskiden her gün futbol oynardım.
+> There used to be a cinema here. = Eskiden burada bir sinema vardı.
+Olumsuz ve soru: didn't use to / Did you use to...?
+- be used to + -ing = alışkın olmak: I'm used to getting up early.
+? I ___ live in a small village. | used to | use to | am used to | used
+? Did you ___ have long hair? | use to | used to | using to | uses to
+? She is used to ___ in the city now. | living | live | lived | lives
+? We ___ to like vegetables, but now we do. | didn't use | don't use | didn't used | not used
+
+## b1-modals-deduction | Modals of possibility | Olasılık bildiren yardımcı fiiller
+must (kesin olmalı), might / may / could (olabilir), can't (olamaz).
+> She must be tired. She worked all day. = Yorgun olmalı, bütün gün çalıştı.
+> He might be at home. = Evde olabilir.
+> That can't be true! = Bu doğru olamaz!
+? He's been running for an hour. He ___ be exhausted. | must | can't | might not | mustn't
+? I'm not sure. She ___ come to the party. | might | must | can't | mustn't
+? That ___ be Ali. He's in Germany this week. | can't | must | might | should
+? Take an umbrella. It ___ rain later. | may | must | can't | mustn't
+
+## b1-reported-intro | Reported speech (intro) | Dolaylı anlatım (giriş)
+Birinin sözünü aktarırken zaman genellikle bir derece geriye kayar.
+> "I am tired." → She said (that) she was tired. = Yorgun olduğunu söyledi.
+> "I will call you." → He said he would call me. = Beni arayacağını söyledi.
+- say something / tell someone something
+> She told me she was busy. = Bana meşgul olduğunu söyledi.
+? "I like pizza." → He said he ___ pizza. | liked | likes | like | has liked
+? She ___ me that she was leaving. | told | said | says | talked
+? "We will help." → They said they ___ help. | would | will | can | did
+? He ___ that he was hungry. | said | told | told me to | spoke
+
+## b1-quantifiers | Too / enough | Fazla ve yeterli
+too + sıfat: gereğinden fazla. sıfat + enough: yeterince. enough + isim.
+> This coffee is too hot to drink. = Bu kahve içilemeyecek kadar sıcak.
+> He isn't old enough to drive. = Araba sürecek yaşta değil.
+> We don't have enough time. = Yeterince zamanımız yok.
+? The box is ___ heavy to carry. | too | enough | very much | so much
+? She isn't tall ___ to reach the shelf. | enough | too | very | so
+? Have we got ___ chairs for everyone? | enough | too | too many enough | very
+? It's ___ cold to swim today. | too | enough | so much | many

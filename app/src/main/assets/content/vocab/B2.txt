@@ -1,0 +1,86 @@
+# İş dünyası ve ekonomi
+budget | bütçe | We need to cut the budget.
+profit | kâr | The company made a huge profit.
+loss | zarar, kayıp | They reported a loss this year.
+invest | yatırım yapmak | He invested in property.
+negotiate | müzakere etmek | We negotiated a better price.
+competitor | rakip | Our main competitor lowered its prices.
+launch | piyasaya sürmek | They will launch the product in May.
+revenue | gelir, hasılat | Revenue grew by ten percent.
+efficient | verimli | The new system is more efficient.
+outsource | dış kaynak kullanmak | Many firms outsource customer service.
+consumer | tüketici | Consumers want cheaper products.
+recession | durgunluk | The country is in a recession.
+inflation | enflasyon | Inflation reached record levels.
+# Toplum ve sorunlar
+poverty | yoksulluk | Millions of people live in poverty.
+unemployment | işsizlik | Unemployment has fallen.
+inequality | eşitsizlik | Income inequality is growing.
+crime | suç | Crime rates are rising in the city.
+government | hükümet | The government announced new taxes.
+policy | politika | The new policy has been criticised.
+vote | oy vermek | Who did you vote for?
+rights | haklar | Everyone has the right to education.
+issue | mesele, sorun | This is a complex issue.
+community | topluluk | The local community helped the victims.
+volunteer | gönüllü | She volunteers at an animal shelter.
+homeless | evsiz | They give food to homeless people.
+# Bilim ve sağlık
+evidence | kanıt | There is no evidence for that claim.
+experiment | deney | The experiment was a success.
+discover | keşfetmek | Scientists discovered a new species.
+theory | kuram | Darwin's theory of evolution changed science.
+treatment | tedavi | The treatment was very effective.
+disease | hastalık | Heart disease is common.
+symptom | belirti | Fever is a common symptom of flu.
+cure | tedavi etmek, çare | There is no cure for the common cold.
+prevent | önlemek | Exercise helps prevent illness.
+diet | beslenme düzeni | A balanced diet is essential.
+survey | anket | A recent survey shows that people sleep less.
+# Duygular ve davranış
+anxious | kaygılı | I feel anxious before exams.
+confident | kendinden emin | She is a confident speaker.
+embarrassed | utanmış | I was embarrassed by my mistake.
+frustrated | hayal kırıklığına uğramış, bıkkın | He felt frustrated with the slow progress.
+grateful | minnettar | I am grateful for your support.
+jealous | kıskanç | He was jealous of his brother's success.
+reliable | güvenilir | We need a reliable car.
+stubborn | inatçı | My grandfather is very stubborn.
+sensitive | hassas | She is sensitive to criticism.
+determined | kararlı | She is determined to succeed.
+patient | sabırlı | Teachers need to be patient.
+# Fiil öbekleri
+carry out | gerçekleştirmek | They carried out a survey.
+come up with | (fikir) bulmak | She came up with a great idea.
+deal with | ilgilenmek, başa çıkmak | I'll deal with the problem tomorrow.
+figure out | çözmek, anlamak | I can't figure out how this works.
+give up | vazgeçmek, bırakmak | Never give up on your dreams.
+look forward to | dört gözle beklemek | I'm looking forward to the holiday.
+put off | ertelemek | Don't put off your homework.
+run out of | tükenmek | We've run out of milk.
+turn down | reddetmek | She turned down the job offer.
+set up | kurmak | He set up his own company.
+point out | belirtmek | She pointed out a mistake in the report.
+take over | devralmak | A bigger company took over the firm.
+# Medya ve kültür
+audience | izleyici | The audience loved the show.
+review | eleştiri, inceleme | The film got excellent reviews.
+headline | manşet | The story made the headlines.
+broadcast | yayınlamak | The match was broadcast live.
+influence | etkilemek, etki | Social media influences young people.
+celebrity | ünlü | Celebrities often avoid journalists.
+privacy | mahremiyet | We must respect people's privacy.
+bias | önyargı, taraflılık | The article shows a clear bias.
+reliable source | güvenilir kaynak | Always check for a reliable source.
+exhibition | sergi | We visited an art exhibition.
+# Bağlaçlar ve geçişler
+although | -e rağmen | Although it was raining, we went out.
+however | ancak | It's cheap; however, the quality is poor.
+therefore | bu nedenle | He was ill; therefore, he stayed home.
+despite | -e rağmen | Despite the rain, the match continued.
+whereas | oysa | I like summer, whereas my wife prefers winter.
+unless | -medikçe | You won't pass unless you study.
+as long as | -diği sürece | You can go as long as you come back early.
+in addition | ek olarak | In addition, the hotel has a pool.
+on the other hand | öte yandan | On the other hand, it's very expensive.
+eventually | sonunda | We eventually found the hotel.

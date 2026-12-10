@@ -1,0 +1,62 @@
+## c2-advanced-inversion | Conditional inversion | Koşul cümlelerinde devrik yapı
+Resmi dilde "if" düşürülüp yardımcı fiil başa alınabilir.
+> Had I known, I would have helped. = Bilseydim yardım ederdim.
+> Were she to resign, the company would collapse. = İstifa edecek olsa şirket çöker.
+> Should you need anything, please call. = Bir şeye ihtiyacınız olursa lütfen arayın.
+? ___ I known about the problem, I would have acted. | Had | If | Were | Should
+? ___ you require further information, do not hesitate to contact us. | Should | Had | Were | Would
+? ___ he to win the election, taxes would rise. | Were | Was | Had | Should
+? Had we left earlier, we ___ the traffic. | would have avoided | would avoid | had avoided | avoided
+
+## c2-nominalisation | Nominalisation | İsimleştirme
+Akademik ve resmi metinlerde fiiller isimlere dönüştürülerek daha yoğun ve nesnel bir anlatım sağlanır.
+> The government decided to... → The government's decision to... = Hükümetin ... kararı
+> Prices increased rapidly. → There was a rapid increase in prices. = Fiyatlarda hızlı bir artış oldu.
+? They analysed the data carefully. → A careful ___ of the data was carried out. | analysis | analyse | analysing | analyst
+? The population grew. → The ___ of the population... | growth | grow | grown | growing
+? People failed to act. → The ___ to act was criticised. | failure | fail | failing | failed
+
+## c2-discourse | Discourse markers in formal writing | Resmi yazıda söylem belirleyicileri
+Metni akıcı ve mantıklı hale getiren bağlayıcılar.
+- Ekleme: moreover, furthermore, what is more
+- Karşıtlık: nevertheless, nonetheless, conversely
+- Sonuç: consequently, hence, thus
+- Örnekleme: namely, that is to say
+> The plan was expensive; nevertheless, it was approved. = Plan pahalıydı; yine de onaylandı.
+? The evidence was weak; ___, the jury convicted him. | nevertheless | moreover | namely | hence
+? Sales fell sharply; ___, several staff were laid off. | consequently | conversely | nonetheless | namely
+? Two countries, ___ France and Spain, objected. | namely | hence | moreover | thus
+? The hotel is cheap. ___, it's close to the beach. | Moreover | Nevertheless | Conversely | Hence
+
+## c2-emphasis | Advanced emphasis | İleri vurgu yapıları
+do / does / did vurgu için; the very, whatsoever, by far, such... that, so... that.
+> I did tell you! = Sana gerçekten söyledim!
+> He has no money whatsoever. = Hiç ama hiç parası yok.
+> It was such a good film that I saw it twice. = O kadar güzel bir filmdi ki iki kez izledim.
+> This is by far the best option. = Bu açık ara en iyi seçenek.
+? I ___ lock the door, I'm sure of it! | did | do | was | had
+? There is no evidence ___. | whatsoever | at all whatsoever | anyway | however
+? It was ___ a cold day that we stayed in. | such | so | very | too
+? She is ___ the most talented player in the team. | by far | very | so | such
+
+## c2-idiomatic-grammar | Fixed grammatical expressions | Kalıplaşmış dilbilgisi yapıları
+- the more..., the more...: ne kadar... o kadar...
+- no matter how / what: ne kadar / ne olursa olsun
+- as it were: tabiri caizse
+- be that as it may: her ne olursa olsun, öyle bile olsa
+> The more you practise, the better you get. = Ne kadar çok pratik yaparsan o kadar iyi olursun.
+> No matter how hard I try, I can't remember. = Ne kadar uğraşsam da hatırlayamıyorum.
+? The ___ you read, the more you learn. | more | most | much | many
+? No matter ___ you say, I won't change my mind. | what | how | which | that
+? ___ as it may, we still need a solution. | Be that | Be it | That be | Being that
+? The sooner we leave, ___ we'll arrive. | the earlier | earlier | the earliest | more early
+
+## c2-register | Register and tone | Üslup ve resmiyet düzeyi
+Aynı anlam farklı resmiyet düzeylerinde ifade edilebilir. C2 düzeyinde bağlama uygun üslubu seçmek önemlidir.
+> Informal: Can you send me the file? / Formal: I would be grateful if you could forward the document.
+> Informal: We got a lot of complaints. / Formal: A considerable number of complaints were received.
+- Resmi yazıda phrasal verb yerine tek kelimelik fiil tercih edilir: find out → ascertain, put off → postpone.
+? Which is the most formal? | I would be grateful if you could reply at your earliest convenience. | Reply ASAP, please. | Get back to me soon. | Write back quick.
+? The formal equivalent of "put off" is ___. | postpone | delay off | set back | hold up on
+? The formal equivalent of "find out" is ___. | ascertain | look out | figure | get to know
+? The formal equivalent of "get in touch" is ___. | contact | touch base | reach | call up

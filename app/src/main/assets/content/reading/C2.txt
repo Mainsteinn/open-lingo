@@ -1,0 +1,19 @@
+## c2-r1 | On Translation | Çeviri üzerine
+There is an old Italian saying, "traduttore, traditore": translator, traitor. It captures a tension that has preoccupied writers for centuries. Every translation is, to some degree, a betrayal, for no two languages carve up the world in precisely the same way.
+Consider the Turkish word "hüzün", which Orhan Pamuk describes as a collective melancholy that permeates the city of Istanbul. English offers "sadness", "melancholy" and "nostalgia", yet none conveys its peculiar blend of loss, resignation and quiet dignity. The translator must choose between a single, inadequate equivalent and a cumbersome explanation that disrupts the rhythm of the prose.
+Literal fidelity, moreover, can be its own form of infidelity. A sentence that sounds elegant in the original may become stilted when rendered word for word. Accomplished translators therefore aim not to reproduce words but to recreate effects: the humour, the cadence, the emotional resonance of the source.
+Seen in this light, translation is less an act of betrayal than one of reinvention, an art that demands not only linguistic mastery but also a considerable degree of creative courage.
+? What does "traduttore, traditore" suggest? | Translation always involves some betrayal. | Translators are dishonest people. | Italian is untranslatable. | Translation is easy.
+? Why is "hüzün" difficult to translate? | No English word conveys its exact blend of meanings. | It is a rare word. | It has no meaning. | It is too long.
+? How can literal fidelity be a form of infidelity? | Word-for-word versions may sound stilted. | It changes the plot. | It adds new words. | It is illegal.
+? What do accomplished translators aim to recreate? | the effects of the original | every single word | the author's biography | the original grammar
+
+## c2-r2 | The Ethics of Algorithms | Algoritmaların etiği
+Algorithms increasingly shape decisions that were once the exclusive preserve of human judgement: who is granted a loan, which candidates are shortlisted for a job, even how long a defendant is sentenced. Proponents contend that automated systems are more consistent and less susceptible to prejudice than their human counterparts.
+Yet this claim rests on a precarious assumption. Algorithms learn from historical data, and if that data reflects past discrimination, the system may not merely replicate but amplify it. A recruitment tool trained on a decade of hiring decisions in a male-dominated industry, for instance, may learn to penalise applications that mention women's organisations.
+Compounding the problem is opacity. Many models are so complex that even their designers struggle to explain individual outcomes, making it remarkably difficult for those affected to challenge them. Calls for "algorithmic transparency" have consequently grown louder, with some jurisdictions now requiring that significant automated decisions be explainable and subject to human review.
+The question, ultimately, is not whether machines should assist human judgement, but how to ensure that they do so fairly and accountably.
+? What do proponents claim about algorithms? | They are more consistent and less prejudiced. | They are cheaper than humans. | They never make mistakes. | They replace all judges.
+? Why might an algorithm amplify discrimination? | It learns from biased historical data. | It is programmed to discriminate. | It is too simple. | It ignores data.
+? What does "opacity" refer to in the text? | Decisions are hard to explain. | Screens are dark. | Data is deleted. | Systems are slow.
+? According to the last paragraph, what is the real question? | how to ensure machines assist fairly | whether to ban algorithms | how to make computers faster | who invented algorithms

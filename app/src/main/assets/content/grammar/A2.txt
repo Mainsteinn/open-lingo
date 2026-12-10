@@ -1,0 +1,122 @@
+## a2-past-simple | Past Simple | Geçmiş zaman (-di)
+Geçmişte başlayıp bitmiş olaylar için kullanılır. Düzenli fiiller -ed alır.
+> I worked yesterday. = Dün çalıştım.
+Düzensiz fiillerin geçmiş halleri ezberlenir: go → went, see → saw, eat → ate, buy → bought.
+> We went to Izmir last summer. = Geçen yaz İzmir'e gittik.
+Olumsuz ve soru "did" ile yapılır, fiil yalın kalır.
+> She didn't come. = O gelmedi.
+> Did you see the film? = Filmi gördün mü?
+? I ___ to the cinema last night. | went | go | goed | gone
+? She ___ a new dress yesterday. | bought | buyed | buy | buys
+? Did you ___ the news? | hear | heard | hears | hearing
+? We ___ watch TV last night. | didn't | don't | weren't | not
+? He ___ his homework two hours ago. | finished | finish | finishes | finishing
+? They ___ in London in 2015. | lived | live | living | lives
+
+## a2-was-were | Was / Were | Geçmişte "olmak"
+"to be" fiilinin geçmiş hali: I / he / she / it → was, you / we / they → were.
+> I was tired yesterday. = Dün yorgundum.
+> They were at home. = Onlar evdeydi.
+> Was it cold? = Hava soğuk muydu?
+? I ___ very busy last week. | was | were | am | did
+? We ___ at the party. | were | was | are | did
+? ___ she at school yesterday? | Was | Were | Did | Is
+? The films ___ boring. | were | was | is | did
+
+## a2-present-continuous | Present Continuous | Şimdiki zaman (-yor)
+Şu anda olan ya da geçici durumlar için am / is / are + fiil-ing kullanılır.
+> I am reading a book now. = Şu an bir kitap okuyorum.
+> They aren't working today. = Bugün çalışmıyorlar.
+Planlanmış yakın gelecek için de kullanılır.
+> We are meeting at six tomorrow. = Yarın altıda buluşuyoruz.
+- Sevmek, bilmek, istemek gibi durum fiilleri genellikle -ing almaz: I know (I am knowing değil).
+? Listen! The baby ___. | is crying | cries | cry | crying
+? What ___ you doing? | are | do | is | does
+? She ___ a blue dress today. | is wearing | wears | wear | wearing
+? I ___ the answer. | know | am knowing | knowing | knows
+? Look, it ___ outside. | is raining | rains | rain | raining
+
+## a2-future | Will and going to | Gelecek zaman
+"going to" önceden planlanmış niyetler ve kanıta dayalı tahminler için kullanılır.
+> I'm going to visit my aunt next week. = Gelecek hafta teyzemi ziyaret edeceğim.
+> Look at those clouds. It's going to rain. = Şu bulutlara bak, yağmur yağacak.
+"will" anlık kararlar, sözler ve genel tahminler için kullanılır.
+> I'm cold. I'll close the window. = Üşüdüm, pencereyi kapatacağım.
+> I think she will win. = Bence o kazanacak.
+? The phone is ringing. I ___ answer it. | will | am going to | going | am
+? We ___ to buy a new car next month. We've saved the money. | are going | will | go | going
+? I promise I ___ tell anyone. | won't | am not going | don't | not
+? Look at the sky! It ___ rain. | is going to | will to | goes to | is
+? I think people ___ live on Mars one day. | will | are going | going to | do
+
+## a2-comparatives | Comparatives and superlatives | Karşılaştırma ve üstünlük
+Kısa sıfatlara -er / -est, uzun sıfatlara more / the most eklenir.
+> tall → taller → the tallest
+> expensive → more expensive → the most expensive
+Düzensizler: good → better → the best, bad → worse → the worst, far → further → the furthest.
+> Ankara is bigger than Bursa. = Ankara Bursa'dan daha büyük.
+> This is the best day of my life. = Bu hayatımın en güzel günü.
+? An elephant is ___ than a horse. | bigger | more big | biggest | the bigger
+? This is the ___ film I've ever seen. | worst | baddest | most bad | worse
+? Gold is ___ than silver. | more expensive | expensiver | most expensive | the expensive
+? She is the ___ girl in the class. | tallest | taller | most tall | more tall
+? My English is ___ than last year. | better | gooder | more good | best
+
+## a2-countable | Countable and uncountable nouns | Sayılabilen / sayılamayan isimler
+Sayılabilen isimlerin çoğulu olur (apples), sayılamayanların olmaz (water, money, information).
+- some: olumlu cümlede, any: olumsuz ve soru cümlesinde
+- much: sayılamayan, many: sayılabilen ile (özellikle soru ve olumsuzda)
+- a lot of: ikisiyle de
+> How much sugar do you want? = Ne kadar şeker istersin?
+> How many friends do you have? = Kaç arkadaşın var?
+? How ___ money do you have? | much | many | a few | lot
+? There aren't ___ eggs. | any | some | much | a
+? I need ___ information. | some | many | an | a few
+? How ___ people came? | many | much | lot | any
+? We have ___ of time. | a lot | many | much | lots
+
+## a2-present-perfect-intro | Present Perfect (intro) | Yakın geçmiş / deneyim
+have / has + fiilin 3. hali (V3). Geçmişte olan ama zamanı belirtilmeyen deneyimler ve şimdiye etkisi olan olaylar için kullanılır.
+> I have visited Paris. = Paris'i ziyaret ettim (hayatımda).
+> She has lost her keys. = Anahtarlarını kaybetti (şu an yok).
+ever (hiç), never (asla), just (az önce), already (çoktan), yet (henüz) sık kullanılır.
+> Have you ever eaten sushi? = Hiç suşi yedin mi?
+- Belirli geçmiş zaman (yesterday, in 2010) varsa Past Simple kullanılır.
+? Have you ever ___ to Japan? | been | went | go | was
+? She ___ just finished her work. | has | have | is | did
+? I ___ never seen snow. | have | has | am | did
+? I ___ to Rome in 2019. | went | have gone | have been | go
+? Have they arrived ___? | yet | already | ever | just
+
+## a2-adverbs-frequency | Adverbs of frequency | Sıklık zarfları
+always, usually, often, sometimes, rarely, never. Ana fiilden önce, "to be" fiilinden sonra gelir.
+> I always get up early. = Hep erken kalkarım.
+> She is never late. = O asla geç kalmaz.
+? I ___ drink coffee. I hate it. | never | always | often | usually
+? He ___ late. (to be ile) | is often | often is | often | is late often
+? We ___ go to the beach in summer. | usually | usual | use | used
+? Do you ___ eat fast food? | often | ever often | oftenly | many
+
+## a2-should | Should / Must / Have to | Tavsiye ve zorunluluk
+should tavsiye, must güçlü zorunluluk/kural, have to dış zorunluluk bildirir.
+> You should see a doctor. = Bir doktora görünmelisin.
+> You must wear a seatbelt. = Emniyet kemeri takmak zorundasın.
+> I have to work on Saturday. = Cumartesi çalışmak zorundayım.
+- don't have to = gerek yok; mustn't = yasak
+> You don't have to come. = Gelmek zorunda değilsin.
+> You mustn't smoke here. = Burada sigara içmemelisin (yasak).
+? You look tired. You ___ go to bed. | should | must to | have | shouldn't
+? You ___ park here. It's forbidden. | mustn't | don't have to | shouldn't to | not must
+? It's Sunday. I ___ get up early. | don't have to | mustn't | haven't | must
+? She ___ wear a uniform at work. | has to | have to | must to | haves to
+
+## a2-gerund-infinitive | Like + -ing, want + to | Fiil kalıpları
+Bazı fiillerden sonra -ing, bazılarından sonra to + fiil gelir.
+- like, love, enjoy, hate, finish → -ing
+- want, need, decide, hope, plan, would like → to + fiil
+> I enjoy cooking. = Yemek yapmaktan hoşlanırım.
+> I want to learn English. = İngilizce öğrenmek istiyorum.
+? I enjoy ___ books. | reading | to read | read | reads
+? She wants ___ a doctor. | to become | becoming | become | becomes
+? Have you finished ___? | eating | to eat | eat | ate
+? We decided ___ at home. | to stay | staying | stay | stayed

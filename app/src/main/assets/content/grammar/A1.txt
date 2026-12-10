@@ -1,0 +1,141 @@
+## a1-be | The verb "to be" | "Olmak" fiili (am / is / are)
+İngilizcede "-im, -sin, -dir" anlamını "to be" fiili verir. Özneye göre üç biçimi vardır.
+- I → am
+- he / she / it → is
+- you / we / they → are
+> I am a student. = Ben bir öğrenciyim.
+> She is happy. = O mutlu.
+> We are friends. = Biz arkadaşız.
+Olumsuz yapmak için fiilden sonra "not" eklenir: I am not, she is not (isn't), they are not (aren't).
+> He isn't at home. = O evde değil.
+Soru yapmak için fiil başa gelir.
+> Are you tired? = Yorgun musun?
+? She ___ a teacher. | is | am | are | be
+? I ___ from Turkey. | am | is | are | be
+? They ___ at school. | are | is | am | be
+? ___ you hungry? | Are | Is | Am | Be
+? He ___ not my brother. | is | are | am | be
+? We ___ happy today. | are | is | am | be
+
+## a1-pronouns | Subject and object pronouns | Şahıs zamirleri
+Cümlenin öznesi için özne zamirleri, fiilden sonra nesne için nesne zamirleri kullanılır.
+- I → me, you → you, he → him, she → her
+- it → it, we → us, they → them
+> She loves him. = O (kadın) onu (erkek) seviyor.
+> Call me tomorrow. = Yarın beni ara.
+> They help us. = Onlar bize yardım ediyor.
+? ___ is my sister. | She | Her | Hers | Him
+? Can you help ___? | me | I | my | mine
+? I like ___. They are nice. | them | they | their | theirs
+? ___ are students. | We | Us | Our | Ours
+? Look at ___! He is funny. | him | he | his | himself
+
+## a1-possessive | Possessive adjectives | İyelik sıfatları (my, your, his...)
+Bir şeyin kime ait olduğunu göstermek için ismin önüne iyelik sıfatı gelir.
+- my (benim), your (senin/sizin), his (onun - erkek), her (onun - kadın)
+- its (onun - nesne/hayvan), our (bizim), their (onların)
+> This is my book. = Bu benim kitabım.
+> Her name is Ayşe. = Onun adı Ayşe.
+İsimlerde 's eki kullanılır: Ali's car = Ali'nin arabası.
+> My father's car is red. = Babamın arabası kırmızı.
+? This is ___ bag. (benim) | my | me | I | mine
+? ___ name is Mehmet. (onun - erkek) | His | He | Her | Him
+? We love ___ house. | our | us | we | ours
+? The dog is eating ___ food. | its | it's | it | his
+? That is ___ car. (Ali'nin) | Ali's | Alis | Ali | of Ali
+
+## a1-articles | Articles: a / an / the | Tanımlıklar
+"a / an" tekil ve sayılabilen bir şeyden ilk kez bahsederken kullanılır. Sesli harfle başlayan kelimeden önce "an" gelir.
+> a car, a book, an apple, an hour = bir araba, bir kitap, bir elma, bir saat
+"the" belirli, bilinen şeyler için kullanılır.
+> I have a cat. The cat is black. = Bir kedim var. Kedi siyah.
+- Tek olan şeyler: the sun, the sea
+- Genel çoğullar için tanımlık gerekmez: I like dogs.
+? I have ___ umbrella. | an | a | the | -
+? She is ___ doctor. | a | an | the | -
+? Look at ___ moon! | the | a | an | -
+? I eat ___ apple every day. | an | a | the | -
+? I like ___ cats. | - | the | a | an
+
+## a1-plurals | Plural nouns | Çoğul isimler
+Çoğul genellikle -s ekiyle yapılır. -s, -sh, -ch, -x ile bitenler -es alır. Ünsüz + y ile bitenler -ies olur.
+> book → books, box → boxes, city → cities
+Düzensiz çoğullar ezberlenmelidir.
+- man → men, woman → women, child → children
+- foot → feet, tooth → teeth, person → people
+> Three children are playing. = Üç çocuk oynuyor.
+? one baby, two ___ | babies | babys | babyes | baby
+? one box, two ___ | boxes | boxs | boxies | box
+? one child, three ___ | children | childs | childrens | childes
+? one man, five ___ | men | mans | mens | manes
+? one tooth, many ___ | teeth | tooths | toothes | teeths
+
+## a1-present-simple | Present Simple | Geniş zaman
+Alışkanlıkları, rutinleri ve genel gerçekleri anlatır. he / she / it ile fiile -s eklenir.
+> I work in a bank. = Bir bankada çalışırım.
+> She drinks tea every morning. = O her sabah çay içer.
+Olumsuz: don't / doesn't + fiil. Soru: Do / Does + özne + fiil.
+> He doesn't like fish. = O balık sevmez.
+> Do you speak English? = İngilizce konuşur musun?
+- does kullanıldığında fiil -s almaz: Does she work? (works değil)
+? She ___ in Ankara. | lives | live | living | is live
+? I ___ like coffee. | don't | doesn't | not | am not
+? ___ he play football? | Does | Do | Is | Has
+? They ___ to school by bus. | go | goes | going | to go
+? My brother ___ TV every night. | watches | watch | watchs | is watch
+? Does she ___ English? | speak | speaks | speaking | spoke
+
+## a1-there-is | There is / There are | Var / Yok
+Bir yerde bir şeyin var olduğunu söylemek için kullanılır. Tekil için "there is", çoğul için "there are".
+> There is a bank near here. = Burada yakında bir banka var.
+> There are two cats in the garden. = Bahçede iki kedi var.
+Olumsuz: there isn't / there aren't. Soru: Is there...? Are there...?
+> Is there a hotel in this street? = Bu sokakta otel var mı?
+? There ___ a book on the table. | is | are | be | am
+? There ___ many people here. | are | is | be | has
+? ___ there a supermarket near here? | Is | Are | Do | Has
+? There ___ any milk in the fridge. | isn't | aren't | not | don't
+? ___ there any students in the class? | Are | Is | Do | Does
+
+## a1-can | Can / Can't | Yapabilmek
+"can" yetenek, izin ve rica bildirir. Her özne ile aynıdır ve fiil yalın kalır.
+> I can swim. = Yüzebilirim.
+> She can't drive. = O araba süremez.
+> Can you help me? = Bana yardım edebilir misin?
+- can + fiil (to yok): I can speak (I can to speak değil)
+? He can ___ the guitar. | play | plays | to play | playing
+? ___ you open the window, please? | Can | Do | Are | Does
+? I ___ swim. I never learned. | can't | can | don't can | not can
+? Can she ___ French? | speak | speaks | to speak | speaking
+? My grandmother ___ use a computer. She is very good at it. | can | can't | cans | is can
+
+## a1-imperatives | Imperatives | Emir cümleleri
+Emir, talimat ve öneriler için fiil yalın haliyle cümle başında kullanılır. Olumsuzu "Don't" ile yapılır.
+> Open the door. = Kapıyı aç.
+> Don't touch that! = Ona dokunma!
+> Please sit down. = Lütfen oturun.
+? ___ your books, please. | Open | Opens | Opening | To open
+? ___ run in the corridor! | Don't | Not | No | Doesn't
+? Please ___ quiet. | be | are | is | being
+? ___ left at the corner. | Turn | Turns | Turning | To turn
+
+## a1-prepositions | Prepositions of place and time | Yer ve zaman edatları
+Yer: in (içinde), on (üstünde), under (altında), next to (yanında), between (arasında).
+> The cat is under the table. = Kedi masanın altında.
+Zaman: at + saat, on + gün, in + ay / yıl / mevsim.
+> at 7 o'clock, on Monday, in July, in 2020, in summer
+? The keys are ___ the table. | on | in | at | under of
+? My birthday is ___ May. | in | on | at | by
+? The meeting is ___ Monday. | on | in | at | to
+? I wake up ___ seven o'clock. | at | in | on | by
+? The bank is ___ the post office and the cafe. | between | next | among | on
+? She was born ___ 1998. | in | on | at | by
+
+## a1-this-that | This, that, these, those | Bu, şu, bunlar, şunlar
+Yakındaki tek şey için this, uzaktaki tek şey için that kullanılır. Çoğulları these ve those.
+> This is my phone. = Bu benim telefonum.
+> Those shoes are expensive. = Şu ayakkabılar pahalı.
+? ___ are my friends here. | These | This | That | It
+? Look at ___ mountain over there! | that | this | these | those
+? ___ apples are very sweet. (elimdekiler) | These | This | That | Those
+? Is ___ your bag over there? | that | these | those | them

@@ -113,8 +113,8 @@ class Content(
                 val line = raw.trim()
                 if (line.isEmpty()) continue
                 when {
-                    line.startsWith("##") -> { flush(); head = headerParts(line) }
                     line.startsWith("###") -> blocks += Block.Heading(line.removePrefix("###").trim())
+                    line.startsWith("##") -> { flush(); head = headerParts(line) }
                     line.startsWith("?") -> question(line)?.let { qs += it }
                     line.startsWith(">") -> {
                         val t = line.removePrefix(">").trim()

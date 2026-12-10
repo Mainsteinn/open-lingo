@@ -1,0 +1,71 @@
+## c1-inversion | Inversion for emphasis | Vurgu için devrik yapı
+Olumsuz ya da kısıtlayıcı zarflar cümle başına geldiğinde özne ile yardımcı fiil yer değiştirir. Resmi ve vurgulu bir dildir.
+> Never have I seen such a mess. = Hiç böyle bir dağınıklık görmemiştim.
+> Not only did she win, but she also broke the record. = Sadece kazanmakla kalmadı, rekoru da kırdı.
+> Hardly had we arrived when it started to rain. = Varır varmaz yağmur başladı.
+- Rarely, Seldom, Little, Under no circumstances, Only then, No sooner... than
+? Never ___ such a beautiful view. | have I seen | I have seen | I saw | saw I
+? Not only ___ late, but he also forgot the tickets. | was he | he was | he is | did he was
+? Under no circumstances ___ open this door. | should you | you should | you must | must
+? No sooner had I sat down ___ the phone rang. | than | when | that | then
+? Little ___ know what was about to happen. | did they | they did | they knew | knew they
+
+## c1-cleft | Cleft sentences | Vurgulu (bölünmüş) cümleler
+Cümlenin bir bölümünü öne çıkarmak için It is/was ... that/who ya da What ... is/was yapıları kullanılır.
+> It was Ali who broke the window. = Camı kıran Ali'ydi.
+> What I need is a long holiday. = İhtiyacım olan uzun bir tatil.
+> All I want is some peace. = Tek istediğim biraz huzur.
+? ___ was my brother who called you. | It | That | He | What
+? ___ I don't understand is why she left. | What | That | It | Which
+? It was in 2010 ___ we first met. | that | when it | which | who
+? All I need ___ a cup of coffee. | is | are | was being | be
+
+## c1-mixed-conditionals | Mixed conditionals | Karma koşul cümleleri
+Geçmişteki bir koşulun şimdiki sonucu: If + past perfect, would + fiil.
+> If I had studied medicine, I would be a doctor now. = Tıp okusaydım şimdi doktor olurdum.
+Şimdiki bir durumun geçmişteki sonucu: If + past simple, would have + V3.
+> If I weren't so shy, I would have spoken to her. = Bu kadar utangaç olmasaydım onunla konuşurdum.
+? If I had taken the job, I ___ in London now. | would be living | would have lived | will live | lived
+? If she ___ afraid of flying, she would have come with us. | weren't | hadn't been | isn't | won't be
+? If we hadn't missed the flight, we ___ on the beach right now. | would be | would have been | were | will be
+
+## c1-participle | Participle clauses | Ortaç yan cümleleri
+Cümleyi kısaltmak için -ing (etken) ve V3 (edilgen) yan cümleleri kullanılır.
+> Walking down the street, I saw an old friend. = Sokakta yürürken eski bir arkadaşımı gördüm.
+> Built in 1890, the house is now a museum. = 1890'da inşa edilen ev şimdi müze.
+> Having finished the report, she went home. = Raporu bitirdikten sonra eve gitti.
+? ___ the door, she found a letter on the floor. | Opening | Opened | To open | Open
+? ___ in 1453, the city changed forever. | Conquered | Conquering | Having conquer | Conquer
+? ___ his homework, he went out to play. | Having finished | Finished | Have finished | Finishing to
+? The man ___ next to the window is my boss. | sitting | sat | sits | is sitting
+
+## c1-subjunctive | The subjunctive and formal structures | Dilek kipi ve resmi yapılar
+suggest, recommend, insist, demand, essential, vital gibi ifadelerden sonra fiil yalın halde kullanılır (resmi dil).
+> The doctor recommended that he stop smoking. = Doktor sigarayı bırakmasını önerdi.
+> It is essential that every student attend. = Her öğrencinin katılması zorunludur.
+It's (high) time + past simple: bir şeyin artık yapılması gerektiğini anlatır.
+> It's high time we left. = Artık gitme vakti geldi de geçiyor.
+? The manager insisted that he ___ the report again. | write | writes | wrote | will write
+? It's time you ___ a job. | got | get | will get | getting
+? It is vital that she ___ informed immediately. | be | is | was | being
+? I'd rather you ___ smoke in here. | didn't | don't | not | won't
+
+## c1-hedging | Hedging and softening | Temkinli ve yumuşak ifade
+Akademik ve profesyonel dilde kesin yargılardan kaçınmak için kullanılır.
+- seem / appear to, tend to, it could be argued that, to some extent, arguably
+> The results appear to support the theory. = Sonuçlar teoriyi destekler görünüyor.
+> It could be argued that the policy has failed. = Politikanın başarısız olduğu ileri sürülebilir.
+? The data ___ to suggest a link between the two. | seems | seem | is seeming | seemed to be
+? It ___ be argued that technology isolates people. | could | must | should to | will
+? People ___ to spend more in December. | tend | tends | are tending | tending
+
+## c1-ellipsis | Ellipsis and substitution | Eksiltme ve yerine koyma
+Tekrardan kaçınmak için so, not, do, one ve yardımcı fiiller kullanılır.
+> "Is it going to rain?" "I hope not." = Umarım yağmaz.
+> "Will she come?" "I think so." = Sanırım gelecek.
+> I don't like this shirt. Can I see the blue one? = Mavi olanı görebilir miyim?
+> She can speak French and so can I. = O Fransızca konuşabiliyor, ben de.
+? "Is he coming?" "I'm afraid ___." | not | no | don't | isn't
+? I love jazz and ___ my wife. | so does | so do | so is | neither does
+? "Are you ready?" "I think ___." | so | it | yes | that
+? I didn't like the film and ___ did my brother. | neither | so | either | nor did

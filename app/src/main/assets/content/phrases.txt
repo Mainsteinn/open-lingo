@@ -1,0 +1,92 @@
+# Tanışma ve sohbet
+Nice to meet you. | Tanıştığıma memnun oldum.
+How are you doing? | Nasılsın?
+I'm fine, thanks. And you? | İyiyim, teşekkürler. Ya sen?
+Where are you from? | Nerelisin?
+What do you do? | Ne iş yapıyorsun?
+How long have you been here? | Ne zamandır buradasın?
+Long time no see! | Uzun zamandır görüşemedik!
+Let's keep in touch. | İletişimi koparmayalım.
+See you later. | Sonra görüşürüz.
+Take care. | Kendine iyi bak.
+# Anlamadığında
+Sorry, could you repeat that? | Pardon, tekrar eder misiniz?
+Could you speak more slowly, please? | Daha yavaş konuşabilir misiniz lütfen?
+What does this word mean? | Bu kelime ne demek?
+How do you say this in English? | Bunu İngilizce nasıl söylersiniz?
+How do you spell it? | Nasıl yazılıyor?
+I don't understand. | Anlamıyorum.
+I'm not sure what you mean. | Ne demek istediğinden emin değilim.
+Could you give me an example? | Bir örnek verebilir misiniz?
+# Restoran ve kafe
+A table for two, please. | İki kişilik bir masa lütfen.
+Can I see the menu, please? | Menüyü görebilir miyim?
+I'd like the chicken, please. | Tavuğu alayım lütfen.
+What do you recommend? | Ne önerirsiniz?
+I'm allergic to nuts. | Kuruyemişe alerjim var.
+Could we have the bill, please? | Hesabı alabilir miyiz lütfen?
+Is service included? | Servis ücrete dahil mi?
+Can I pay by card? | Kartla ödeyebilir miyim?
+It was delicious, thank you. | Çok lezzetliydi, teşekkürler.
+# Alışveriş
+How much is this? | Bu ne kadar?
+Do you have this in a smaller size? | Bunun daha küçük bedeni var mı?
+Can I try it on? | Deneyebilir miyim?
+Where are the changing rooms? | Deneme kabinleri nerede?
+I'm just looking, thanks. | Sadece bakıyorum, teşekkürler.
+Can I get a refund? | Para iadesi alabilir miyim?
+Is there a discount? | İndirim var mı?
+I'll take it. | Bunu alıyorum.
+# Yol tarifi ve ulaşım
+Excuse me, where is the station? | Affedersiniz, istasyon nerede?
+How do I get to the city centre? | Şehir merkezine nasıl giderim?
+Is it far from here? | Buradan uzak mı?
+Go straight on and turn left. | Düz gidin ve sola dönün.
+It's on your right. | Sağınızda.
+Which bus goes to the airport? | Havalimanına hangi otobüs gidiyor?
+A return ticket to Oxford, please. | Oxford'a gidiş-dönüş bir bilet lütfen.
+What time does the next train leave? | Bir sonraki tren ne zaman kalkıyor?
+Could you call me a taxi? | Bana bir taksi çağırabilir misiniz?
+# Otel
+I have a reservation under the name Yılmaz. | Yılmaz adına bir rezervasyonum var.
+What time is check-out? | Çıkış saati kaçta?
+Is breakfast included? | Kahvaltı dahil mi?
+The air conditioning doesn't work. | Klima çalışmıyor.
+Could I have an extra towel? | Fazladan bir havlu alabilir miyim?
+What's the Wi-Fi password? | Wi-Fi şifresi ne?
+# Sağlık ve acil durum
+I don't feel well. | Kendimi iyi hissetmiyorum.
+I need a doctor. | Bir doktora ihtiyacım var.
+Where is the nearest pharmacy? | En yakın eczane nerede?
+I have a headache. | Başım ağrıyor.
+Call an ambulance! | Ambulans çağırın!
+I've lost my passport. | Pasaportumu kaybettim.
+Can you help me, please? | Bana yardım edebilir misiniz lütfen?
+# İş hayatı
+Let's get down to business. | Hadi asıl konuya gelelim.
+Could we schedule a meeting? | Bir toplantı ayarlayabilir miyiz?
+I'll get back to you on that. | Bu konuda size geri döneceğim.
+Please find attached the report. | Rapor ektedir.
+I look forward to hearing from you. | Sizden haber bekliyorum.
+Could you clarify that point? | O noktayı açıklayabilir misiniz?
+Let's touch base next week. | Haftaya tekrar konuşalım.
+Thank you for your time. | Zaman ayırdığınız için teşekkürler.
+# Fikir belirtme
+In my opinion, ... | Bence, ...
+I totally agree. | Kesinlikle katılıyorum.
+I see your point, but ... | Ne demek istediğini anlıyorum ama ...
+That's a good point. | Bu iyi bir nokta.
+I'm not so sure about that. | Bundan pek emin değilim.
+It depends. | Duruma göre değişir.
+To be honest, ... | Dürüst olmak gerekirse, ...
+As far as I know, ... | Bildiğim kadarıyla, ...
+# Duygular ve tepkiler
+That's great news! | Bu harika bir haber!
+I'm so sorry to hear that. | Bunu duyduğuma çok üzüldüm.
+Congratulations! | Tebrikler!
+Good luck! | Bol şans!
+No worries. | Sorun değil.
+I can't believe it! | İnanamıyorum!
+What a pity! | Ne yazık!
+Don't mention it. | Lafı bile olmaz.
+Never mind. | Boş ver, önemli değil.

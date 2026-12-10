@@ -1,0 +1,101 @@
+# Alışveriş
+buy | satın almak | I want to buy a new jacket.
+sell | satmak | They sell fresh fruit here.
+price | fiyat | What is the price of this bag?
+cheap | ucuz | This shirt is very cheap.
+expensive | pahalı | The restaurant is too expensive.
+pay | ödemek | Can I pay by card?
+cash | nakit | I don't have any cash.
+size | beden, boyut | What size do you wear?
+try on | denemek (giysi) | Can I try on these shoes?
+receipt | fiş | Please keep the receipt.
+customer | müşteri | The customer is always right.
+market | pazar, market | We go to the market on Saturdays.
+discount | indirim | There is a 20% discount today.
+# Seyahat
+ticket | bilet | I bought a train ticket.
+airport | havalimanı | The airport is far from the city.
+passport | pasaport | Don't forget your passport.
+hotel | otel | Our hotel is near the beach.
+holiday | tatil | We are on holiday in Antalya.
+luggage | bagaj | My luggage is very heavy.
+map | harita | Can you show me on the map?
+trip | gezi, yolculuk | How was your trip?
+arrive | varmak | The plane arrives at six.
+leave | ayrılmak, bırakmak | We leave at eight in the morning.
+travel | seyahat etmek | I love to travel by train.
+abroad | yurt dışı | She has never been abroad.
+# Sağlık ve vücut
+head | baş | I have a headache.
+hand | el | Wash your hands before dinner.
+eye | göz | She has blue eyes.
+tooth | diş | I brush my teeth twice a day.
+ill | hasta | He is ill and can't come.
+pain | ağrı | I have a pain in my back.
+medicine | ilaç | Take this medicine after meals.
+hospital | hastane | She works at the city hospital.
+tired | yorgun | I am tired after work.
+healthy | sağlıklı | Fruit is healthy food.
+dentist | diş hekimi | I am going to the dentist today.
+fever | ateş | The child has a high fever.
+# Hava durumu ve doğa
+weather | hava durumu | What's the weather like today?
+sunny | güneşli | It's sunny and warm.
+rain | yağmur | Take an umbrella, it might rain.
+snow | kar | Children love playing in the snow.
+wind | rüzgar | The wind is very strong today.
+cloud | bulut | There isn't a cloud in the sky.
+season | mevsim | Spring is my favourite season.
+summer | yaz | We go to the sea in summer.
+winter | kış | Winter in Erzurum is very cold.
+mountain | dağ | They climbed the mountain.
+river | nehir | The river is very long.
+sea | deniz | The sea is calm today.
+# Günlük rutin
+wake up | uyanmak | I wake up at seven.
+get up | kalkmak | I get up early on weekdays.
+have a shower | duş almak | I have a shower every morning.
+get dressed | giyinmek | She gets dressed quickly.
+cook | yemek pişirmek | My father cooks on Sundays.
+clean | temizlemek | We clean the house on Saturday.
+wash | yıkamak | Can you wash the dishes?
+usually | genellikle | I usually walk to work.
+always | her zaman | She is always on time.
+never | asla, hiç | I never drink coffee at night.
+sometimes | bazen | Sometimes we eat out.
+often | sık sık | I often visit my grandparents.
+# Duygular ve kişilik
+angry | kızgın | Why are you angry with me?
+sad | üzgün | She looks sad today.
+afraid | korkmuş | He is afraid of dogs.
+bored | sıkılmış | I am bored, let's go out.
+excited | heyecanlı | The kids are excited about the trip.
+worried | endişeli | My mother is worried about me.
+friendly | cana yakın | Our neighbours are very friendly.
+funny | komik | He tells funny stories.
+lazy | tembel | Don't be lazy, do your homework.
+kind | nazik | It was kind of you to help.
+shy | utangaç | She is shy with new people.
+# Boş zaman
+hobby | hobi | Reading is my favourite hobby.
+music | müzik | What kind of music do you like?
+film | film | Let's watch a film tonight.
+game | oyun | We played a game after dinner.
+sport | spor | Football is a popular sport.
+swim | yüzmek | I can swim very well.
+dance | dans etmek | She loves to dance.
+draw | çizmek | My son draws animals.
+play | oynamak, çalmak | He plays the guitar.
+party | parti | Are you coming to the party?
+weekend | hafta sonu | What did you do at the weekend?
+# Bağlaçlar ve zaman ifadeleri
+because | çünkü | I stayed home because it was raining.
+but | ama | I like tea, but I don't like coffee.
+so | bu yüzden | It was late, so we took a taxi.
+then | sonra, o zaman | First wash your hands, then eat.
+before | önce | Call me before you come.
+after | sonra | We went for a walk after lunch.
+already | zaten, çoktan | I have already finished.
+still | hâlâ | Are you still at work?
+soon | yakında | See you soon!
+ago | önce (zaman) | I moved here two years ago.

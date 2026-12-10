@@ -1,0 +1,91 @@
+## b2-second-conditional | Second and third conditional | 2. ve 3. tip koşul
+Second conditional şimdiki/gelecekteki hayali durumlar içindir: If + past simple, would + fiil.
+> If I had more money, I would travel the world. = Daha çok param olsaydı dünyayı gezerdim.
+> If I were you, I would accept the offer. = Senin yerinde olsam teklifi kabul ederdim.
+Third conditional geçmişe dair pişmanlık ve hayaller içindir: If + past perfect, would have + V3.
+> If we had left earlier, we wouldn't have missed the train. = Daha erken çıksaydık treni kaçırmazdık.
+? If I ___ rich, I would buy a big house. | were | am | will be | had been
+? If she had studied, she ___ the exam. | would have passed | would pass | passed | had passed
+? What would you do if you ___ a million pounds? | won | win | had won | will win
+? If I ___ you were coming, I would have cooked. | had known | knew | have known | would know
+? I would call him if I ___ his number. | had | have | would have | will have
+
+## b2-past-perfect | Past Perfect | Geçmişin geçmişi (-mişti)
+had + V3. Geçmişteki bir olaydan daha önce olmuş olayı anlatır.
+> When I arrived, the film had already started. = Vardığımda film çoktan başlamıştı.
+> She had never seen the sea before she was twenty. = Yirmi yaşından önce denizi hiç görmemişti.
+? By the time we got there, the shop ___. | had closed | closed | has closed | was close
+? I realised I ___ my keys at home. | had left | left | have left | leave
+? He was nervous because he ___ flown before. | had never | has never | never | didn't
+? After she ___ dinner, she went to bed. | had eaten | has eaten | eats | had eat
+
+## b2-passive-advanced | Advanced passives | İleri edilgen yapılar
+Edilgen tüm zamanlarda kullanılabilir.
+> The road is being repaired. = Yol onarılıyor.
+> The project has been completed. = Proje tamamlandı.
+> The results will be announced tomorrow. = Sonuçlar yarın açıklanacak.
+Haber dilinde "It is said that..." / "He is believed to..." yapıları yaygındır.
+> He is believed to be in Spain. = İspanya'da olduğuna inanılıyor.
+Have something done: bir işi başkasına yaptırmak.
+> I had my car repaired. = Arabamı tamir ettirdim.
+? The new bridge ___ at the moment. | is being built | is building | builds | is built now
+? The winners ___ next week. | will be announced | will announce | are announcing | announce
+? She is said ___ very rich. | to be | being | be | that she is
+? I need to have my hair ___. | cut | cutting | to cut | cuts
+? All the tickets ___ already. | have been sold | have sold | were sell | are selling
+
+## b2-reported-advanced | Reported questions and commands | Dolaylı soru ve emirler
+Dolaylı sorularda soru düzeni bozulur (özne + fiil). Evet/hayır sorularında if / whether kullanılır.
+> "Where do you live?" → She asked me where I lived.
+> "Are you hungry?" → He asked if I was hungry.
+Emir ve ricalar: tell / ask + someone + to + fiil.
+> "Sit down." → The teacher told us to sit down.
+> "Don't be late." → She asked me not to be late.
+? He asked me where ___. | I worked | did I work | I work | do I work
+? She asked ___ I wanted tea. | if | that | what | did
+? The doctor told me ___ more water. | to drink | drink | drinking | that drink
+? They asked us ___ make noise. | not to | to not | don't | no
+? I wondered what time ___. | it was | was it | is it | it is being
+
+## b2-wish | Wish and if only | Keşke
+Şimdiki duruma pişmanlık: wish + past simple. Geçmişe pişmanlık: wish + past perfect. Başkasının davranışından şikayet: wish + would.
+> I wish I lived near the sea. = Keşke denize yakın yaşasam.
+> I wish I hadn't said that. = Keşke onu söylemeseydim.
+> I wish you would stop talking. = Keşke konuşmayı bıraksan.
+? I wish I ___ speak Japanese. | could | can | will | would can
+? She wishes she ___ that car. It broke down. | hadn't bought | didn't buy | wouldn't buy | doesn't buy
+? If only I ___ more time now! | had | have | would have | will have
+? I wish my neighbours ___ so much noise. | wouldn't make | don't make | didn't made | won't make
+
+## b2-modals-past | Modals in the past | Geçmişe dair çıkarım ve eleştiri
+must have + V3 (kesin yapmış olmalı), might have + V3 (yapmış olabilir), can't have + V3 (yapmış olamaz), should have + V3 (yapmalıydı).
+> She must have forgotten. = Unutmuş olmalı.
+> You should have told me! = Bana söylemeliydin!
+> He can't have seen us. = Bizi görmüş olamaz.
+? The ground is wet. It ___ rained. | must have | should have | can't have | mustn't
+? You ___ called me. I was worried! | should have | must have | can have | would
+? She ___ stolen it. She was with me all day. | can't have | must have | should have | might
+? I'm not sure where he is. He ___ gone home. | might have | must | should have | can't
+
+## b2-linking | Linking words of contrast and reason | Bağlaçlar
+although / though / even though + cümle. despite / in spite of + isim ya da -ing.
+> Although it was late, we kept working. = Geç olmasına rağmen çalışmaya devam ettik.
+> Despite the rain, we went out. = Yağmura rağmen dışarı çıktık.
+because + cümle, because of / due to + isim.
+> The flight was delayed due to fog. = Uçuş sis nedeniyle ertelendi.
+? ___ the traffic, we arrived on time. | Despite | Although | Even | However
+? ___ he was tired, he finished the report. | Although | Despite | In spite | Because of
+? The match was cancelled ___ the storm. | because of | because | although | despite of
+? It's expensive. ___, it's worth it. | However | Although | Despite | Even though
+
+## b2-gerund-inf-advanced | Verbs with -ing or to: meaning change | Anlamı değişen fiiller
+Bazı fiillerden sonra -ing ve to ile anlam değişir.
+- remember doing (yaptığını hatırlamak) / remember to do (yapmayı unutmamak)
+- stop doing (yapmayı bırakmak) / stop to do (yapmak için durmak)
+- try doing (deneme amaçlı yapmak) / try to do (yapmaya çalışmak)
+> I stopped smoking. = Sigarayı bıraktım.
+> I stopped to buy some water. = Su almak için durdum.
+? Remember ___ the door when you leave. | to lock | locking | lock | locked
+? I remember ___ him at the party, but I don't remember his name. | meeting | to meet | meet | met
+? He stopped ___ coffee because of his heart. | drinking | to drink | drink | drank
+? We stopped ___ a photo of the view. | to take | taking | take | took

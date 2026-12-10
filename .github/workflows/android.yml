@@ -36,7 +36,7 @@ jobs:
           OL_VERSION_NAME: ${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || format('0.0.{0}-dev', github.run_number) }}
         run: |
           chmod +x gradlew
-          ./gradlew --no-daemon assembleRelease
+          ./gradlew --no-daemon testReleaseUnitTest assembleRelease
           mkdir -p out
           cp app/build/outputs/apk/release/*.apk "out/open-lingo-${OL_VERSION_NAME#v}.apk"
       - uses: actions/upload-artifact@v4

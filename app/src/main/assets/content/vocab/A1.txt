@@ -1,0 +1,130 @@
+# Selamlaşma ve tanışma
+hello | merhaba | Hello, my name is Ali.
+goodbye | hoşça kal | Goodbye, see you tomorrow.
+please | lütfen | Can I have some water, please?
+thank you | teşekkür ederim | Thank you for your help.
+sorry | özür dilerim | Sorry, I am late.
+yes | evet | Yes, I am a student.
+no | hayır | No, I don't like coffee.
+name | isim, ad | What is your name?
+friend | arkadaş | She is my best friend.
+welcome | hoş geldin | Welcome to our home.
+nice | hoş, güzel | Nice to meet you.
+morning | sabah | Good morning, everyone!
+night | gece | Good night, sleep well.
+# Aile
+family | aile | I have a big family.
+mother | anne | My mother is a teacher.
+father | baba | My father works in a bank.
+brother | erkek kardeş | My brother is ten years old.
+sister | kız kardeş | My sister likes music.
+son | oğul | They have one son.
+daughter | kız evlat | Their daughter is very clever.
+baby | bebek | The baby is sleeping.
+husband | koca, eş | Her husband is a doctor.
+wife | karı, eş | His wife is from Izmir.
+child | çocuk | The child is playing in the garden.
+parents | ebeveynler | My parents live in Ankara.
+grandmother | büyükanne | My grandmother makes great cakes.
+grandfather | büyükbaba | My grandfather is eighty.
+# Sayılar ve zaman
+one | bir | I have one cat.
+two | iki | We have two cars.
+three | üç | She has three children.
+ten | on | The shop opens at ten.
+hundred | yüz | There are a hundred people here.
+day | gün | Have a nice day!
+week | hafta | I go to the gym twice a week.
+month | ay | My birthday is next month.
+year | yıl | I am twenty years old.
+today | bugün | Today is Monday.
+tomorrow | yarın | See you tomorrow.
+yesterday | dün | I was at home yesterday.
+hour | saat (süre) | The lesson is one hour long.
+time | zaman, saat | What time is it?
+# Ev ve eşyalar
+house | ev | Their house is very big.
+room | oda | My room is small but nice.
+kitchen | mutfak | Mum is in the kitchen.
+bed | yatak | I go to bed at eleven.
+table | masa | The keys are on the table.
+chair | sandalye | Please sit on this chair.
+door | kapı | Close the door, please.
+window | pencere | Open the window, it is hot.
+bathroom | banyo | The bathroom is upstairs.
+garden | bahçe | We have a small garden.
+key | anahtar | I can't find my key.
+phone | telefon | My phone is in my bag.
+# Yiyecek ve içecek
+water | su | I drink a lot of water.
+bread | ekmek | We buy bread every morning.
+milk | süt | Do you want milk in your tea?
+tea | çay | Turkish people love tea.
+coffee | kahve | I drink coffee in the morning.
+egg | yumurta | I eat two eggs for breakfast.
+apple | elma | An apple a day is good for you.
+cheese | peynir | I like white cheese.
+meat | et | He doesn't eat meat.
+fish | balık | We eat fish on Fridays.
+rice | pilav, pirinç | Rice and chicken, please.
+breakfast | kahvaltı | Breakfast is ready!
+lunch | öğle yemeği | Let's have lunch together.
+dinner | akşam yemeği | Dinner is at seven.
+hungry | aç | I am very hungry.
+# Renkler ve sıfatlar
+red | kırmızı | She has a red car.
+blue | mavi | The sky is blue.
+green | yeşil | I like green apples.
+black | siyah | He wears a black jacket.
+white | beyaz | The cat is white.
+big | büyük | London is a big city.
+small | küçük | This shirt is too small.
+new | yeni | I have a new phone.
+old | eski, yaşlı | This is an old building.
+good | iyi | This is a good book.
+bad | kötü | The weather is bad today.
+happy | mutlu | I am happy today.
+hot | sıcak | The soup is very hot.
+cold | soğuk | It is cold in winter.
+beautiful | güzel | What a beautiful day!
+# Temel fiiller
+be | olmak | I want to be a doctor.
+have | sahip olmak | I have a brother.
+go | gitmek | We go to school by bus.
+come | gelmek | Come here, please.
+eat | yemek | I eat lunch at one.
+drink | içmek | Do you drink tea?
+sleep | uyumak | Babies sleep a lot.
+work | çalışmak | She works in a hospital.
+live | yaşamak, oturmak | I live in Istanbul.
+like | sevmek, hoşlanmak | I like pizza.
+want | istemek | I want a glass of water.
+read | okumak | I read a book every night.
+write | yazmak | Write your name here.
+speak | konuşmak | Do you speak English?
+see | görmek | I can see the sea.
+open | açmak | Open your books, please.
+# Okul ve iş
+school | okul | The school is near my house.
+teacher | öğretmen | Our teacher is very kind.
+student | öğrenci | I am a university student.
+book | kitap | This book is interesting.
+pen | tükenmez kalem | Can I borrow your pen?
+class | sınıf, ders | The class starts at nine.
+job | iş, meslek | What is your job?
+doctor | doktor | The doctor is very busy.
+office | ofis | He works in an office.
+money | para | I don't have much money.
+# Şehir ve yer
+city | şehir | Istanbul is a beautiful city.
+street | sokak | I live on this street.
+shop | dükkan | The shop is closed on Sunday.
+park | park | Children play in the park.
+car | araba | My car is white.
+bus | otobüs | I take the bus to work.
+train | tren | The train is late.
+here | burada | I am here.
+there | orada | Your bag is over there.
+near | yakın | The bank is near the station.
+left | sol | Turn left at the corner.
+right | sağ, doğru | The shop is on the right.

@@ -1,0 +1,85 @@
+# Akademik dil
+analyse | analiz etmek | We need to analyse the data carefully.
+assess | değerlendirmek | Teachers assess students regularly.
+hypothesis | hipotez | The results support the hypothesis.
+significant | önemli, kayda değer | There was a significant increase in sales.
+substantial | önemli miktarda | They received a substantial amount of money.
+framework | çerçeve | The study uses a theoretical framework.
+implication | sonuç, ima | The implications of this decision are huge.
+comprehensive | kapsamlı | We need a comprehensive review.
+derive | türetmek, elde etmek | Many English words are derived from Latin.
+illustrate | örneklemek | This example illustrates the problem.
+interpret | yorumlamak | How do you interpret these results?
+fundamental | temel | There are fundamental differences between them.
+notion | kavram, düşünce | The notion of freedom varies across cultures.
+# Tartışma ve ikna
+advocate | savunmak | She advocates equal rights for all.
+undermine | baltalamak | These rumours undermine his authority.
+compelling | ikna edici | She made a compelling argument.
+controversial | tartışmalı | It's a controversial topic.
+acknowledge | kabul etmek | He acknowledged his mistake.
+counter | karşı çıkmak, çürütmek | She countered his argument with facts.
+justify | haklı çıkarmak | How can you justify such a decision?
+concede | (istemeyerek) kabul etmek | He conceded that he was wrong.
+dismiss | önemsememek, reddetmek | She dismissed the idea as nonsense.
+emphasise | vurgulamak | I want to emphasise this point.
+refute | çürütmek | The scientist refuted the theory.
+underlying | altta yatan | What is the underlying cause?
+# Deyimler ve kalıplar
+a piece of cake | çocuk oyuncağı | The exam was a piece of cake.
+break the ice | buzları eritmek | He told a joke to break the ice.
+hit the nail on the head | tam üstüne basmak | You hit the nail on the head.
+the last straw | bardağı taşıran son damla | His rudeness was the last straw.
+on the fence | kararsız | I'm still on the fence about it.
+cut corners | işi baştan savma yapmak | Don't cut corners on safety.
+under the weather | keyifsiz, hasta | I'm feeling a bit under the weather.
+keep an eye on | göz kulak olmak | Can you keep an eye on my bag?
+in the long run | uzun vadede | It will save money in the long run.
+by and large | genel olarak | By and large, the plan worked.
+pull someone's leg | biriyle dalga geçmek | Relax, I'm just pulling your leg.
+once in a blue moon | kırk yılda bir | We eat out once in a blue moon.
+# Kişilik ve davranış
+meticulous | titiz | She is meticulous about details.
+resilient | dayanıklı, çabuk toparlanan | Children are remarkably resilient.
+arrogant | kibirli | He's arrogant and never listens.
+humble | alçakgönüllü | Despite his success, he remains humble.
+diligent | çalışkan | She is a diligent student.
+cynical | kuşkucu, alaycı | He is cynical about politics.
+impulsive | düşüncesizce davranan | Don't make impulsive decisions.
+tactful | düşünceli, ince | Try to be tactful when you tell her.
+outspoken | açık sözlü | She is an outspoken critic of the plan.
+gullible | saf, kolay kandırılan | He's so gullible, he believes everything.
+# İş ve yönetim
+delegate | yetki devretmek | Good managers delegate tasks.
+leverage | kaldıraç, avantaj olarak kullanmak | We can leverage our experience.
+stakeholder | paydaş | All stakeholders were consulted.
+benchmark | ölçüt | This model is the benchmark for quality.
+streamline | sadeleştirmek, verimli hale getirmek | We need to streamline the process.
+incentive | teşvik | Bonuses are an incentive for staff.
+feasible | uygulanabilir | Is the plan financially feasible?
+prioritise | önceliklendirmek | You need to prioritise your tasks.
+accountable | hesap verebilir, sorumlu | Leaders must be held accountable.
+oversee | denetlemek | She oversees the whole project.
+# İnce anlamlı fiiller
+alleviate | hafifletmek | The medicine alleviated the pain.
+enhance | artırmak, geliştirmek | Good lighting enhances the room.
+exacerbate | kötüleştirmek | The drought exacerbated the crisis.
+foster | teşvik etmek, beslemek | Schools should foster creativity.
+mitigate | azaltmak | Measures were taken to mitigate the risks.
+undergo | geçirmek (süreç) | He underwent surgery last week.
+endorse | desteklemek, onaylamak | The minister endorsed the plan.
+anticipate | öngörmek | We anticipate some delays.
+comply | uymak | All companies must comply with the law.
+pursue | peşinden gitmek | She pursued a career in medicine.
+convey | iletmek, aktarmak | Words can't convey how I feel.
+# Sıfatlar
+inevitable | kaçınılmaz | Change is inevitable.
+ambiguous | belirsiz, iki anlamlı | The instructions were ambiguous.
+plausible | akla yatkın | That's a plausible explanation.
+profound | derin | The book had a profound effect on me.
+obsolete | modası geçmiş | This technology is now obsolete.
+vulnerable | savunmasız | Old people are vulnerable in the heat.
+reluctant | isteksiz | He was reluctant to help.
+prevalent | yaygın | This disease is prevalent in hot countries.
+tedious | sıkıcı, bıktırıcı | Filling in forms is tedious.
+thorough | eksiksiz, titiz | The police made a thorough search.
