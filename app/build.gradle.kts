@@ -1,6 +1,7 @@
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.plugin.compose")
+    id("io.github.takahirom.roborazzi")
 }
 
 val ksPath: String? = System.getenv("OL_KEYSTORE")
@@ -43,6 +44,7 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
     buildFeatures { compose = true }
+    testOptions { unitTests.isIncludeAndroidResources = true }
     // Do not embed the dependency list (signed blob readable by anyone) in the APK.
     dependenciesInfo { includeInApk = false; includeInBundle = false }
     packaging { resources.excludes += "/META-INF/{AL2.0,LGPL2.1}" }
@@ -60,4 +62,9 @@ dependencies {
     implementation("androidx.compose.material3:material3")
     implementation("androidx.compose.material:material-icons-extended:1.7.8")
     testImplementation("junit:junit:4.13.2")
+    testImplementation("org.robolectric:robolectric:4.18.1")
+    testImplementation("io.github.takahirom.roborazzi:roborazzi:1.81.0")
+    testImplementation("io.github.takahirom.roborazzi:roborazzi-compose:1.81.0")
+    testImplementation(bom)
+    testImplementation("androidx.compose.ui:ui-test-junit4")
 }

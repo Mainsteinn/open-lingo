@@ -43,13 +43,19 @@ jobs:
           OL_VERSION_NAME: ${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || format('0.0.{0}-dev', github.run_number) }}
         run: |
           chmod +x gradlew
-          ./gradlew --no-daemon testReleaseUnitTest assembleRelease
+          ./gradlew --no-daemon testDebugUnitTest -Proborazzi.test.record=true assembleRelease
           mkdir -p out
           cp app/build/outputs/apk/release/*.apk "out/open-lingo-${OL_VERSION_NAME#v}.apk"
       - uses: actions/upload-artifact@v7
         with:
           name: open-lingo-apk
           path: out/*.apk
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: screenshots
+          path: app/build/outputs/roborazzi/*.png
+          if-no-files-found: ignore
       - name: Publish release
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v3
