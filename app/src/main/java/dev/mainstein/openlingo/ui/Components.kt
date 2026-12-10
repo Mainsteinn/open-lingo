@@ -42,7 +42,12 @@ import dev.mainstein.openlingo.data.Store
 class Env(val content: Content, val store: Store, val speech: Speech, val nav: NavHostController) {
     fun say(text: String, queue: Boolean = false) = speech.speak(text, store.accent, store.rate, queue)
     fun go(route: String) = nav.navigate(route) { launchSingleTop = true }
-    fun back() { speech.stop(); nav.popBackStack() }
+    fun back() {
+        speech.stop()
+        // A root screen (e.g. the first placement test) has nothing to go back to: go home instead of a blank screen.
+        if (nav.previousBackStackEntry == null) nav.navigate("home") { popUpTo(0) { inclusive = true } }
+        else nav.popBackStack()
+    }
 }
 
 val LocalEnv = staticCompositionLocalOf<Env> { error("Env missing") }
