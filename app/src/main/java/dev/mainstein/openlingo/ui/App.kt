@@ -33,7 +33,7 @@ private val TABS = listOf(
 @Composable
 fun App(store: Store, speech: Speech) {
     val ctx = LocalContext.current
-    val content by produceState<Content?>(null) { value = withContext(Dispatchers.IO) { Content.load(ctx) } }
+    val content by produceState<Content?>(null) { value = withContext(Dispatchers.IO) { store.warmUp(); Content.load(ctx) } }
     @Suppress("UNUSED_VARIABLE") val t = store.tick
     LingoTheme(store.theme) {
         val c = content
@@ -65,7 +65,7 @@ fun App(store: Store, speech: Speech) {
                                     },
                                     icon = {
                                         if (tab.route == "review") {
-                                            val due = remember(store.tick) { store.dueCards().size }
+                                            val due = remember(store.tick) { store.dueCount() }
                                             BadgedBox(badge = { if (due > 0) Badge { Text(if (due > 99) "99+" else "$due") } }) { Icon(tab.icon, null) }
                                         } else Icon(tab.icon, null)
                                     },

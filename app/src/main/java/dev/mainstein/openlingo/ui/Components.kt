@@ -6,6 +6,8 @@ import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListScope
@@ -29,6 +31,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.navigation.NavHostController
@@ -72,7 +75,7 @@ fun Screen(
         }
     ) { pad ->
         LazyColumn(
-            Modifier.fillMaxSize().padding(pad),
+            Modifier.fillMaxSize().padding(pad).wrapContentWidth(Alignment.CenterHorizontally).widthIn(max = 720.dp),
             contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 4.dp, bottom = 32.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
             content = body
@@ -99,7 +102,11 @@ fun PlainScreen(title: String, subtitle: String? = null, content: @Composable Co
             )
         }
     ) { pad ->
-        Column(Modifier.fillMaxSize().padding(pad).padding(horizontal = 16.dp), content = content)
+        Column(
+            Modifier.fillMaxSize().padding(pad).wrapContentWidth(Alignment.CenterHorizontally)
+                .widthIn(max = 640.dp).padding(horizontal = 16.dp),
+            content = content
+        )
     }
 }
 
@@ -248,7 +255,7 @@ fun QuizRunner(
         )
         Spacer(Modifier.height(4.dp))
         Text("${index + 1} / ${items.size}", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        Column(Modifier.weight(1f).fillMaxWidth().padding(top = 12.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()).padding(top = 12.dp, bottom = 12.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             val prompt = when (item) { is QuizItem.Choice -> item.prompt; is QuizItem.Typing -> item.prompt }
             val hint = when (item) { is QuizItem.Choice -> item.hint; is QuizItem.Typing -> item.hint }
             if (hint != null) Text(hint, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
@@ -279,7 +286,7 @@ fun QuizRunner(
                         keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.None, autoCorrectEnabled = false, imeAction = ImeAction.Done),
                         keyboardActions = KeyboardActions(onDone = { if (typed.isNotBlank()) submit(typed) })
                     )
-                    if (picked == null) Button(onClick = { submit(typed) }, enabled = typed.isNotBlank(), modifier = Modifier.fillMaxWidth().height(52.dp)) { Text("Kontrol et") }
+                    if (picked == null) Button(onClick = { submit(typed) }, enabled = typed.isNotBlank(), modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Kontrol et") }
                 }
             }
         }
@@ -298,7 +305,7 @@ fun QuizRunner(
                     onClick = {
                         if (index + 1 >= items.size) { finished = true; onFinish(correct, items.size) } else index++
                     },
-                    modifier = Modifier.fillMaxWidth().height(52.dp),
+                    modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp),
                     colors = ButtonDefaults.buttonColors(containerColor = if (ok) Good else Bad)
                 ) { Text(if (index + 1 >= items.size) "Bitir" else "Devam") }
             }
@@ -331,7 +338,7 @@ fun OptionButton(text: String, state: OptState, onClick: () -> Unit) {
 fun ResultView(correct: Int, total: Int, xp: Int, extra: @Composable ColumnScope.() -> Unit = {}) {
     val env = LocalEnv.current
     val pct = if (total == 0) 0 else correct * 100 / total
-    Column(Modifier.fillMaxSize().padding(16.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
+    CenteredScroll(Modifier.fillMaxSize()) {
         Icon(if (pct >= 70) Icons.Rounded.EmojiEvents else Icons.Rounded.Refresh, null, Modifier.size(84.dp), tint = if (pct >= 70) Accent else MaterialTheme.colorScheme.primary)
         Spacer(Modifier.height(12.dp))
         Text(when { pct >= 90 -> "Mükemmel!"; pct >= 70 -> "Harika iş!"; pct >= 50 -> "İyi gidiyorsun"; else -> "Biraz daha pratik" }, style = MaterialTheme.typography.headlineMedium)
@@ -340,11 +347,23 @@ fun ResultView(correct: Int, total: Int, xp: Int, extra: @Composable ColumnScope
         Text("+$xp XP", style = MaterialTheme.typography.titleLarge, color = Accent, modifier = Modifier.padding(top = 8.dp))
         Spacer(Modifier.height(24.dp))
         extra()
-        Button(onClick = { env.back() }, modifier = Modifier.fillMaxWidth().height(52.dp)) { Text("Tamam") }
+        Button(onClick = { env.back() }, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Tamam") }
     }
 }
 
 @Composable
 fun EmptyNote(text: String) {
     Text(text, Modifier.fillMaxWidth().padding(24.dp), textAlign = TextAlign.Center, color = MaterialTheme.colorScheme.onSurfaceVariant)
+}
+
+/** A column that centres its content vertically but scrolls when the screen is too short (landscape, large fonts). */
+@Composable
+fun CenteredScroll(modifier: Modifier = Modifier, padding: Dp = 16.dp, content: @Composable ColumnScope.() -> Unit) {
+    BoxWithConstraints(modifier) {
+        val h = maxHeight
+        Column(
+            Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).heightIn(min = h).padding(padding),
+            horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center, content = content
+        )
+    }
 }

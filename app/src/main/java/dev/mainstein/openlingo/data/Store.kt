@@ -8,6 +8,8 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.setValue
 import java.time.LocalDate
+import java.util.concurrent.ConcurrentHashMap
+import java.util.concurrent.Executors
 import kotlin.math.max
 import kotlin.math.roundToInt
 
@@ -38,14 +40,27 @@ object Srs {
     }
 }
 
-class Store(ctx: Context) : SQLiteOpenHelper(ctx, "lingo.db", null, 1) {
-    private val prefs = ctx.getSharedPreferences("settings", Context.MODE_PRIVATE)
+/**
+ * Progress storage. All reads are served from an in-memory cache that is loaded once on a
+ * background thread ([warmUp]); writes update the cache immediately and are persisted to SQLite
+ * on a single background thread, so the UI thread never touches the disk after start-up.
+ * Every SQL statement uses bound arguments.
+ */
+class Store(ctx: Context) : SQLiteOpenHelper(ctx.applicationContext, "lingo.db", null, 1) {
+    private val prefs = ctx.applicationContext.getSharedPreferences("settings", Context.MODE_PRIVATE)
+    private val io = Executors.newSingleThreadExecutor()
+    private val cardCache = ConcurrentHashMap<String, Card>()
+    private val xpCache = ConcurrentHashMap<String, Int>()
+    private val doneCache = ConcurrentHashMap<String, Int>()
+    @Volatile private var loaded = false
 
     /** Bumped on every write so composables re-read. */
     var tick by mutableIntStateOf(0)
         private set
 
     private fun changed() { tick++ }
+
+    init { setWriteAheadLoggingEnabled(true) }
 
     override fun onCreate(db: SQLiteDatabase) {
         db.execSQL("CREATE TABLE cards(id TEXT PRIMARY KEY, ease REAL, ivl INTEGER, reps INTEGER, lapses INTEGER, due INTEGER)")
@@ -55,87 +70,101 @@ class Store(ctx: Context) : SQLiteOpenHelper(ctx, "lingo.db", null, 1) {
 
     override fun onUpgrade(db: SQLiteDatabase, oldVersion: Int, newVersion: Int) {}
 
+    /** Loads the whole progress database into memory. Call off the main thread. */
+    @Synchronized
+    fun warmUp() {
+        if (loaded) return
+        val db = readableDatabase
+        db.rawQuery("SELECT id,ease,ivl,reps,lapses,due FROM cards", null).use { c ->
+            while (c.moveToNext()) cardCache[c.getString(0)] = Card(c.getString(0), c.getDouble(1), c.getInt(2), c.getInt(3), c.getInt(4), c.getLong(5))
+        }
+        db.rawQuery("SELECT day,amount FROM xp", null).use { c -> while (c.moveToNext()) xpCache[c.getString(0)] = c.getInt(1) }
+        db.rawQuery("SELECT id,score FROM done", null).use { c -> while (c.moveToNext()) doneCache[c.getString(0)] = c.getInt(1) }
+        loaded = true
+    }
+
+    private fun persist(block: (SQLiteDatabase) -> Unit) {
+        io.execute { try { block(writableDatabase) } catch (_: Exception) { } }
+    }
+
     // ---------- settings ----------
     var onboarded: Boolean
         get() = prefs.getBoolean("onboarded", false)
         set(v) { prefs.edit().putBoolean("onboarded", v).apply(); changed() }
     var level: String
-        get() = prefs.getString("level", "A1") ?: "A1"
-        set(v) { prefs.edit().putString("level", v).apply(); changed() }
+        get() = prefs.getString("level", "A1")?.takeIf { it in LEVELS } ?: "A1"
+        set(v) { if (v in LEVELS) { prefs.edit().putString("level", v).apply(); changed() } }
     var dailyGoal: Int
-        get() = prefs.getInt("goal", 30)
+        get() = prefs.getInt("goal", 30).coerceIn(5, 500)
         set(v) { prefs.edit().putInt("goal", v).apply(); changed() }
     var accent: String
-        get() = prefs.getString("accent", "US") ?: "US"
+        get() = if (prefs.getString("accent", "US") == "UK") "UK" else "US"
         set(v) { prefs.edit().putString("accent", v).apply(); changed() }
     var rate: Float
-        get() = prefs.getFloat("rate", 0.9f)
+        get() = prefs.getFloat("rate", 0.9f).coerceIn(0.5f, 1.5f)
         set(v) { prefs.edit().putFloat("rate", v).apply(); changed() }
     var theme: Int // 0 system, 1 light, 2 dark
-        get() = prefs.getInt("theme", 0)
+        get() = prefs.getInt("theme", 0).coerceIn(0, 2)
         set(v) { prefs.edit().putInt("theme", v).apply(); changed() }
     var autoPlay: Boolean
         get() = prefs.getBoolean("autoplay", true)
         set(v) { prefs.edit().putBoolean("autoplay", v).apply(); changed() }
 
     // ---------- cards ----------
-    private fun cardFrom(c: android.database.Cursor) =
-        Card(c.getString(0), c.getDouble(1), c.getInt(2), c.getInt(3), c.getInt(4), c.getLong(5))
-
-    fun card(id: String): Card? = readableDatabase.rawQuery(
-        "SELECT id,ease,ivl,reps,lapses,due FROM cards WHERE id=?", arrayOf(id)
-    ).use { if (it.moveToFirst()) cardFrom(it) else null }
-
-    fun cards(): List<Card> = readableDatabase.rawQuery(
-        "SELECT id,ease,ivl,reps,lapses,due FROM cards", null
-    ).use { c -> buildList { while (c.moveToNext()) add(cardFrom(c)) } }
-
-    fun dueCards(now: Long = System.currentTimeMillis()): List<Card> = readableDatabase.rawQuery(
-        "SELECT id,ease,ivl,reps,lapses,due FROM cards WHERE due<=? ORDER BY due", arrayOf(now.toString())
-    ).use { c -> buildList { while (c.moveToNext()) add(cardFrom(c)) } }
+    fun card(id: String): Card? = cardCache[id]
+    fun cards(): Collection<Card> = cardCache.values
+    fun cardIds(): Set<String> = cardCache.keys
+    fun dueCards(now: Long = System.currentTimeMillis()): List<Card> = cardCache.values.filter { it.due <= now }.sortedBy { it.due }
+    fun dueCount(now: Long = System.currentTimeMillis()): Int = cardCache.values.count { it.due <= now }
 
     fun saveCard(c: Card) {
-        writableDatabase.insertWithOnConflict("cards", null, ContentValues().apply {
-            put("id", c.id); put("ease", c.ease); put("ivl", c.ivl)
-            put("reps", c.reps); put("lapses", c.lapses); put("due", c.due)
-        }, SQLiteDatabase.CONFLICT_REPLACE)
+        cardCache[c.id] = c
         changed()
+        persist { db ->
+            db.insertWithOnConflict("cards", null, ContentValues().apply {
+                put("id", c.id); put("ease", c.ease); put("ivl", c.ivl)
+                put("reps", c.reps); put("lapses", c.lapses); put("due", c.due)
+            }, SQLiteDatabase.CONFLICT_REPLACE)
+        }
     }
 
     /** Adds a new word to the review deck (due now) unless it already exists. */
     fun addCard(id: String, known: Boolean = false) {
-        if (card(id) != null) return
+        if (cardCache.containsKey(id)) return
         val now = System.currentTimeMillis()
         saveCard(if (known) Card(id, 2.6, 30, 3, 0, now + 30 * Srs.DAY) else Card(id, 2.5, 0, 0, 0, now))
+    }
+
+    /** Marks a word as answered wrongly: it becomes due now and is tagged as a mistake. */
+    fun markWrong(id: String) {
+        val c = cardCache[id] ?: Card(id, 2.5, 0, 0, 0, 0)
+        saveCard(c.copy(due = System.currentTimeMillis(), lapses = c.lapses + 1, ivl = 0, reps = 0, ease = max(1.3, c.ease - 0.2)))
     }
 
     // ---------- xp & streak ----------
     fun addXp(amount: Int) {
         if (amount <= 0) return
         val day = LocalDate.now().toString()
-        val db = writableDatabase
-        val cur = db.rawQuery("SELECT amount FROM xp WHERE day=?", arrayOf(day)).use { if (it.moveToFirst()) it.getInt(0) else 0 }
-        db.insertWithOnConflict("xp", null, ContentValues().apply { put("day", day); put("amount", cur + amount) }, SQLiteDatabase.CONFLICT_REPLACE)
+        val total = (xpCache[day] ?: 0) + amount
+        xpCache[day] = total
         changed()
+        persist { db -> db.insertWithOnConflict("xp", null, ContentValues().apply { put("day", day); put("amount", total) }, SQLiteDatabase.CONFLICT_REPLACE) }
     }
 
-    fun xpByDay(): Map<String, Int> = readableDatabase.rawQuery("SELECT day,amount FROM xp", null)
-        .use { c -> buildMap { while (c.moveToNext()) put(c.getString(0), c.getInt(1)) } }
-
-    fun todayXp(): Int = xpByDay()[LocalDate.now().toString()] ?: 0
-    fun totalXp(): Int = xpByDay().values.sum()
+    fun xpByDay(): Map<String, Int> = xpCache
+    fun todayXp(): Int = xpCache[LocalDate.now().toString()] ?: 0
+    fun totalXp(): Int = xpCache.values.sum()
 
     fun streak(): Int {
-        val days = xpByDay().filterValues { it > 0 }.keys
         var d = LocalDate.now()
-        if (d.toString() !in days) d = d.minusDays(1)
+        if ((xpCache[d.toString()] ?: 0) <= 0) d = d.minusDays(1)
         var n = 0
-        while (d.toString() in days) { n++; d = d.minusDays(1) }
+        while ((xpCache[d.toString()] ?: 0) > 0) { n++; d = d.minusDays(1) }
         return n
     }
 
     fun bestStreak(): Int {
-        val days = xpByDay().filterValues { it > 0 }.keys.map { LocalDate.parse(it) }.sorted()
+        val days = xpCache.filterValues { it > 0 }.keys.mapNotNull { runCatching { LocalDate.parse(it) }.getOrNull() }.sorted()
         var best = 0; var cur = 0; var prev: LocalDate? = null
         for (d in days) {
             cur = if (prev != null && prev.plusDays(1) == d) cur + 1 else 1
@@ -146,24 +175,23 @@ class Store(ctx: Context) : SQLiteOpenHelper(ctx, "lingo.db", null, 1) {
 
     // ---------- completed lessons/readings/tests ----------
     fun markDone(id: String, score: Int) {
-        val old = doneScore(id) ?: -1
-        writableDatabase.insertWithOnConflict("done", null, ContentValues().apply {
-            put("id", id); put("score", max(old, score)); put("ts", System.currentTimeMillis())
-        }, SQLiteDatabase.CONFLICT_REPLACE)
+        val best = max(doneCache[id] ?: -1, score)
+        doneCache[id] = best
         changed()
+        persist { db ->
+            db.insertWithOnConflict("done", null, ContentValues().apply {
+                put("id", id); put("score", best); put("ts", System.currentTimeMillis())
+            }, SQLiteDatabase.CONFLICT_REPLACE)
+        }
     }
 
-    fun doneScore(id: String): Int? = readableDatabase.rawQuery("SELECT score FROM done WHERE id=?", arrayOf(id))
-        .use { if (it.moveToFirst()) it.getInt(0) else null }
-
-    fun doneIds(): Set<String> = readableDatabase.rawQuery("SELECT id FROM done", null)
-        .use { c -> buildSet { while (c.moveToNext()) add(c.getString(0)) } }
+    fun doneScore(id: String): Int? = doneCache[id]
+    fun doneIds(): Set<String> = doneCache.keys
 
     fun reset() {
-        writableDatabase.execSQL("DELETE FROM cards")
-        writableDatabase.execSQL("DELETE FROM xp")
-        writableDatabase.execSQL("DELETE FROM done")
+        cardCache.clear(); xpCache.clear(); doneCache.clear()
         prefs.edit().clear().apply()
         changed()
+        persist { db -> db.execSQL("DELETE FROM cards"); db.execSQL("DELETE FROM xp"); db.execSQL("DELETE FROM done") }
     }
 }

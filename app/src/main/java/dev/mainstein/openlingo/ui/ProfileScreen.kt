@@ -26,7 +26,7 @@ fun ProfileScreen() {
     val s = env.store
     val tick = s.tick
     val xp = remember(tick) { s.xpByDay() }
-    val cards = remember(tick) { s.cards() }
+    val cards = remember(tick) { s.cards().toList() }
     val done = remember(tick) { s.doneIds() }
     var confirmReset by remember { mutableStateOf(false) }
     val tr = Locale.forLanguageTag("tr")

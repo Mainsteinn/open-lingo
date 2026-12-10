@@ -3,6 +3,8 @@ package dev.mainstein.openlingo.ui
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -39,14 +41,14 @@ fun TopicScreen(level: String, index: Int) {
     val env = LocalEnv.current
     val topic = env.content.topics[level]?.getOrNull(index) ?: return
     val tick = env.store.tick
-    val known = remember(tick) { env.store.cards().map { it.id }.toSet() }
+    val known = remember(tick) { env.store.cardIds().toSet() }
     Screen(topic.name, subtitle = "$level · ${topic.words.size} kelime") {
         item {
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                Button(onClick = { env.go("cards/$level/$index") }, Modifier.weight(1f).height(52.dp)) {
+                Button(onClick = { env.go("cards/$level/$index") }, Modifier.weight(1f).heightIn(min = 52.dp)) {
                     Icon(Icons.Rounded.Style, null); Spacer(Modifier.width(8.dp)); Text("Kartlarla öğren")
                 }
-                FilledTonalButton(onClick = { env.go("quiz/$level/$index") }, Modifier.weight(1f).height(52.dp)) {
+                FilledTonalButton(onClick = { env.go("quiz/$level/$index") }, Modifier.weight(1f).heightIn(min = 52.dp)) {
                     Icon(Icons.Rounded.Bolt, null); Spacer(Modifier.width(8.dp)); Text("Test et")
                 }
             }
@@ -84,7 +86,7 @@ fun FlashcardScreen(level: String, index: Int) {
     PlainScreen(topic.name, "Kartlar · $level") {
         if (i >= words.size) {
             ResultView(learned, words.size, words.size) {
-                OutlinedButton(onClick = { env.nav.navigate("quiz/$level/$index") { popUpTo("topic/$level/$index") } }, Modifier.fillMaxWidth().height(52.dp)) { Text("Şimdi test et") }
+                OutlinedButton(onClick = { env.nav.navigate("quiz/$level/$index") { popUpTo("topic/$level/$index") } }, Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Şimdi test et") }
                 Spacer(Modifier.height(12.dp))
             }
             return@PlainScreen
@@ -100,10 +102,7 @@ fun FlashcardScreen(level: String, index: Int) {
             shape = RoundedCornerShape(28.dp),
             colors = CardDefaults.cardColors(containerColor = if (rot > 90f) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surface)
         ) {
-            Column(
-                Modifier.fillMaxSize().padding(24.dp).graphicsLayer { rotationY = if (rot > 90f) 180f else 0f },
-                horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center
-            ) {
+            CenteredScroll(Modifier.fillMaxSize().graphicsLayer { rotationY = if (rot > 90f) 180f else 0f }, padding = 24.dp) {
                 if (rot <= 90f) {
                     Text(w.en, style = MaterialTheme.typography.headlineLarge, textAlign = TextAlign.Center)
                     Spacer(Modifier.height(12.dp))
@@ -122,8 +121,8 @@ fun FlashcardScreen(level: String, index: Int) {
         }
         Spacer(Modifier.height(16.dp))
         Row(Modifier.padding(bottom = 16.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-            OutlinedButton(onClick = { env.store.addCard(w.id, known = true); env.store.addXp(1); i++ }, Modifier.weight(1f).height(56.dp)) { Text("Zaten biliyorum") }
-            Button(onClick = { env.store.addCard(w.id); env.store.addXp(1); learned++; i++ }, Modifier.weight(1f).height(56.dp)) { Text("Öğreneceğim") }
+            OutlinedButton(onClick = { env.store.addCard(w.id, known = true); env.store.addXp(1); i++ }, Modifier.weight(1f).heightIn(min = 56.dp)) { Text("Zaten biliyorum") }
+            Button(onClick = { env.store.addCard(w.id); env.store.addXp(1); learned++; i++ }, Modifier.weight(1f).heightIn(min = 56.dp)) { Text("Öğreneceğim") }
         }
     }
 }
@@ -141,7 +140,7 @@ fun VocabQuizScreen(level: String, index: Int) {
         QuizRunner(items,
             onAnswer = { item, ok ->
                 if (ok) env.store.addCard(item.key)
-                else env.store.card(item.key)?.let { c -> env.store.saveCard(c.copy(due = System.currentTimeMillis())) } ?: env.store.addCard(item.key)
+                else env.store.markWrong(item.key)
             },
             onFinish = { c, t -> if (c == t) env.store.addXp(5) }
         )
@@ -170,7 +169,7 @@ fun DictionaryScreen() {
     val env = LocalEnv.current
     var q by rememberSaveable { mutableStateOf("") }
     val tick = env.store.tick
-    val known = remember(tick) { env.store.cards().map { it.id }.toSet() }
+    val known = remember(tick) { env.store.cardIds().toSet() }
     val results = remember(q) {
         val n = q.trim().lowercase()
         if (n.length < 1) emptyList() else env.content.allWords.filter {

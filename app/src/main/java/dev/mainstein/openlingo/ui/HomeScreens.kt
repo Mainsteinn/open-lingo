@@ -1,6 +1,8 @@
 package dev.mainstein.openlingo.ui
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
@@ -29,7 +31,8 @@ fun WelcomeScreen() {
     val env = LocalEnv.current
     Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
         Column(
-            Modifier.fillMaxSize().systemBarsPadding().padding(24.dp),
+            Modifier.fillMaxSize().systemBarsPadding().verticalScroll(rememberScrollState())
+                .wrapContentWidth(Alignment.CenterHorizontally).widthIn(max = 560.dp).padding(24.dp),
             verticalArrangement = Arrangement.Center
         ) {
             Box(Modifier.size(72.dp).clip(RoundedCornerShape(22.dp)).background(Brand), contentAlignment = Alignment.Center) {
@@ -44,7 +47,7 @@ fun WelcomeScreen() {
             )
             Spacer(Modifier.height(32.dp))
             Button(onClick = { env.store.onboarded = true; env.nav.navigate("placement") { popUpTo("welcome") { inclusive = true } } },
-                modifier = Modifier.fillMaxWidth().height(56.dp)) { Text("Seviyemi belirle (5 dk)") }
+                modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp)) { Text("Seviyemi belirle (5 dk)") }
             Spacer(Modifier.height(12.dp))
             Text("ya da seviyeni seç:", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
             Spacer(Modifier.height(8.dp))
@@ -70,9 +73,9 @@ fun HomeScreen() {
     val tick = s.tick
     val today = remember(tick) { s.todayXp() }
     val streak = remember(tick) { s.streak() }
-    val due = remember(tick) { s.dueCards().size }
+    val due = remember(tick) { s.dueCount() }
     val done = remember(tick) { s.doneIds() }
-    val known = remember(tick) { s.cards().map { it.id }.toSet() }
+    val known = remember(tick) { s.cardIds().toSet() }
     val level = s.level
     val wotd = remember(level) {
         val words = env.content.words(level)
@@ -183,7 +186,7 @@ private fun QuickTile(label: String, icon: ImageVector, modifier: Modifier, onCl
 fun LearnScreen() {
     val env = LocalEnv.current
     val tick = env.store.tick
-    val known = remember(tick) { env.store.cards().map { it.id }.toSet() }
+    val known = remember(tick) { env.store.cardIds().toSet() }
     val done = remember(tick) { env.store.doneIds() }
     Screen("Öğren", back = false, actions = {
         IconButton(onClick = { env.go("dictionary") }) { Icon(Icons.Rounded.Search, "Sözlük") }
@@ -215,7 +218,7 @@ fun LearnScreen() {
 fun LevelScreen(level: String) {
     val env = LocalEnv.current
     val tick = env.store.tick
-    val known = remember(tick) { env.store.cards().map { it.id }.toSet() }
+    val known = remember(tick) { env.store.cardIds().toSet() }
     val done = remember(tick) { env.store.doneIds() }
     var tab by rememberSaveable { mutableIntStateOf(0) }
     val tabs = listOf("Kelime", "Gramer", "Okuma", "Pratik")

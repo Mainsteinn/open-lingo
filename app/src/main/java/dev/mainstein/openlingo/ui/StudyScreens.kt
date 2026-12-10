@@ -1,6 +1,8 @@
 package dev.mainstein.openlingo.ui
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -29,7 +31,7 @@ import dev.mainstein.openlingo.data.Srs
 fun ReviewScreen() {
     val env = LocalEnv.current
     val tick = env.store.tick
-    val cards = remember(tick) { env.store.cards() }
+    val cards = remember(tick) { env.store.cards().toList() }
     val now = System.currentTimeMillis()
     val due = cards.count { it.due <= now }
     val mastered = cards.count { it.ivl >= 21 }
@@ -39,7 +41,7 @@ fun ReviewScreen() {
                 Text("$due", style = MaterialTheme.typography.displaySmall, color = MaterialTheme.colorScheme.onPrimaryContainer, fontWeight = FontWeight.Bold)
                 Text("kartın tekrar zamanı geldi", color = MaterialTheme.colorScheme.onPrimaryContainer)
                 Spacer(Modifier.height(14.dp))
-                Button(onClick = { env.go("reviewsession") }, enabled = due > 0, modifier = Modifier.fillMaxWidth().height(52.dp)) {
+                Button(onClick = { env.go("reviewsession") }, enabled = due > 0, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) {
                     Text(if (due > 0) "Tekrara başla" else "Şimdilik hepsi tamam")
                 }
             }
@@ -93,7 +95,7 @@ fun ReviewSession() {
         LinearProgressIndicator(progress = { pos / queue.size.toFloat() }, Modifier.fillMaxWidth(), drawStopIndicator = {})
         Spacer(Modifier.height(16.dp))
         Card(Modifier.fillMaxWidth().weight(1f), shape = RoundedCornerShape(28.dp)) {
-            Column(Modifier.fillMaxSize().padding(24.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
+            CenteredScroll(Modifier.fillMaxSize(), padding = 24.dp) {
                 LevelBadge(w.level, 30)
                 Spacer(Modifier.height(16.dp))
                 Text(if (reverse) w.tr else w.en, style = MaterialTheme.typography.headlineLarge, textAlign = TextAlign.Center)
@@ -111,7 +113,7 @@ fun ReviewSession() {
         }
         Spacer(Modifier.height(16.dp))
         if (!shown) {
-            Button(onClick = { shown = true }, Modifier.fillMaxWidth().height(56.dp).padding(bottom = 0.dp)) { Text("Cevabı göster") }
+            Button(onClick = { shown = true }, Modifier.fillMaxWidth().heightIn(min = 56.dp).padding(bottom = 0.dp)) { Text("Cevabı göster") }
             Spacer(Modifier.height(16.dp))
         } else {
             val grades = listOf("Tekrar" to Bad, "Zor" to Accent, "İyi" to MaterialTheme.colorScheme.primary, "Kolay" to Good)
@@ -124,7 +126,7 @@ fun ReviewSession() {
                             if (g == 0) queue.add(w.id)
                             pos++
                         },
-                        Modifier.weight(1f).height(64.dp), contentPadding = PaddingValues(4.dp),
+                        Modifier.weight(1f).heightIn(min = 64.dp), contentPadding = PaddingValues(4.dp),
                         colors = ButtonDefaults.buttonColors(containerColor = color), shape = RoundedCornerShape(16.dp)
                     ) {
                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
@@ -167,7 +169,7 @@ fun LessonScreen(id: String) {
         }
         if (lesson.questions.isNotEmpty()) item {
             Spacer(Modifier.height(8.dp))
-            Button(onClick = { env.go("lessonquiz/$id") }, Modifier.fillMaxWidth().height(56.dp)) {
+            Button(onClick = { env.go("lessonquiz/$id") }, Modifier.fillMaxWidth().heightIn(min = 56.dp)) {
                 Text("Alıştırmalara geç (${lesson.questions.size} soru)"); Spacer(Modifier.width(8.dp))
                 Icon(Icons.AutoMirrored.Rounded.ArrowForward, null)
             }
@@ -197,9 +199,12 @@ fun ReadingScreen(id: String) {
     var showTr by rememberSaveable { mutableStateOf(false) }
     DisposableEffect(Unit) { onDispose { env.speech.stop() } }
     val glossary = remember(id) {
-        val text = r.paragraphs.joinToString(" ").lowercase()
-        env.content.allWords.filter { it.level >= r.level && it.en.length > 3 && Regex("\\b" + Regex.escape(it.en.lowercase()) + "\\b").containsMatchIn(text) }
-            .distinctBy { it.en }.take(14)
+        val text = " " + normalize(r.paragraphs.joinToString(" ")) + " "
+        val tokens = text.split(' ').toHashSet()
+        env.content.allWords.asSequence()
+            .filter { it.level >= r.level && it.en.length > 3 }
+            .filter { w -> val e = normalize(w.en); if (' ' in e) text.contains(" $e ") else e in tokens }
+            .distinctBy { it.en }.take(16).toList()
     }
     Screen(r.title, subtitle = "${r.level} · ${r.titleTr}", actions = {
         IconButton(onClick = {
@@ -231,7 +236,7 @@ fun ReadingScreen(id: String) {
             }
         }
         if (r.questions.isNotEmpty()) item {
-            Button(onClick = { env.go("readingquiz/$id") }, Modifier.fillMaxWidth().height(56.dp)) { Text("Anlama soruları (${r.questions.size})") }
+            Button(onClick = { env.go("readingquiz/$id") }, Modifier.fillMaxWidth().heightIn(min = 56.dp)) { Text("Anlama soruları (${r.questions.size})") }
         }
     }
 }
