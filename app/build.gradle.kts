@@ -8,7 +8,9 @@ val ksPath: String? = System.getenv("OL_KEYSTORE")
 
 android {
     namespace = "dev.mainstein.openlingo"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 1 }
+    }
 
     defaultConfig {
         applicationId = "dev.mainstein.openlingo"
