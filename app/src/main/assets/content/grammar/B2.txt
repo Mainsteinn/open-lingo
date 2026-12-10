@@ -89,3 +89,53 @@ Bazı fiillerden sonra -ing ve to ile anlam değişir.
 ? I remember ___ him at the party, but I don't remember his name. | meeting | to meet | meet | met
 ? He stopped ___ coffee because of his heart. | drinking | to drink | drink | drank
 ? We stopped ___ a photo of the view. | to take | taking | take | took
+
+## b2-future-forms | Future continuous and future perfect | Gelecekte süren ve tamamlanmış eylem
+Future continuous (will be + -ing): gelecekte belli bir anda sürüyor olacak eylem.
+> This time tomorrow I'll be lying on the beach. = Yarın bu saatte kumsalda uzanıyor olacağım.
+Future perfect (will have + V3): gelecekte belli bir zamana kadar tamamlanmış olacak eylem.
+> By 2030, I will have finished university. = 2030'a kadar üniversiteyi bitirmiş olacağım.
+? Don't call at eight. We ___ dinner then. | will be having | will have had | have | are have
+? By the end of the month, she ___ here for ten years. | will have worked | will be work | works | is working
+? This time next week I ___ to Rome. | will be flying | will fly have | fly | am fly
+? By the time you arrive, I ___ the cake. | will have made | will make | make | am making
+
+## b2-non-defining | Non-defining relative clauses | Ek bilgi veren ilgi cümleleri
+Zaten belli olan bir isim hakkında ek bilgi verir; virgülle ayrılır ve "that" kullanılamaz.
+> My brother, who lives in Berlin, is an engineer. = Berlin'de yaşayan ağabeyim mühendis.
+> Istanbul, which has over 15 million people, is Turkey's largest city.
+which tüm cümleye de gönderme yapabilir.
+> He failed the exam, which surprised everyone. = Sınavda kaldı, bu da herkesi şaşırttı.
+? My car, ___ is ten years old, still runs well. | which | that | who | what
+? Our teacher, ___ is from Wales, speaks four languages. | who | that | which | whose
+? She didn't call me, ___ made me angry. | which | that | what | who
+? Ankara, ___ I was born, is the capital. | where | which | that | who
+
+## b2-had-better | Had better / would rather | Tavsiye ve tercih
+had better + fiil: güçlü tavsiye, yapılmazsa kötü sonuç olur. would rather + fiil: tercih.
+> You'd better hurry or you'll miss the bus. = Acele etsen iyi olur, yoksa otobüsü kaçıracaksın.
+> I'd rather stay at home tonight. = Bu gece evde kalmayı tercih ederim.
+> I'd rather you didn't tell anyone. = Kimseye söylemesen daha iyi olur.
+? You ___ take an umbrella. It's going to rain. | 'd better | 'd rather | better to | had to better
+? I'd rather ___ tea than coffee. | have | to have | having | had
+? We'd better ___ late. | not be | not to be | don't be | be not
+? I'd rather you ___ smoke here. | didn't | don't | not | won't
+
+## b2-narrative | Narrative tenses | Hikaye anlatım zamanları
+Hikayelerde past simple (ana olaylar), past continuous (arka plan) ve past perfect (daha önceki olaylar) birlikte kullanılır.
+> It was raining and people were hurrying home. Suddenly, I saw a man I had met years before.
+= Yağmur yağıyordu ve insanlar eve acele ediyordu. Birden yıllar önce tanıştığım bir adamı gördüm.
+? The sun ___ when we left the hotel. | was shining | had shone | shines | shone already
+? When I got to the station, the train ___. | had already left | already left | was leaving already | leaves
+? She ___ dinner when the lights went out. | was cooking | had cooked | cooks | is cooking
+? I didn't recognise him because he ___ a beard. | had grown | was grow | grows | has grown
+
+## b2-articles | Articles: advanced rules | Tanımlıklarda ileri kurallar
+- Genel kavramlar the almaz: Life is short. Love is blind.
+- Kurumlar asıl amacıyla: go to school / prison / hospital (the yok); ziyaret için: go to the school.
+- Nehirler, okyanuslar, sıradağlar, çoğul ülke adları the alır: the Nile, the Alps, the USA.
+- Göller, tek dağlar, çoğu ülke the almaz: Lake Van, Mount Ararat, Turkey.
+? ___ Thames flows through London. | The | A | - | An
+? She was taken to ___ hospital after the accident. | - | the a | a the | an
+? ___ honesty is the best policy. | - | The | A | An
+? We climbed ___ Mount Erciyes. | - | the | a | an

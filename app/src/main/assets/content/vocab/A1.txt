@@ -128,3 +128,49 @@ there | orada | Your bag is over there.
 near | yakın | The bank is near the station.
 left | sol | Turn left at the corner.
 right | sağ, doğru | The shop is on the right.
+# Giysiler
+shirt | gömlek | He is wearing a white shirt.
+dress | elbise | She has a beautiful red dress.
+shoes | ayakkabı | These shoes are new.
+jacket | ceket, mont | Take your jacket. It's cold.
+hat | şapka | I wear a hat in summer.
+trousers | pantolon | My trousers are black.
+bag | çanta | Her bag is very big.
+coat | palto | It's winter. Wear your coat.
+# Vücut
+body | vücut | Sport is good for your body.
+face | yüz | She has a pretty face.
+hair | saç | My sister has long hair.
+arm | kol | He broke his arm.
+leg | bacak | My legs are tired.
+foot | ayak | My foot hurts.
+mouth | ağız | Open your mouth, please.
+nose | burun | The dog has a black nose.
+ear | kulak | Rabbits have long ears.
+# Hayvanlar
+animal | hayvan | What is your favourite animal?
+dog | köpek | My dog is very friendly.
+cat | kedi | The cat is sleeping.
+bird | kuş | A bird is singing in the tree.
+horse | at | She can ride a horse.
+cow | inek | Cows give us milk.
+chicken | tavuk | We have chicken for dinner.
+# Günler ve aylar
+Monday | pazartesi | I start work on Monday.
+Friday | cuma | We go out on Friday night.
+Sunday | pazar | Sunday is a family day.
+January | ocak | It snows in January.
+June | haziran | School finishes in June.
+birthday | doğum günü | Happy birthday!
+# Sık kullanılan sıfat ve zarflar
+very | çok | It's very hot today.
+easy | kolay | This exercise is easy.
+difficult | zor | English is not difficult.
+fast | hızlı | He is a fast runner.
+slow | yavaş | The bus is very slow.
+long | uzun | It's a long road.
+short | kısa | The film is short.
+young | genç | My parents are young.
+favourite | en sevilen | Blue is my favourite colour.
+again | tekrar | Say it again, please.
+now | şimdi | I am busy now.

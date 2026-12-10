@@ -69,3 +69,44 @@ Tekrardan kaçınmak için so, not, do, one ve yardımcı fiiller kullanılır.
 ? I love jazz and ___ my wife. | so does | so do | so is | neither does
 ? "Are you ready?" "I think ___." | so | it | yes | that
 ? I didn't like the film and ___ did my brother. | neither | so | either | nor did
+
+## c1-future-in-past | Future in the past | Geçmişten bakınca gelecek
+Geçmişteki bir andan sonrası için was / were going to, would, was about to kullanılır.
+> I was going to call you, but I forgot. = Seni arayacaktım ama unuttum.
+> She knew she would become a doctor. = Doktor olacağını biliyordu.
+> We were about to leave when it started raining. = Tam çıkmak üzereydik ki yağmur başladı.
+? I ___ call you, but my phone died. | was going to | am going to | will | would have
+? He promised he ___ help us. | would | will | is going to | was
+? We were ___ to leave when the phone rang. | about | going about | near | soon
+? I thought it ___ rain, so I took an umbrella. | would | will | is going to | rains
+
+## c1-advanced-passive | Impersonal passive | Kişisiz edilgen yapılar
+Haber ve akademik dilde kaynak belirtmeden bilgi aktarmak için kullanılır.
+> It is believed that the painting was stolen. = Tablonun çalındığına inanılıyor.
+> The painting is believed to have been stolen. = Tablonun çalınmış olduğuna inanılıyor.
+> He is thought to be living abroad. = Yurt dışında yaşadığı düşünülüyor.
+? It ___ that the economy will grow next year. | is expected | expects | is expecting | expected
+? The suspect is believed ___ the country. | to have left | to leave yesterday | leaving | has left
+? She is said ___ a fortune. | to have made | that she made | making | made
+? The bridge ___ to be the oldest in Europe. | is thought | thinks | is thinking | thought
+
+## c1-compound-adjectives | Compound adjectives and collocations | Birleşik sıfatlar ve eşdizimler
+İki kelimeden oluşan sıfatlar kısa ve yoğun ifade sağlar: well-known, long-term, time-consuming, open-minded.
+> It's a time-consuming process. = Zaman alan bir süreç.
+> She is very open-minded. = Çok açık fikirli.
+Eşdizimler (collocations) kelimelerin doğal birlikteliğidir: make a decision, heavy rain, strong coffee, take a risk.
+> We need to make a decision. = Bir karar vermemiz gerekiyor.
+? We had ___ rain last night. | heavy | strong | big | hard
+? Let's not ___ any risks. | take | make | do | have
+? It was a ___ journey that took fifteen hours. | long-distance | distance-long | long-distanced | long distance's
+? Could you ___ me a favour? | do | make | take | give
+
+## c1-word-formation | Word formation | Kelime türetme
+Ön ekler ve son ekler kelimenin anlamını ve türünü değiştirir.
+- Olumsuz: un- (unhappy), in- (incorrect), im- (impossible), dis- (disagree), ir- (irregular), il- (illegal)
+- İsim: -ment (development), -ness (kindness), -ity (ability), -tion (education)
+- Sıfat: -ful (useful), -less (useless), -ous (dangerous), -able (comfortable)
+? It's ___ to park here. It's against the law. | illegal | unlegal | inlegal | dislegal
+? Her ___ surprised everyone. (kind) | kindness | kindment | kindity | kindful
+? This tool is completely ___. It doesn't work. | useless | useful | usable | unuse
+? Many people ___ with the new law. | disagree | unagree | inagree | misagree

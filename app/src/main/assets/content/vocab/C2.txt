@@ -23,7 +23,6 @@ nebulous | belirsiz, bulanık | The plans are still nebulous.
 salient | göze çarpan, belirgin | Let me summarise the salient points.
 contentious | tartışmalı | It's a contentious issue.
 # Nüanslı fiiller
-exacerbate | şiddetlendirmek | Stress can exacerbate the symptoms.
 obfuscate | bulanıklaştırmak, karıştırmak | Politicians often obfuscate the truth.
 corroborate | doğrulamak | The witness corroborated his story.
 circumvent | atlatmak, dolanmak | They found a way to circumvent the rules.
@@ -67,3 +66,33 @@ impunity | cezasızlık | They acted with impunity.
 zeitgeist | çağın ruhu | The film captured the zeitgeist.
 catharsis | arınma, katarsis | Writing was a kind of catharsis for her.
 propensity | eğilim | He has a propensity to exaggerate.
+# Akademik ve felsefi
+epistemology | bilgi felsefesi | Epistemology asks how we know things.
+axiom | aksiyom | It is taken as an axiom.
+tautology | totoloji, gereksiz tekrar | "Free gift" is a tautology.
+dogma | dogma | He rejected religious dogma.
+pedantic | bilgiçlik taslayan | Don't be so pedantic.
+sophistry | safsata | His argument was mere sophistry.
+# Edebi ve betimleyici
+languid | ağır, uyuşuk | It was a languid summer afternoon.
+mellifluous | tatlı, ahenkli | She has a mellifluous voice.
+ominous | uğursuz, kötü haber veren | There was an ominous silence.
+ethereal | uhrevi, narin | The music had an ethereal quality.
+desolate | ıssız, kimsesiz | It was a desolate landscape.
+opulent | gösterişli, zengin | They lived in an opulent palace.
+cacophony | kakofoni, ses karmaşası | A cacophony of car horns filled the street.
+# Tartışma ve retorik
+rhetoric | retorik, söz sanatı | His speech was full of empty rhetoric.
+polemic | polemik | She wrote a fierce polemic against the war.
+caveat | çekince, uyarı | There is one important caveat.
+concomitant | eşlik eden | Wealth and its concomitant problems.
+ostensibly | görünüşte | He was ostensibly there to help.
+irrefutable | çürütülemez | The evidence is irrefutable.
+moot point | tartışmalı konu | Whether it would have worked is a moot point.
+# Davranış ve ilişkiler
+obsequious | dalkavuk | The obsequious waiter bowed constantly.
+placate | yatıştırmak | He tried to placate the angry customers.
+ingratiate | yaranmaya çalışmak | He tried to ingratiate himself with the boss.
+ostracise | dışlamak | She was ostracised by her colleagues.
+recalcitrant | söz dinlemez | The recalcitrant pupil refused to work.
+equanimity | soğukkanlılık | She accepted the news with equanimity.

@@ -94,3 +94,52 @@ souvenir | hediyelik eşya | I bought a souvenir for my mother.
 guide | rehber | The guide spoke three languages.
 crowded | kalabalık | The beach was very crowded.
 explore | keşfetmek | We explored the old town.
+# Para ve bankacılık
+afford | (parası) yetmek | I can't afford a new car.
+borrow | ödünç almak | Can I borrow some money?
+lend | ödünç vermek | Could you lend me ten pounds?
+loan | kredi, borç | They took out a loan to buy a house.
+save | biriktirmek, kurtarmak | I'm saving for a holiday.
+spend | harcamak | How much did you spend?
+bill | fatura | We have to pay the electricity bill.
+debt | borç | He is in debt.
+account | hesap | I opened a bank account.
+tax | vergi | Everyone has to pay tax.
+# Suç ve hukuk
+steal | çalmak | Someone stole my wallet.
+thief | hırsız | The thief ran away.
+arrest | tutuklamak | The police arrested two men.
+witness | tanık | Was there a witness?
+law | kanun | It's against the law.
+court | mahkeme | The case went to court.
+guilty | suçlu | He was found guilty.
+punish | cezalandırmak | Children shouldn't be punished for mistakes.
+# Sağlık ve fitness
+injury | yaralanma | He missed the match because of an injury.
+recover | iyileşmek | She recovered quickly after the operation.
+exercise | egzersiz | Regular exercise keeps you healthy.
+appointment | randevu | I have a doctor's appointment at three.
+prescription | reçete | You need a prescription for this medicine.
+allergic | alerjik | I'm allergic to cats.
+stress | stres | Work causes a lot of stress.
+lose weight | kilo vermek | He wants to lose weight.
+# Ev ve şehir hayatı
+suburb | banliyö | They live in a quiet suburb.
+building | bina | The building has twenty floors.
+noisy | gürültülü | Our street is very noisy.
+public transport | toplu taşıma | Public transport is cheap here.
+facilities | olanaklar, tesisler | The hotel has excellent facilities.
+resident | sakin | Local residents complained about the noise.
+move | taşınmak | We moved to a new flat last year.
+landlord | ev sahibi | The landlord raised the rent.
+# Sık kullanılan sıfatlar
+amazing | muhteşem | The view was amazing.
+awful | berbat | The food was awful.
+dangerous | tehlikeli | It's dangerous to swim here.
+familiar | tanıdık | Your face looks familiar.
+huge | kocaman | They live in a huge house.
+necessary | gerekli | Is it necessary to book?
+ordinary | sıradan | It was just an ordinary day.
+strange | tuhaf | Something strange happened.
+useful | yararlı | This app is really useful.
+various | çeşitli | There are various ways to learn.

@@ -84,3 +84,50 @@ as long as | -diği sürece | You can go as long as you come back early.
 in addition | ek olarak | In addition, the hotel has a pool.
 on the other hand | öte yandan | On the other hand, it's very expensive.
 eventually | sonunda | We eventually found the hotel.
+# Çalışma hayatı
+promotion | terfi | She got a promotion last month.
+resign | istifa etmek | He resigned from his job.
+workload | iş yükü | My workload has doubled.
+flexible | esnek | I have flexible working hours.
+contract | sözleşme | Read the contract before you sign.
+candidate | aday | There are five candidates for the job.
+qualification | nitelik, diploma | What qualifications do you have?
+achieve | başarmak | She achieved all her goals.
+challenge | zorluk, meydan okuma | The new job is a real challenge.
+dismiss | işten çıkarmak | He was dismissed for being late.
+# Teknoloji ve internet
+artificial intelligence | yapay zeka | Artificial intelligence is changing many jobs.
+data | veri | The company collects a lot of data.
+security | güvenlik | Online security is very important.
+hack | bilgisayara sızmak | Their website was hacked.
+innovation | yenilik | The company is known for innovation.
+virtual | sanal | We had a virtual meeting.
+breakthrough | çığır açan buluş | It was a breakthrough in medicine.
+access | erişim | Everyone should have access to the internet.
+user-friendly | kullanımı kolay | The app is very user-friendly.
+# Çevre ve iklim
+global warming | küresel ısınma | Global warming is melting the ice.
+emissions | salınım | We must reduce carbon emissions.
+renewable | yenilenebilir | Wind is a renewable energy source.
+endangered | nesli tükenmekte olan | Tigers are an endangered species.
+drought | kuraklık | The drought destroyed the crops.
+flood | sel | The flood damaged many homes.
+sustainable | sürdürülebilir | We need sustainable solutions.
+fossil fuels | fosil yakıtlar | Fossil fuels pollute the air.
+# Duygu ve ilişkiler
+admire | hayran olmak | I really admire my teacher.
+betray | ihanet etmek | He felt betrayed by his best friend.
+cope with | başa çıkmak | She is coping well with the stress.
+encourage | cesaretlendirmek | My parents always encouraged me.
+offend | gücendirmek | I didn't mean to offend you.
+rely on | güvenmek, bel bağlamak | You can always rely on me.
+regret | pişman olmak | I regret saying that.
+appreciate | takdir etmek | I really appreciate your help.
+# Sık kullanılan zarflar
+apparently | görünüşe göre | Apparently, the meeting is cancelled.
+definitely | kesinlikle | I'll definitely come.
+gradually | yavaş yavaş | The weather gradually improved.
+hardly | neredeyse hiç | I could hardly hear him.
+obviously | açıkça | Obviously, he was lying.
+recently | son zamanlarda | I've been busy recently.
+roughly | aşağı yukarı | It costs roughly a hundred euros.

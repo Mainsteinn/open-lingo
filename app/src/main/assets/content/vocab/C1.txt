@@ -83,3 +83,36 @@ reluctant | isteksiz | He was reluctant to help.
 prevalent | yaygın | This disease is prevalent in hot countries.
 tedious | sıkıcı, bıktırıcı | Filling in forms is tedious.
 thorough | eksiksiz, titiz | The police made a thorough search.
+# Siyaset ve toplum
+legislation | mevzuat | New legislation was introduced.
+referendum | referandum | The country held a referendum.
+sovereignty | egemenlik | The issue of national sovereignty.
+bureaucracy | bürokrasi | Bureaucracy slows everything down.
+grassroots | tabandan gelen | It started as a grassroots movement.
+marginalised | dışlanmış | Marginalised groups need support.
+consensus | uzlaşı | There is no consensus on the issue.
+unprecedented | eşi görülmemiş | The crisis is unprecedented.
+# Bilim ve araştırma
+empirical | deneysel, gözleme dayalı | We need empirical evidence.
+methodology | yöntem bilimi | The methodology was criticised.
+correlation | ilişki, bağıntı | There is a strong correlation between them.
+variable | değişken | We controlled for several variables.
+peer review | hakem değerlendirmesi | The study passed peer review.
+replicate | tekrarlamak (deney) | Other scientists could not replicate the results.
+anomaly | anormallik, sapma | The data showed an anomaly.
+# Duygu ve tutum nüansları
+apprehensive | endişeli, tedirgin | I'm apprehensive about the interview.
+indifferent | kayıtsız | He seemed indifferent to the news.
+nostalgic | nostaljik | The song made me nostalgic.
+overwhelmed | bunalmış | I felt overwhelmed by the work.
+resentful | içerlemiş, kırgın | She was resentful of his success.
+sceptical | şüpheci | I'm sceptical about the claims.
+ambivalent | kararsız, iki duygulu | She feels ambivalent about moving.
+# İş ve ekonomi
+acquisition | satın alma | The acquisition cost billions.
+asset | varlık | Our staff are our greatest asset.
+liability | yükümlülük | The company has huge liabilities.
+merger | birleşme | The merger created a giant firm.
+volatile | oynak, değişken | The market is very volatile.
+lucrative | kazançlı | It's a lucrative business.
+downturn | gerileme | Sales fell during the downturn.

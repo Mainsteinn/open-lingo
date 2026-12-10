@@ -99,3 +99,57 @@ already | zaten, çoktan | I have already finished.
 still | hâlâ | Are you still at work?
 soon | yakında | See you soon!
 ago | önce (zaman) | I moved here two years ago.
+# Mutfak ve yemek
+recipe | tarif | This is my grandmother's recipe.
+boil | kaynatmak | Boil the water first.
+fry | kızartmak | Fry the onions in oil.
+bake | fırında pişirmek | I baked a cake for her birthday.
+slice | dilim | Can I have a slice of bread?
+spoon | kaşık | I need a spoon for my soup.
+plate | tabak | Put the plates on the table.
+salt | tuz | Pass me the salt, please.
+sugar | şeker | I don't take sugar in my tea.
+vegetables | sebzeler | Eat more vegetables.
+delicious | lezzetli | The soup was delicious.
+# Ev işleri ve ev
+furniture | mobilya | We bought new furniture.
+sofa | kanepe | The cat is on the sofa.
+fridge | buzdolabı | There's some milk in the fridge.
+washing machine | çamaşır makinesi | The washing machine is broken.
+floor | zemin, kat | The keys are on the floor.
+wall | duvar | There's a picture on the wall.
+rent | kira, kiralamak | The rent is very high.
+neighbourhood | mahalle | It's a quiet neighbourhood.
+tidy | düzenli, toplamak | Please tidy your room.
+upstairs | üst kat | My bedroom is upstairs.
+# İş ve meslekler
+engineer | mühendis | My brother is an engineer.
+nurse | hemşire | The nurse was very kind.
+lawyer | avukat | You should talk to a lawyer.
+waiter | garson | The waiter brought our food.
+farmer | çiftçi | The farmer gets up very early.
+police officer | polis memuru | Ask the police officer.
+company | şirket | She works for a big company.
+earn | kazanmak (para) | How much do you earn?
+busy | meşgul | I'm busy this afternoon.
+boss | patron | My boss is on holiday.
+# Ulaşım
+traffic | trafik | The traffic is terrible today.
+station | istasyon | Meet me at the station.
+flight | uçuş | Our flight is at ten.
+platform | peron | The train leaves from platform 3.
+driver | sürücü | The driver stopped the bus.
+bicycle | bisiklet | I go to school by bicycle.
+miss | kaçırmak, özlemek | Hurry or we'll miss the train.
+catch | yakalamak, binmek | I need to catch the 8 o'clock bus.
+far | uzak | Is it far from here?
+corner | köşe | The shop is on the corner.
+# Zaman ifadeleri
+early | erken | I got up early today.
+late | geç | Sorry I'm late.
+during | sırasında | Don't talk during the film.
+until | -e kadar | Wait until I come back.
+last | son, geçen | I saw him last week.
+next | gelecek, sonraki | See you next year.
+once | bir kez | I go to the gym once a week.
+twice | iki kez | I've been there twice.
