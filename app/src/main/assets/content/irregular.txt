@@ -1,0 +1,105 @@
+be | was/were | been | olmak
+beat | beat | beaten | yenmek, dövmek
+become | became | become | olmak, haline gelmek
+begin | began | begun | başlamak
+bend | bent | bent | bükmek
+bet | bet | bet | bahse girmek
+bite | bit | bitten | ısırmak
+blow | blew | blown | esmek, üflemek
+break | broke | broken | kırmak
+bring | brought | brought | getirmek
+build | built | built | inşa etmek
+burn | burnt/burned | burnt/burned | yakmak
+buy | bought | bought | satın almak
+catch | caught | caught | yakalamak
+choose | chose | chosen | seçmek
+come | came | come | gelmek
+cost | cost | cost | mal olmak
+cut | cut | cut | kesmek
+deal | dealt | dealt | ilgilenmek, dağıtmak
+dig | dug | dug | kazmak
+do | did | done | yapmak
+draw | drew | drawn | çizmek
+dream | dreamt/dreamed | dreamt/dreamed | rüya görmek
+drink | drank | drunk | içmek
+drive | drove | driven | sürmek
+eat | ate | eaten | yemek
+fall | fell | fallen | düşmek
+feed | fed | fed | beslemek
+feel | felt | felt | hissetmek
+fight | fought | fought | savaşmak, kavga etmek
+find | found | found | bulmak
+fly | flew | flown | uçmak
+forbid | forbade | forbidden | yasaklamak
+forget | forgot | forgotten | unutmak
+forgive | forgave | forgiven | affetmek
+freeze | froze | frozen | donmak
+get | got | got/gotten | almak, elde etmek
+give | gave | given | vermek
+go | went | gone | gitmek
+grow | grew | grown | büyümek, yetiştirmek
+hang | hung | hung | asmak
+have | had | had | sahip olmak
+hear | heard | heard | duymak
+hide | hid | hidden | saklamak
+hit | hit | hit | vurmak
+hold | held | held | tutmak
+hurt | hurt | hurt | incitmek, acımak
+keep | kept | kept | tutmak, saklamak
+know | knew | known | bilmek
+lay | laid | laid | sermek, yatırmak
+lead | led | led | yönetmek, liderlik etmek
+learn | learnt/learned | learnt/learned | öğrenmek
+leave | left | left | ayrılmak, bırakmak
+lend | lent | lent | ödünç vermek
+let | let | let | izin vermek
+lie | lay | lain | uzanmak
+lose | lost | lost | kaybetmek
+make | made | made | yapmak, üretmek
+mean | meant | meant | anlamına gelmek
+meet | met | met | tanışmak, buluşmak
+pay | paid | paid | ödemek
+put | put | put | koymak
+quit | quit | quit | bırakmak
+read | read | read | okumak
+ride | rode | ridden | binmek, sürmek
+ring | rang | rung | çalmak (zil)
+rise | rose | risen | yükselmek
+run | ran | run | koşmak
+say | said | said | söylemek
+see | saw | seen | görmek
+seek | sought | sought | aramak
+sell | sold | sold | satmak
+send | sent | sent | göndermek
+set | set | set | kurmak, ayarlamak
+shake | shook | shaken | sallamak
+shine | shone | shone | parlamak
+shoot | shot | shot | ateş etmek
+show | showed | shown | göstermek
+shut | shut | shut | kapatmak
+sing | sang | sung | şarkı söylemek
+sink | sank | sunk | batmak
+sit | sat | sat | oturmak
+sleep | slept | slept | uyumak
+slide | slid | slid | kaymak
+speak | spoke | spoken | konuşmak
+spend | spent | spent | harcamak, geçirmek
+spread | spread | spread | yaymak
+stand | stood | stood | ayakta durmak
+steal | stole | stolen | çalmak (hırsızlık)
+stick | stuck | stuck | yapıştırmak
+sting | stung | stung | sokmak (arı)
+strike | struck | struck | vurmak, grev yapmak
+swear | swore | sworn | yemin etmek, küfretmek
+swim | swam | swum | yüzmek
+take | took | taken | almak, götürmek
+teach | taught | taught | öğretmek
+tear | tore | torn | yırtmak
+tell | told | told | anlatmak, söylemek
+think | thought | thought | düşünmek
+throw | threw | thrown | fırlatmak
+understand | understood | understood | anlamak
+wake | woke | woken | uyanmak
+wear | wore | worn | giymek
+win | won | won | kazanmak
+write | wrote | written | yazmak

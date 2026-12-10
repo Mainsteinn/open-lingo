@@ -160,7 +160,7 @@ fun ListeningScreen(level: String) {
         }
     }
     PlainScreen("Dinleme pratiği", "$level · Hoparlöre dokunarak tekrar dinleyebilirsin") {
-        QuizRunner(items, xpPerCorrect = 3)
+        QuizRunner(items, xpPerCorrect = 3, onAnswer = { item, ok -> if (ok) env.store.addCard(item.key) else env.store.markWrong(item.key) })
     }
 }
 

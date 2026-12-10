@@ -160,6 +160,8 @@ fun HomeScreen() {
                 Triple("Sözlük", Icons.Rounded.Search, "dictionary"),
                 Triple("Kalıplar", Icons.Rounded.Forum, "phrases"),
                 Triple("Dinleme", Icons.Rounded.Headphones, "listen/$level"),
+                Triple("Cümle kurma", Icons.Rounded.Extension, "order/$level"),
+                Triple("Düzensiz fiiller", Icons.Rounded.TableChart, "irregular"),
                 Triple("Seviye testi", Icons.Rounded.Quiz, "placement")
             )
             Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -210,6 +212,9 @@ fun LearnScreen() {
         }
         item {
             RowItem("Günlük kalıplar", "${env.content.phrases.size} hazır ifade, kategorilere göre", icon = Icons.Rounded.Forum) { env.go("phrases") }
+        }
+        item {
+            RowItem("Düzensiz fiiller", "${env.content.verbs.size} fiilin V1 / V2 / V3 halleri ve testi", icon = Icons.Rounded.TableChart) { env.go("irregular") }
         }
     }
 }
@@ -263,6 +268,7 @@ fun LevelScreen(level: String) {
             else -> {
                 item { RowItem("Karışık kelime testi", "Seviyedeki tüm kelimelerden 15 soru", icon = Icons.Rounded.Bolt) { env.go("quiz/$level/-1") } }
                 item { RowItem("Dinleme pratiği", "Duyduğunu seç ya da yaz", icon = Icons.Rounded.Headphones) { env.go("listen/$level") } }
+                item { RowItem("Cümle kurma", "Karışık kelimelerden doğru cümleyi oluştur", icon = Icons.Rounded.Extension) { env.go("order/$level") } }
                 item {
                     RowItem("$level seviye sınavı", if ("exam:$level" in done) "Geçildi · %${env.store.doneScore("exam:$level")}" else "%70 ile geç, sonraki seviyeyi aç",
                         icon = Icons.Rounded.EmojiEvents) { env.go("levelquiz/$level") }

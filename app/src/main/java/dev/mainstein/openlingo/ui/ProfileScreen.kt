@@ -12,7 +12,12 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.style.TextAlign
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import android.os.Build
+import dev.mainstein.openlingo.Reminder
 import androidx.compose.ui.unit.dp
 import dev.mainstein.openlingo.data.LEVELS
 import java.time.LocalDate
@@ -29,6 +34,12 @@ fun ProfileScreen() {
     val cards = remember(tick) { s.cards().toList() }
     val done = remember(tick) { s.doneIds() }
     var confirmReset by remember { mutableStateOf(false) }
+    val ctx = LocalContext.current
+    var remindOn by remember { mutableStateOf(Reminder.enabled(ctx)) }
+    var remindHour by remember { mutableIntStateOf(Reminder.hour(ctx)) }
+    val askPermission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
+        remindOn = granted; Reminder.set(ctx, granted, remindHour)
+    }
     val tr = Locale.forLanguageTag("tr")
 
     Screen("Profil", back = false) {
@@ -109,6 +120,22 @@ fun ProfileScreen() {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Text("Kelimeleri otomatik seslendir", Modifier.weight(1f), style = MaterialTheme.typography.titleMedium)
                     Switch(checked = s.autoPlay, onCheckedChange = { s.autoPlay = it })
+                }
+                Spacer(Modifier.height(12.dp))
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Column(Modifier.weight(1f)) {
+                        Text("Günlük hatırlatma", style = MaterialTheme.typography.titleMedium)
+                        Text("Hedefini tamamlamadıysan bildirim gönderir", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                    Switch(checked = remindOn, onCheckedChange = { on ->
+                        if (on && Build.VERSION.SDK_INT >= 33) askPermission.launch(android.Manifest.permission.POST_NOTIFICATIONS)
+                        else { remindOn = on; Reminder.set(ctx, on, remindHour) }
+                    })
+                }
+                if (remindOn) FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    listOf(9, 13, 18, 20, 22).forEach { h ->
+                        FilterChip(selected = remindHour == h, onClick = { remindHour = h; Reminder.set(ctx, true, h) }, label = { Text("%02d:00".format(h)) })
+                    }
                 }
                 Spacer(Modifier.height(12.dp))
                 Text("Tema", style = MaterialTheme.typography.titleMedium)

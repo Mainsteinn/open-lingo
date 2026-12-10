@@ -1,4 +1,4 @@
-@file:OptIn(ExperimentalMaterial3Api::class)
+@file:OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 
 package dev.mainstein.openlingo.ui
 
@@ -201,6 +201,14 @@ sealed class QuizItem {
         override val answer: String, val options: List<String>, val speak: String? = null, val hidePrompt: Boolean = false
     ) : QuizItem()
 
+    /** Put the shuffled words of a sentence in the right order. */
+    data class Order(
+        override val key: String, val prompt: String, val hint: String? = null,
+        override val answer: String, val speak: String? = null
+    ) : QuizItem() {
+        val tokens: List<String> = answer.split(" ").filter { it.isNotBlank() }
+    }
+
     /** Free typing, compared loosely (case, punctuation and extra spaces ignored). */
     data class Typing(
         override val key: String, val prompt: String, val hint: String? = null,
@@ -234,16 +242,15 @@ fun QuizRunner(
     }
     val item = items[index]
     val shuffled = remember(index, items) { (item as? QuizItem.Choice)?.options?.distinct()?.shuffled() ?: emptyList() }
-    val speakText = when (item) { is QuizItem.Choice -> item.speak; is QuizItem.Typing -> item.speak }
+    val speakText = when (item) { is QuizItem.Choice -> item.speak; is QuizItem.Typing -> item.speak; is QuizItem.Order -> item.speak }
+    val order = remember(index, items) { mutableStateListOf<Int>() }
+    val orderPool = remember(index, items) { (item as? QuizItem.Order)?.tokens?.indices?.shuffled() ?: emptyList() }
     LaunchedEffect(index) { if (speakText != null && env.store.autoPlay) env.say(speakText) }
 
     fun submit(value: String) {
         if (picked != null) return
         picked = value
-        val ok = when (item) {
-            is QuizItem.Choice -> value == item.answer
-            is QuizItem.Typing -> normalize(value) == normalize(item.answer)
-        }
+        val ok = isCorrect(item, value)
         if (ok) { correct++; env.store.addXp(xpPerCorrect) }
         onAnswer(item, ok)
     }
@@ -256,8 +263,8 @@ fun QuizRunner(
         Spacer(Modifier.height(4.dp))
         Text("${index + 1} / ${items.size}", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()).padding(top = 12.dp, bottom = 12.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            val prompt = when (item) { is QuizItem.Choice -> item.prompt; is QuizItem.Typing -> item.prompt }
-            val hint = when (item) { is QuizItem.Choice -> item.hint; is QuizItem.Typing -> item.hint }
+            val prompt = when (item) { is QuizItem.Choice -> item.prompt; is QuizItem.Typing -> item.prompt; is QuizItem.Order -> item.prompt }
+            val hint = when (item) { is QuizItem.Choice -> item.hint; is QuizItem.Typing -> item.hint; is QuizItem.Order -> item.hint }
             if (hint != null) Text(hint, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
             if (speakText != null) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
@@ -278,6 +285,24 @@ fun QuizRunner(
                         else -> OptState.Dim
                     }) { submit(opt) }
                 }
+                is QuizItem.Order -> {
+                    Surface(shape = RoundedCornerShape(16.dp), color = MaterialTheme.colorScheme.surfaceVariant, modifier = Modifier.fillMaxWidth().heightIn(min = 64.dp)) {
+                        FlowRow(Modifier.padding(10.dp), horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                            order.toList().forEach { ti ->
+                                AssistChip(onClick = { if (picked == null) order.remove(ti) }, label = { Text(item.tokens[ti]) })
+                            }
+                        }
+                    }
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        orderPool.filter { it !in order }.forEach { ti ->
+                            SuggestionChip(onClick = { if (picked == null) order.add(ti) }, label = { Text(item.tokens[ti], style = MaterialTheme.typography.bodyLarge) })
+                        }
+                    }
+                    if (picked == null) Button(
+                        onClick = { submit(order.joinToString(" ") { item.tokens[it] }) },
+                        enabled = order.size == item.tokens.size, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)
+                    ) { Text("Kontrol et") }
+                }
                 is QuizItem.Typing -> {
                     OutlinedTextField(
                         value = typed, onValueChange = { if (picked == null) typed = it },
@@ -291,10 +316,7 @@ fun QuizRunner(
             }
         }
         AnimatedVisibility(picked != null) {
-            val ok = picked != null && when (item) {
-                is QuizItem.Choice -> picked == item.answer
-                is QuizItem.Typing -> normalize(picked!!) == normalize(item.answer)
-            }
+            val ok = picked?.let { isCorrect(item, it) } ?: false
             Column(
                 Modifier.fillMaxWidth().padding(bottom = 16.dp).clip(RoundedCornerShape(20.dp))
                     .background((if (ok) Good else Bad).copy(alpha = 0.14f)).padding(16.dp)
@@ -311,6 +333,13 @@ fun QuizRunner(
             }
         }
     }
+}
+
+fun isCorrect(item: QuizItem, value: String): Boolean = when (item) {
+    is QuizItem.Choice -> value == item.answer
+    is QuizItem.Typing -> normalize(value) == normalize(item.answer) ||
+        item.answer.split("/").any { normalize(it) == normalize(value) }
+    is QuizItem.Order -> normalize(value) == normalize(item.answer)
 }
 
 enum class OptState { Idle, Right, Wrong, Dim }

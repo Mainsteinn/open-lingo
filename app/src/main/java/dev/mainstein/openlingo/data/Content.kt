@@ -41,6 +41,8 @@ data class Reading(
 
 data class Phrase(val category: String, val en: String, val tr: String)
 
+data class Verb(val base: String, val past: String, val participle: String, val tr: String)
+
 data class PlacementItem(val level: String, val q: Question)
 
 class Content(
@@ -48,7 +50,8 @@ class Content(
     val lessons: Map<String, List<Lesson>>,
     val readings: Map<String, List<Reading>>,
     val phrases: List<Phrase>,
-    val placement: List<PlacementItem>
+    val placement: List<PlacementItem>,
+    val verbs: List<Verb>
 ) {
     val allWords: List<Word> = LEVELS.flatMap { l -> topics[l].orEmpty().flatMap { it.words } }
     val wordById: Map<String, Word> = allWords.associateBy { it.id }
@@ -70,7 +73,11 @@ class Content(
                 val p = line.split("|").map { it.trim() }
                 if (p.size >= 4 && p[0] in LEVELS) PlacementItem(p[0], Question(p[1], p[2], p.drop(2))) else null
             }
-            return Content(topics, lessons, readings, phrases, placement)
+            val verbs = read("content/irregular.txt").mapNotNull { line ->
+                val p = line.split("|").map { it.trim() }
+                if (p.size >= 4) Verb(p[0], p[1], p[2], p[3]) else null
+            }
+            return Content(topics, lessons, readings, phrases, placement, verbs)
         }
 
         private fun question(line: String): Question? {

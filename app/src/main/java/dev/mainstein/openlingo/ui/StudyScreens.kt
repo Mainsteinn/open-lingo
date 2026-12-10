@@ -53,6 +53,10 @@ fun ReviewScreen() {
                 Stat("$mastered", "Kalıcı", Icons.Rounded.Verified, Good, Modifier.weight(1f))
             }
         }
+        val hard = cards.count { it.lapses > 0 }
+        if (hard > 0) item {
+            RowItem("Zor kelimelerim", "$hard kelimede en az bir kez yanıldın, özel pratik yap", icon = Icons.Rounded.Psychology) { env.go("mistakes") }
+        }
         item {
             SectionTitle("Seviyelere göre deste")
         }

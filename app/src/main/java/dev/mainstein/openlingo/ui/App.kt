@@ -102,6 +102,10 @@ fun App(store: Store, speech: Speech) {
                     composable("dictionary") { DictionaryScreen() }
                     composable("phrases") { PhrasesScreen() }
                     composable("phrases/{i}", listOf(navArgument("i") { type = NavType.IntType })) { PhraseCategoryScreen(it.arguments?.getInt("i") ?: 0) }
+                    composable("irregular") { IrregularScreen() }
+                    composable("irregularquiz") { IrregularQuizScreen() }
+                    composable("order/{lvl}") { SentenceOrderScreen(it.arguments?.getString("lvl") ?: "A1") }
+                    composable("mistakes") { MistakesScreen() }
                     composable("levelquiz/{lvl}") { LevelExamScreen(it.arguments?.getString("lvl") ?: "A1") }
                 }
             }
