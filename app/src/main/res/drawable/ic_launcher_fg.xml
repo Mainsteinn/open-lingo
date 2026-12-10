@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- speech bubble -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M30,34h48a6,6 0,0 1,6 6v26a6,6 0,0 1,-6 6H52l-12,10v-10h-10a6,6 0,0 1,-6 -6V40a6,6 0,0 1,6 -6z"/>
+    <!-- letters "Ab" as bars -->
+    <path android:fillColor="#3949D6"
+        android:pathData="M38,64l7,-20h4l7,20h-4.5l-1.5,-4.5h-6.5L42.5,64zM45,56h4.2L47,49.2z"/>
+    <path android:fillColor="#FF8A3D"
+        android:pathData="M60,44h4v7.5c1.2,-1.3 2.8,-2 4.6,-2c4,0 6.6,3.2 6.6,7.4s-2.6,7.4 -6.6,7.4c-1.9,0 -3.5,-0.8 -4.6,-2.1V64h-4zM68,53.2c-2.3,0 -4,1.6 -4,3.9s1.7,3.9 4,3.9s3.8,-1.6 3.8,-3.9s-1.5,-3.9 -3.8,-3.9z"/>
+</vector>
