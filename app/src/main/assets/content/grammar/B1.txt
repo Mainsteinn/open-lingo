@@ -104,3 +104,67 @@ too + sıfat: gereğinden fazla. sıfat + enough: yeterince. enough + isim.
 ? She isn't tall ___ to reach the shelf. | enough | too | very | so
 ? Have we got ___ chairs for everyone? | enough | too | too many enough | very
 ? It's ___ cold to swim today. | too | enough | so much | many
+
+## b1-pp-continuous | Present Perfect Continuous | Geçmişten beri süren eylem
+have / has been + fiil-ing. Geçmişte başlayıp hâlâ süren ya da az önce bitmiş ve etkisi görülen eylemler için kullanılır; sürece vurgu yapar.
+> I have been waiting for an hour. = Bir saattir bekliyorum.
+> You look tired. Have you been running? = Yorgun görünüyorsun, koşuyor muydun?
+- Sonuca vurgu: I have read three books. Sürece vurgu: I have been reading all day.
+? She ___ English for three years. | has been learning | is learning | learns | learned since
+? How long ___ you been living here? | have | has | are | did
+? It ___ all morning. The streets are wet. | has been raining | rains | is raining | rained since
+? I've been ___ this book for weeks. | reading | read | to read | reads
+
+## b1-second-conditional | Second conditional | 2. tip koşul
+Şimdiki zamanda gerçek dışı ya da düşük olasılıklı durumlar: If + past simple, would + fiil.
+> If I won the lottery, I would buy a house. = Piyangoyu kazansam bir ev alırdım.
+> If I were you, I'd study more. = Senin yerinde olsam daha çok çalışırdım.
+- "If I were" resmi ve doğru kabul edilir; "If I was" konuşmada da duyulur.
+? If I ___ more time, I would learn to play the piano. | had | have | will have | would have
+? What would you do if you ___ a ghost? | saw | see | will see | seen
+? If she lived nearer, we ___ her more often. | would visit | will visit | visit | visited
+? If I ___ you, I would apologise. | were | am | be | will be
+
+## b1-question-tags | Question tags | Onay soruları (değil mi?)
+Olumlu cümleye olumsuz, olumsuz cümleye olumlu etiket eklenir. Yardımcı fiil kullanılır.
+> You're Turkish, aren't you? = Türksün, değil mi?
+> She doesn't eat meat, does she? = Et yemiyor, değil mi?
+> They went home, didn't they? = Eve gittiler, değil mi?
+- I am → aren't I? : I'm right, aren't I?
+? It's cold today, ___? | isn't it | is it | doesn't it | wasn't it
+? You can swim, ___? | can't you | can you | don't you | aren't you
+? He didn't call, ___? | did he | didn't he | does he | was he
+? I'm late, ___? | aren't I | am I | amn't I | isn't I
+
+## b1-reflexive | Reflexive pronouns | Dönüşlü zamirler
+myself, yourself, himself, herself, itself, ourselves, yourselves, themselves. Eylemi yapan ile etkilenen aynı kişi olduğunda ya da vurgu için kullanılır.
+> I cut myself. = Kendimi kestim.
+> She made the cake herself. = Pastayı kendisi yaptı.
+> Help yourself! = Buyrun, kendiniz alın.
+- by myself = tek başıma
+? He hurt ___ playing football. | himself | him | his | hisself
+? We painted the house ___. | ourselves | ourself | us | our
+? Did you make this ___? | yourself | you | your | yours
+? She lives by ___. | herself | her | hers | sheself
+
+## b1-indirect-questions | Indirect questions | Kibar (dolaylı) sorular
+Kibar soru sorarken "Could you tell me / Do you know..." sonrası düz cümle sırası kullanılır.
+> Where is the station? → Could you tell me where the station is? = İstasyonun nerede olduğunu söyleyebilir misiniz?
+> Does the shop open on Sunday? → Do you know if the shop opens on Sunday?
+? Could you tell me where ___? | the bank is | is the bank | the bank | does the bank
+? Do you know what time ___? | the film starts | does the film start | starts the film | the film does start
+? I wonder ___ she is coming. | if | that | what | does
+? Can you tell me how much ___? | this costs | does this cost | costs this | this does cost
+
+## b1-phrasal-verbs | Common phrasal verbs | Sık kullanılan öbek fiiller
+Fiil + edat birleşerek yeni anlam kazanır.
+- look for = aramak, look after = bakmak, look up = (sözlükte) aramak
+- get up = kalkmak, give up = bırakmak, turn on / off = açmak / kapatmak
+- find out = öğrenmek, pick up = almak, put on = giymek
+> I'm looking for my keys. = Anahtarlarımı arıyorum.
+> Can you turn off the light? = Işığı kapatabilir misin?
+> She looks after her grandmother. = Büyükannesine bakıyor.
+? Can you ___ my cat while I'm away? | look after | look for | look up | look at
+? I ___ smoking last year. | gave up | gave in | gave out | gave off
+? Please ___ the TV. I'm trying to sleep. | turn off | turn up | turn in | turn over
+? I need to ___ what time the train leaves. | find out | find up | find in | find off

@@ -139,3 +139,75 @@ Yakındaki tek şey için this, uzaktaki tek şey için that kullanılır. Çoğ
 ? Look at ___ mountain over there! | that | this | these | those
 ? ___ apples are very sweet. (elimdekiler) | These | This | That | Those
 ? Is ___ your bag over there? | that | these | those | them
+
+## a1-have-got | Have got | Sahip olmak (have got)
+İngiliz İngilizcesinde sahiplik için "have got" çok kullanılır. he / she / it ile "has got" olur.
+> I have got a new bike. = Yeni bir bisikletim var.
+> She has got two brothers. = Onun iki erkek kardeşi var.
+Olumsuz: haven't got / hasn't got. Soru: Have you got...?
+> Have you got a pen? = Kalemin var mı?
+- Amerikan İngilizcesinde daha çok "Do you have...?" kullanılır.
+? She ___ got long hair. | has | have | is | does
+? ___ you got a car? | Have | Has | Do | Are
+? We ___ got any milk. | haven't | hasn't | don't | aren't
+? My brother ___ a new phone. | has got | have got | got has | is got
+
+## a1-questions | Question words | Soru kelimeleri
+- What = ne, Where = nerede, When = ne zaman, Who = kim
+- Why = neden, How = nasıl, How old = kaç yaşında, How much / How many = ne kadar / kaç tane
+- Which = hangisi, Whose = kimin
+> Where do you live? = Nerede yaşıyorsun?
+> Why are you sad? = Neden üzgünsün?
+> How many brothers have you got? = Kaç erkek kardeşin var?
+? ___ is your birthday? In May. | When | Where | Who | What
+? ___ is that man? He's my uncle. | Who | What | Where | Which
+? ___ old are you? | How | What | Which | Who
+? ___ do you live? In Izmir. | Where | When | What | Why
+? ___ are you late? Because the bus was late. | Why | How | Where | What
+
+## a1-present-continuous | Present Continuous (intro) | Şimdiki zaman (giriş)
+Şu an olan eylemler için am / is / are + fiil-ing kullanılır.
+> I am eating. = Yemek yiyorum.
+> She is reading a book. = O kitap okuyor.
+> They aren't sleeping. = Onlar uyumuyor.
+> Are you listening? = Dinliyor musun?
+- -e ile bitenler e'yi atar: make → making
+- Kısa ünlü + ünsüz ile bitenler son harfi ikiler: run → running, sit → sitting
+? Look! The cat ___ on the sofa. | is sleeping | sleeps | sleep | sleeping
+? We ___ dinner now. | are having | have | has | having
+? What ___ you doing? | are | is | do | does
+? He is ___ in the park. | running | runing | runs | run
+
+## a1-conjunctions | And, but, or, because | Basit bağlaçlar
+- and = ve (ekleme)
+- but = ama (zıtlık)
+- or = veya (seçenek)
+- because = çünkü (neden)
+> I like tea and coffee. = Çay ve kahve severim.
+> It's small but nice. = Küçük ama güzel.
+> Do you want tea or coffee? = Çay mı kahve mi istersin?
+> I'm happy because it's Friday. = Mutluyum çünkü cuma.
+? I like cats ___ I don't like dogs. | but | and | or | because
+? Would you like water ___ juice? | or | but | and | because
+? I'm tired ___ I worked all day. | because | but | or | so but
+? She speaks English ___ French. | and | but | or | because
+
+## a1-pronunciation | Pronunciation: tricky sounds | Telaffuz: zor sesler
+Türkçede olmayan bazı sesler İngilizcede anlamı değiştirir. Örneklere dokunup dinle ve tekrar et.
+### "th" sesi
+Dil ucu dişlerin arasına konur. "think" (sert, sessiz) ile "this" (yumuşak, sesli) farklıdır.
+> think, three, thank you = düşünmek, üç, teşekkürler
+> this, that, mother = bu, şu, anne
+### Uzun ve kısa "i"
+> ship / sheep = gemi / koyun
+> live / leave = yaşamak / ayrılmak
+### "w" ve "v"
+"w" sesinde dudaklar yuvarlanır, alt dudak dişe değmez.
+> wine / vine = şarap / asma
+> west / vest = batı / yelek
+### Sessiz harfler
+> knife, write, hour, listen = k, w, h ve t okunmaz
+? In "knife", which letter is silent? | k | n | f | e
+? Which word has a long "ee" sound? | sheep | ship | sit | live
+? In "listen", which letter is silent? | t | s | l | n
+? Which word starts with a "th" sound? | three | tree | free | see

@@ -2,9 +2,14 @@ name: Android
 
 on:
   push:
-    branches: ["**"]
+    branches: [main, "claude/**"]
     tags: ["v*"]
+  pull_request:
   workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 permissions:
   contents: write

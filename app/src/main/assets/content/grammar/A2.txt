@@ -120,3 +120,63 @@ Bazı fiillerden sonra -ing, bazılarından sonra to + fiil gelir.
 ? She wants ___ a doctor. | to become | becoming | become | becomes
 ? Have you finished ___? | eating | to eat | eat | ate
 ? We decided ___ at home. | to stay | staying | stay | stayed
+
+## a2-adverbs-manner | Adverbs of manner | Durum zarfları (-ly)
+Bir eylemin nasıl yapıldığını anlatır. Genellikle sıfat + -ly ile yapılır.
+> slow → slowly, careful → carefully, happy → happily
+Düzensizler: good → well, fast → fast, hard → hard, late → late.
+> She speaks English very well. = Çok iyi İngilizce konuşuyor.
+> Please drive carefully. = Lütfen dikkatli sür.
+- Sıfat ismi niteler (a quick answer), zarf fiili niteler (he answered quickly).
+? He plays the piano very ___. | well | good | goodly | best
+? Please speak ___. The baby is sleeping. | quietly | quiet | quieter | quietness
+? She is a ___ driver. | careful | carefully | care | carefulness
+? He works very ___. | hard | hardly | harder than | hardy
+
+## a2-past-ability | Could / was able to | Geçmişte yapabilmek
+can'in geçmişi could'dur. Belirli bir durumda başarılan iş için was / were able to tercih edilir.
+> I could swim when I was five. = Beş yaşımda yüzebiliyordum.
+> The fire was big, but everyone was able to escape. = Yangın büyüktü ama herkes kaçmayı başardı.
+? When I was young, I ___ run very fast. | could | can | can't to | could to
+? She ___ speak French as a child. | couldn't | can't | not could | couldn't to
+? Despite the storm, we ___ reach the village. | were able to | could able | can | able
+
+## a2-possessive-pronouns | Possessive pronouns | İyelik zamirleri
+İsim tekrarını önlemek için kullanılır: mine, yours, his, hers, ours, theirs.
+> This bag is mine. = Bu çanta benim.
+> Is this pen yours? = Bu kalem senin mi?
+- Whose is this? = Bu kimin?
+? This book isn't mine. It's ___. (onun - kadın) | hers | her | she | her's
+? Whose is this car? It's ___. | ours | our | us | we
+? Is this coat ___? | yours | your | you | you're
+? That house is ___. (onların) | theirs | their | them | they
+
+## a2-would-like | Would like / Let's | İstek ve öneri
+"would like" kibar istek bildirir; "Let's" ve "Shall we" öneri yapar.
+> I'd like a coffee, please. = Bir kahve rica ediyorum.
+> Would you like to come? = Gelmek ister misin?
+> Let's go to the cinema. = Hadi sinemaya gidelim.
+> Shall we start? = Başlayalım mı?
+? ___ you like some tea? | Would | Do | Are | Will
+? I'd like ___ a room for tonight. | to book | booking | book | booked
+? ___ go out tonight! | Let's | Let | Shall | We
+? ___ we order pizza? | Shall | Let's | Would like | Do like
+
+## a2-prepositions-movement | Prepositions of movement | Hareket edatları
+into (içine), out of (dışına), across (karşıya), along (boyunca), through (içinden), up / down (yukarı / aşağı), over (üzerinden), past (yanından geçip).
+> The cat jumped onto the table. = Kedi masanın üstüne atladı.
+> We walked along the river. = Nehir boyunca yürüdük.
+> The train went through the tunnel. = Tren tünelden geçti.
+? She walked ___ the room and sat down. | into | out of | across of | along
+? We drove ___ the tunnel. | through | across | over | into
+? Go ___ the bank and turn left. | past | through | into | along of
+? The children ran ___ the stairs. | up | over | through | across
+
+## a2-too-either | So / too / either / neither | Ben de, ben de değil
+Olumlu cümleye katılmak: too / So do I. Olumsuz cümleye katılmak: either / Neither do I.
+> "I love pizza." "Me too. / So do I." = Ben de.
+> "I don't like fish." "Me neither. / Neither do I." = Ben de sevmem.
+? "I'm hungry." "So ___ I." | am | do | have | is
+? "I can't swim." "Neither ___ I." | can | do | am | can't
+? "She doesn't smoke." "Her husband doesn't ___." | either | too | neither | so
+? "I went to Rome." "So ___ I." | did | do | was | went
