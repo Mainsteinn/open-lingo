@@ -29,3 +29,18 @@ Maria
 ? Where does Maria work? | at a bookshop | at a restaurant | at a school | at a bank
 ? What is Mrs Clark like? | strict but fair | very funny | lazy | unfriendly
 ? What does Maria suggest? | having lunch together | going to the cinema | visiting a museum | working together
+
+## a2-d1 | Dialogue: At the Doctor's | Diyalog: Doktorda
+Doctor: Good afternoon. What seems to be the problem?
+Ahmet: I've had a terrible headache for three days, and I feel very tired.
+Doctor: Do you have a fever?
+Ahmet: Yes, a little. It was 38 degrees this morning.
+Doctor: Are you sleeping well?
+Ahmet: Not really. I've been working late every night this week.
+Doctor: I think you've got the flu. Stay in bed for a few days, drink lots of water and take this medicine twice a day.
+Ahmet: Should I go to work tomorrow?
+Doctor: No, you shouldn't. Rest is the best medicine.
+? How long has Ahmet had a headache? | three days | one week | two hours | a month
+? Why isn't he sleeping well? | He has been working late. | His bed is old. | His neighbours are noisy. | He drinks coffee.
+? How often should he take the medicine? | twice a day | once a week | three times a day | every hour
+? What does the doctor say about work? | He shouldn't go tomorrow. | He should go early. | He must work from home. | He can go after lunch.

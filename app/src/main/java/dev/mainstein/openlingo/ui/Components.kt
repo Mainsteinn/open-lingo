@@ -63,7 +63,7 @@ fun Screen(
                 title = {
                     Column {
                         Text(title, maxLines = 1, style = MaterialTheme.typography.titleLarge)
-                        if (subtitle != null) Text(subtitle, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1)
+                        if (subtitle != null) Text(subtitle, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 2)
                     }
                 },
                 navigationIcon = {

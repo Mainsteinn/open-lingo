@@ -27,3 +27,30 @@ There isn't a garden, but there is a small balcony with flowers.
 ? How many rooms are there? | three | two | four | five
 ? What can the writer see from the window? | the sea | a park | a garden | the street
 ? What colour is the kitchen? | yellow | white | blue | green
+
+## a1-d1 | Dialogue: At the Cafe | Diyalog: Kafede
+Waiter: Good morning! What would you like?
+Selin: Hello. A cup of tea, please.
+Waiter: Small or large?
+Selin: Large, please. And a cheese sandwich.
+Waiter: Anything else?
+Selin: No, thank you. How much is it?
+Waiter: That's six pounds fifty.
+Selin: Here you are. Thank you!
+? What does Selin drink? | tea | coffee | water | juice
+? What size is the drink? | large | small | medium | extra large
+? What does she eat? | a cheese sandwich | a salad | a cake | soup
+? How much does she pay? | six pounds fifty | five pounds | six pounds | seven pounds fifty
+
+## a1-d2 | Dialogue: Meeting a New Classmate | Diyalog: Yeni sınıf arkadaşı
+Emre: Hi! Are you new here?
+Lucy: Yes, I am. My name's Lucy.
+Emre: Nice to meet you, Lucy. I'm Emre. Where are you from?
+Lucy: I'm from Canada, but I live in Istanbul now.
+Emre: Do you speak Turkish?
+Lucy: A little. I can say "merhaba" and "teşekkürler"!
+Emre: That's great. Come on, the class is in room twelve.
+? Where is Lucy from? | Canada | England | Turkey | America
+? Where does Lucy live now? | Istanbul | Ankara | Toronto | London
+? How much Turkish does Lucy speak? | a little | none | a lot | perfectly
+? Which room is the class in? | twelve | two | twenty | ten

@@ -27,3 +27,17 @@ Still, supporters believe the idea will spread, just as the five-day week replac
 ? What did most companies decide at the end of the trial? | to continue with the four-day week | to return to five days | to close | to cut salaries
 ? Why is the system difficult for hospitals? | They need to be open on fixed days. | Doctors don't want it. | It's illegal. | They have too many staff.
 ? What historical change do supporters compare it to? | the move from a six-day to a five-day week | the invention of the internet | the end of factories | working from home
+
+## b2-d1 | Dialogue: Complaining About a Service | Diyalog: Şikayet
+Customer: Hello, I'm calling about my internet connection. It's been cutting out several times a day for over a week.
+Agent: I'm sorry to hear that. Could I have your account number, please?
+Customer: It's 4-4-7-1-9. I've already restarted the router more times than I can count.
+Agent: Thank you. I can see there has been some maintenance work in your area, which may have caused the problem.
+Customer: Well, nobody informed me. I work from home, so this has been really frustrating.
+Agent: I completely understand. I'll arrange for a technician to visit tomorrow morning, and we'll give you a 20% discount on this month's bill.
+Customer: I appreciate that. Could you send me a confirmation by email?
+Agent: Of course. You'll receive it within the hour.
+? How long has the problem lasted? | over a week | one day | a month | two hours
+? What may have caused the problem? | maintenance work in the area | a broken router | an unpaid bill | bad weather
+? Why is the customer especially frustrated? | He works from home. | He has children. | He missed a film. | He is on holiday.
+? What does the company offer? | a technician visit and a discount | a new router only | a full refund | nothing

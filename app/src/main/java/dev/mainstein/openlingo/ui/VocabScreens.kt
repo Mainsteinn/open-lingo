@@ -46,7 +46,7 @@ fun TopicScreen(level: String, index: Int) {
         item {
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 Button(onClick = { env.go("cards/$level/$index") }, Modifier.weight(1f).heightIn(min = 52.dp)) {
-                    Icon(Icons.Rounded.Style, null); Spacer(Modifier.width(8.dp)); Text("Kartlarla öğren")
+                    Icon(Icons.Rounded.Style, null); Spacer(Modifier.width(8.dp)); Text("Öğren")
                 }
                 FilledTonalButton(onClick = { env.go("quiz/$level/$index") }, Modifier.weight(1f).heightIn(min = 52.dp)) {
                     Icon(Icons.Rounded.Bolt, null); Spacer(Modifier.width(8.dp)); Text("Test et")

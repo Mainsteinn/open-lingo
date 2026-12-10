@@ -27,3 +27,17 @@ Don't be afraid of making mistakes. Every mistake is a chance to learn. As one t
 ? Why is daily study better than weekly study? | The brain needs repetition. | It's cheaper. | Teachers prefer it. | It's more fun.
 ? What keeps adults motivated? | clear goals | free time | their parents | exams only
 ? What is the teacher's message about mistakes? | Everyone who speaks makes mistakes. | Mistakes are bad. | Never speak before you're perfect. | Only children make mistakes.
+
+## b1-d1 | Dialogue: A Job Interview | Diyalog: İş görüşmesi
+Interviewer: So, tell me a little about yourself.
+Defne: I graduated in marketing two years ago, and since then I've been working for a small travel company in Izmir.
+Interviewer: Why do you want to leave your current job?
+Defne: I've learned a lot, but I'm looking for new challenges. Your company works with international clients, and I'd like to use my English and French more.
+Interviewer: What would you say is your biggest weakness?
+Defne: I sometimes find it hard to say no, so I take on too much work. I'm learning to prioritise better.
+Interviewer: And where do you see yourself in five years?
+Defne: I hope I'll be leading a team and managing my own campaigns.
+? What did Defne study? | marketing | tourism | French | law
+? Why does she want to leave her job? | She wants new challenges. | Her salary is low. | She doesn't like her boss. | The company is closing.
+? What is her biggest weakness? | She finds it hard to say no. | She is often late. | She can't speak French. | She doesn't like teamwork.
+? Where does she see herself in five years? | leading a team | living abroad | running a hotel | studying again

@@ -73,5 +73,5 @@ class ScreenshotTest {
     fun tablet() = walk("tablet", "Öğren", "B2 · Orta üstü", "Pratik", "Cümle kurma")
 
     @Test @Config(qualifiers = "w780dp-h360dp-xxhdpi")
-    fun phoneLandscape() = walk("landscape", "Öğren", "A1 · Başlangıç", "Selamlaşma", "Kartlarla öğren")
+    fun phoneLandscape() = walk("landscape", "Öğren", "A1 · Başlangıç", "Selamlaşma", "Öğren")
 }

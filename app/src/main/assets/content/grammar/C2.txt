@@ -60,3 +60,25 @@ Aynı anlam farklı resmiyet düzeylerinde ifade edilebilir. C2 düzeyinde bağl
 ? The formal equivalent of "put off" is ___. | postpone | delay off | set back | hold up on
 ? The formal equivalent of "find out" is ___. | ascertain | look out | figure | get to know
 ? The formal equivalent of "get in touch" is ___. | contact | touch base | reach | call up
+
+## c2-subtle-modals | Nuanced modal meanings | Kiplerde ince anlamlar
+- needn't have + V3: yapıldı ama gerek yoktu. didn't need to: gerek yoktu (yapılıp yapılmadığı belirsiz / yapılmadı).
+- would: geçmişteki alışkanlık ya da inatçı davranış (He would keep interrupting!).
+- may well / might well: güçlü olasılık. could have + V3: gerçekleşmeyen olasılık.
+> You needn't have bought flowers, but thank you! = Çiçek almana gerek yoktu ama teşekkürler!
+> She would sit by the window for hours. = Saatlerce pencerenin yanında otururdu.
+> The project may well be delayed. = Projenin gecikmesi oldukça olası.
+? We ___ hurried. The train was late anyway. | needn't have | didn't need | mustn't have | couldn't
+? As a child, he ___ spend hours drawing. | would | used | was | will
+? You were lucky. You ___ been seriously hurt. | could have | must have | should have | needn't have
+? It ___ rain later, so take a coat. | may well | may good | must well | will may
+
+## c2-fronting | Fronting and inversion after adverbials | Öne alma
+Vurgu ya da edebi etki için yer/yön zarfları ve bazı öğeler başa alınabilir; bazen özne-fiil yer değiştirir.
+> Into the room walked a tall stranger. = Odaya uzun boylu bir yabancı girdi.
+> Strange as it may seem, I enjoyed the exam. = Tuhaf görünse de sınavdan keyif aldım.
+> So tired was she that she fell asleep at once. = O kadar yorgundu ki hemen uyuyakaldı.
+? Down the hill ___ the children. | ran | the children ran | did run | run did
+? ___ as it sounds, it's true. | Strange | Strangely | Stranger | Strangeness
+? So loud ___ the music that we couldn't talk. | was | it was | were | did
+? Rich ___, he is not happy. | though he is | he is though | though is he | is he though
