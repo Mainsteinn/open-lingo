@@ -60,7 +60,7 @@ class ScreenshotTest {
     @Test @Config(qualifiers = "w393dp-h852dp-xxhdpi")
     fun phoneVocab() = walk("phone-vocab", "Öğren", "A2 · Temel", "Alışveriş", "Test et")
 
-    @Test @Config(qualifiers = "w393dp-h852dp-xxhdpi-night")
+    @Test @Config(qualifiers = "w393dp-h852dp-night-xxhdpi")
     fun phoneGrammarDark() = walk("phone-grammar", "Öğren", "A1 · Başlangıç", "Gramer", "Olmak", "Alıştırmalara geç")
 
     @Test @Config(qualifiers = "w393dp-h852dp-xxhdpi")
