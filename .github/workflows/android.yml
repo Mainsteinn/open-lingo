@@ -24,6 +24,17 @@ jobs:
           distribution: temurin
           java-version: "17"
       - uses: gradle/actions/setup-gradle@v6
+      - name: Read version
+        id: ver
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=$(tr -d ' \n' < version.txt)
+          echo "name=$V" >> "$GITHUB_OUTPUT"
+          # Publish a release when version.txt names a version that has no release yet.
+          if [ "${{ github.event_name }}" = push ] && ! gh release view "v$V" -R "${{ github.repository }}" >/dev/null 2>&1; then
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+          fi
       - name: Restore signing key
         env:
           KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
@@ -31,7 +42,7 @@ jobs:
           if [ -n "$KEYSTORE_B64" ]; then
             echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/release.jks"
             echo "OL_KEYSTORE=$RUNNER_TEMP/release.jks" >> "$GITHUB_ENV"
-          elif [[ "$GITHUB_REF" == refs/tags/v* ]]; then
+          elif [[ "$GITHUB_REF" == refs/tags/v* || "${{ steps.ver.outputs.publish }}" == true ]]; then
             echo "::error::Release builds need the KEYSTORE_B64 secret"; exit 1
           fi
       - name: Build release APK
@@ -40,7 +51,7 @@ jobs:
           OL_KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
           OL_KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
           OL_VERSION_CODE: ${{ github.run_number }}
-          OL_VERSION_NAME: ${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || format('0.0.{0}-dev', github.run_number) }}
+          OL_VERSION_NAME: ${{ steps.ver.outputs.publish == 'true' && steps.ver.outputs.name || format('{0}-dev.{1}', steps.ver.outputs.name, github.run_number) }}
         run: |
           chmod +x gradlew
           ./gradlew --no-daemon testDebugUnitTest -Proborazzi.test.record=true assembleRelease
@@ -67,8 +78,11 @@ jobs:
           git add -A && git commit -qm "Screenshots for ${GITHUB_SHA::7}"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ci-screenshots
       - name: Publish release
-        if: startsWith(github.ref, 'refs/tags/v')
+        if: startsWith(github.ref, 'refs/tags/v') || steps.ver.outputs.publish == 'true'
         uses: softprops/action-gh-release@v3
         with:
+          tag_name: v${{ steps.ver.outputs.name }}
+          target_commitish: ${{ github.sha }}
+          name: Open Lingo ${{ steps.ver.outputs.name }}
           files: out/*.apk
           generate_release_notes: true
