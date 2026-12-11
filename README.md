@@ -1,34 +1,85 @@
-# Open Lingo
+<p align="center"><img src="docs/banner.svg" alt="Open Lingo" width="100%"></p>
 
-Türkçe konuşanlar için **tamamen çevrimdışı** İngilizce öğrenme uygulaması (Android).
+<p align="center">
+  <img alt="Android 8+" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white">
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-2.5-7F52FF?logo=kotlin&logoColor=white">
+  <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white">
+  <img alt="Offline" src="https://img.shields.io/badge/internet-gerekmez-1FA971">
+  <img alt="No tracking" src="https://img.shields.io/badge/reklam%20%26%20takip-yok-E0457B">
+</p>
 
-- **A1 → C2** altı seviye: konulara ayrılmış kelimeler, Türkçe anlatımlı gramer dersleri, okuma metinleri
-- **Aralıklı tekrar** (SM-2 tabanlı) kelime destesi
-- Kelime testleri: çoktan seçmeli, dinleyip seçme, yazma, boşluk doldurma
-- **Dinleme ve dikte** pratiği, cihazın kendi metin okuma motoruyla telaffuz (ABD / İngiliz aksanı)
-- Seviye belirleme testi ve her seviye için geçme sınavı
-- Günlük hedef, seri, XP, istatistikler; sözlük ve günlük kalıplar
-- İnternet izni yok, reklam yok, veri toplamaz
+<p align="center"><b>Türkçe konuşanlar için tamamen çevrimdışı, reklamsız İngilizce öğrenme uygulaması.</b><br>
+Kelime, gramer, okuma, dinleme ve konuşma kalıpları tek uygulamada; her şey telefonunda kalır.</p>
+
+<p align="center"><a href="../../releases/latest"><b>⬇ Son APK'yı indir</b></a></p>
+
+---
+
+## Ekran görüntüleri
+
+<p align="center">
+  <img src="docs/screenshots/phone-vocab-00.png" width="24%" alt="Bugün">
+  <img src="docs/screenshots/phone-vocab-01.png" width="24%" alt="Seviyeler">
+  <img src="docs/screenshots/phone-grammar-04.png" width="24%" alt="Gramer dersi">
+  <img src="docs/screenshots/phone-vocab-04.png" width="24%" alt="Kelime testi">
+</p>
+<p align="center">
+  <img src="docs/screenshots/phone-reading-04.png" width="24%" alt="Okuma">
+  <img src="docs/screenshots/phone-practice-02.png" width="24%" alt="Aralıklı tekrar">
+  <img src="docs/screenshots/phone-grammar-05.png" width="24%" alt="Koyu tema alıştırma">
+</p>
+<p align="center"><img src="docs/screenshots/tablet-00.png" width="60%" alt="Tablet ve katlanabilir"></p>
+
+## Neler var?
+
+| | |
+|---|---|
+| 📚 **A1 → C2 müfredatı** | CEFR, British Council/EAQUALS Core Inventory, Cambridge English Profile ve MEB programına göre düzenlenmiş ~790 kelime, 88 gramer dersi, 25 okuma ve diyalog |
+| 🇹🇷 **Türkçe anlatım** | Her gramer konusu Türkçe açıklama ve sesli örneklerle; "Türklerin sık yaptığı hatalar" ve yanıltıcı kelimeler bölümleri |
+| 🧠 **Aralıklı tekrar** | SM-2 tabanlı kelime destesi; zorlandığın kelimeler sık, bildiklerin seyrek gelir |
+| ✍️ **Alıştırma türleri** | Çoktan seçmeli, yazma, boşluk doldurma, dinleyip seçme, dikte, cümle kurma |
+| 🎧 **Dinleme ve telaffuz** | Cihazın kendi ses motoruyla Amerikan / İngiliz aksanı, ayarlanabilir hız |
+| 🎯 **Seviye testleri** | Başlangıç seviye belirleme testi ve her seviyenin sonunda geçme sınavı |
+| 🔥 **Motivasyon** | Günlük hedef, seri, XP, haftalık grafik, günlük hatırlatma |
+| 📖 **Ek araçlar** | Çevrimdışı sözlük, 105 düzensiz fiil, 92 günlük konuşma kalıbı |
+| 📱 **Her cihaz** | Telefon, tablet, yatay ekran, koyu tema; katlanabilirlerde masa ve kitap duruşu |
+
+## Gizlilik ve güvenlik
+
+- **İnternet izni yok.** Uygulama ağa hiç bağlanamaz; tüm içerik APK'nın içindedir.
+- Hesap, reklam, analitik ya da takip kodu yoktur. İlerleme yalnızca cihazda (SQLite) tutulur.
+- Sürümler R8 ile küçültülür, kayıt (log) çağrıları silinir, APK imzalıdır (sertifika: `CN=Mainstein`).
+- Bağımlılıklar Dependabot ile haftalık güncellenir.
 
 ## Kurulum
 
-[Releases](../../releases) sayfasından son `open-lingo-x.y.z.apk` dosyasını indirip telefonda açın
-(bilinmeyen kaynaklardan yüklemeye izin vermeniz gerekebilir).
+1. [Releases](../../releases/latest) sayfasından `open-lingo-x.y.z.apk` dosyasını indir.
+2. Telefonda dosyayı aç; gerekirse "bilinmeyen kaynaklardan yükleme" iznini ver.
+3. Yeni sürümler aynı anahtarla imzalıdır, eskisinin üzerine kurulur ve ilerlemen korunur.
+
+> Ses çıkmıyorsa: Ayarlar → Erişilebilirlik → Metin okuma çıkışı bölümünden İngilizce ses paketini indir.
 
 ## Geliştirme
 
-Kotlin + Jetpack Compose, minSdk 26. İçerik `app/src/main/assets/content/` altında düz metin dosyalarıdır:
+Kotlin 2.5 · Jetpack Compose (Material 3) · AGP 9.5 · minSdk 26 · targetSdk 36
+
+```bash
+./gradlew testDebugUnitTest   # içerik doğrulama + ekran görüntüsü testleri (Robolectric/Roborazzi)
+./gradlew assembleRelease
+```
+
+İçerik `app/src/main/assets/content/` altında düz metin dosyalarıdır; yeni ders ya da kelime eklemek için kod yazmak gerekmez:
 
 | Dosya | Biçim |
 |---|---|
 | `vocab/A1.txt` | `# Konu` başlıkları, satırlar `word \| türkçe \| example sentence` |
-| `grammar/A1.txt` | `## id \| English title \| Türkçe başlık`, paragraflar, `- madde`, `> example = örnek`, `? soru \| doğru \| yanlış \| yanlış` |
+| `grammar/A1.txt` | `## id \| English title \| Türkçe başlık`, paragraflar, `- madde`, `### alt başlık`, `> example = örnek`, `? soru \| doğru \| yanlış \| yanlış` |
 | `reading/A1.txt` | `## id \| Title \| Başlık`, paragraflar, `?` soruları |
 | `phrases.txt` | `# Kategori`, satırlar `english \| türkçe` |
+| `irregular.txt` | `base \| past \| participle \| türkçe` |
 | `placement.txt` | `SEVİYE \| soru \| doğru \| yanlış...` |
 
-`./gradlew testReleaseUnitTest` tüm içeriğin hatasız ayrıştırıldığını denetler.
-`v*` etiketi gönderildiğinde GitHub Actions imzalı APK'yı derleyip Release'e ekler.
+**Sürüm çıkarmak:** `version.txt` içindeki numarayı artırıp `main`'e göndermek yeterli; GitHub Actions imzalı APK'yı derleyip Release açar.
 
 ---
-Mainstein
+<p align="center">Mainstein</p>

@@ -32,7 +32,7 @@ jobs:
           V=$(tr -d ' \n' < version.txt)
           echo "name=$V" >> "$GITHUB_OUTPUT"
           # Publish a release when version.txt names a version that has no release yet.
-          if [ "${{ github.event_name }}" = push ] && ! gh release view "v$V" -R "${{ github.repository }}" >/dev/null 2>&1; then
+          if [ "${{ github.ref }}" = refs/heads/main ] && ! gh release view "v$V" -R "${{ github.repository }}" >/dev/null 2>&1; then
             echo "publish=true" >> "$GITHUB_OUTPUT"
           fi
       - name: Restore signing key

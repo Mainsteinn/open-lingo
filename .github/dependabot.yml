@@ -2,12 +2,14 @@ version: 2
 updates:
   - package-ecosystem: gradle
     directory: /
+    target-branch: main
     schedule: { interval: weekly }
     groups:
       android:
         patterns: ["*"]
   - package-ecosystem: github-actions
     directory: /
+    target-branch: main
     schedule: { interval: monthly }
     groups:
       actions:
