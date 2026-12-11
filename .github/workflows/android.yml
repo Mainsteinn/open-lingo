@@ -18,12 +18,12 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-java@v6
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with:
           distribution: temurin
           java-version: "17"
-      - uses: gradle/actions/setup-gradle@v6
+      - uses: gradle/actions/setup-gradle@9de80aa3c95575db3e2f0b073e31fbed0151b9b6 # v6.5.0
       - name: Read version
         id: ver
         env:
@@ -57,11 +57,28 @@ jobs:
           ./gradlew --no-daemon testDebugUnitTest -Proborazzi.test.record=true assembleRelease
           mkdir -p out
           cp app/build/outputs/apk/release/*.apk "out/open-lingo-${OL_VERSION_NAME#v}.apk"
-      - uses: actions/upload-artifact@v7
+      - name: Verify signature and write checksums
+        env:
+          EXPECTED_CERT: 9f75840e6e6341fd35350876ea9dfb4e7bbeff387917ce09e581499205cf9e7a
+        run: |
+          APK=$(ls out/*.apk)
+          SIGNER=$(ls "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)
+          CERT=$("$SIGNER" verify --print-certs "$APK" | sed -n 's/.*certificate SHA-256 digest: //p' | head -1)
+          echo "Signer certificate SHA-256: $CERT"
+          if [[ "${{ steps.ver.outputs.publish }}" == true || "$GITHUB_REF" == refs/tags/v* ]] && [ "$CERT" != "$EXPECTED_CERT" ]; then
+            echo "::error::Release APK is not signed with the Open Lingo key"; exit 1
+          fi
+          SUM=$(sha256sum "$APK" | cut -d' ' -f1)
+          echo "$SUM  $(basename "$APK")" > "$APK.sha256"
+          printf '**APK SHA-256:** `%s`\n\n**İmza sertifikası SHA-256:** `%s`\n\nDoğrulama: `sha256sum %s` ve `apksigner verify --print-certs %s`\n' \
+            "$SUM" "$CERT" "$(basename "$APK")" "$(basename "$APK")" > out/notes.md
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: open-lingo-apk
-          path: out/*.apk
-      - uses: actions/upload-artifact@v7
+          path: |
+            out/*.apk
+            out/*.sha256
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:
           name: screenshots
@@ -79,10 +96,13 @@ jobs:
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ci-screenshots
       - name: Publish release
         if: startsWith(github.ref, 'refs/tags/v') || steps.ver.outputs.publish == 'true'
-        uses: softprops/action-gh-release@v3
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         with:
           tag_name: v${{ steps.ver.outputs.name }}
           target_commitish: ${{ github.sha }}
           name: Open Lingo ${{ steps.ver.outputs.name }}
-          files: out/*.apk
+          files: |
+            out/*.apk
+            out/*.sha256
+          body_path: out/notes.md
           generate_release_notes: true

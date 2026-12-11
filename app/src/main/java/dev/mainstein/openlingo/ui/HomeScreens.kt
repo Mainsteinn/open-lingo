@@ -308,7 +308,7 @@ fun LevelScreen(level: String) {
             0 -> {
                 val topics = env.content.topics[level].orEmpty()
                 if (topics.isEmpty()) item { EmptyNote("Bu seviyede kelime yok.") }
-                items(topics) { t ->
+                items(topics, key = { it.index }) { t ->
                     val k = t.words.count { it.id in known }
                     RowItem(t.name, "${t.words.size} kelime · $k öğrenildi", icon = Icons.Rounded.Translate,
                         progress = k / t.words.size.toFloat(),
@@ -330,7 +330,7 @@ fun LevelScreen(level: String) {
             2 -> {
                 val rs = env.content.readings[level].orEmpty()
                 if (rs.isEmpty()) item { EmptyNote("Bu seviyede okuma yok.") }
-                items(rs) { r ->
+                items(rs, key = { it.id }) { r ->
                     RowItem(r.title, r.titleTr + " · ${r.paragraphs.joinToString(" ").split(" ").size} kelime", icon = Icons.Rounded.AutoStories,
                         trailing = { if (r.id in done) Icon(Icons.Rounded.CheckCircle, null, tint = Good) }
                     ) { env.go("reading/${r.id}") }

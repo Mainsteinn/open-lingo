@@ -49,6 +49,8 @@ Kelime, gramer, okuma, dinleme ve konuşma kalıpları tek uygulamada; her şey 
 - **İnternet izni yok.** Uygulama ağa hiç bağlanamaz; tüm içerik APK'nın içindedir.
 - Hesap, reklam, analitik ya da takip kodu yoktur. İlerleme yalnızca cihazda (SQLite) tutulur.
 - Sürümler R8 ile küçültülür, kayıt (log) çağrıları silinir, APK imzalıdır (sertifika: `CN=Mainstein`).
+- İmza sertifikası SHA-256 parmak izi: `9F:75:84:0E:6E:63:41:FD:35:35:08:76:EA:9D:FB:4E:7B:BE:FF:38:79:17:CE:09:E5:81:49:92:05:CF:9E:7A`. CI her sürümde bunu doğrular; her Release'te APK'nın SHA-256 özeti (`.sha256` dosyası ve sürüm notu) bulunur.
+- CI'daki tüm GitHub Actions adımları commit SHA'sına sabitlenmiştir; Dependabot yalnızca yama (patch) güncellemelerini otomatik birleştirir.
 - Bağımlılıklar Dependabot ile haftalık güncellenir.
 
 ## Kurulum
