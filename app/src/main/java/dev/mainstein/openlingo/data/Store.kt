@@ -103,9 +103,11 @@ class Store(ctx: Context) : SQLiteOpenHelper(ctx.applicationContext, "lingo.db",
     var rate: Float
         get() = prefs.getFloat("rate", 0.9f).coerceIn(0.5f, 1.5f)
         set(v) { prefs.edit().putFloat("rate", v).apply(); changed() }
-    var theme: Int // 0 system, 1 light, 2 dark
-        get() = prefs.getInt("theme", 0).coerceIn(0, 2)
-        set(v) { prefs.edit().putInt("theme", v).apply(); changed() }
+    /** 0 system, 1 light, 2 dark. Backed by its own state so only the theme recomposes when it changes. */
+    private var themeState by mutableIntStateOf(prefs.getInt("theme", 0).coerceIn(0, 2))
+    var theme: Int
+        get() = themeState
+        set(v) { themeState = v.coerceIn(0, 2); prefs.edit().putInt("theme", themeState).apply(); changed() }
     var autoPlay: Boolean
         get() = prefs.getBoolean("autoplay", true)
         set(v) { prefs.edit().putBoolean("autoplay", v).apply(); changed() }
@@ -191,6 +193,7 @@ class Store(ctx: Context) : SQLiteOpenHelper(ctx.applicationContext, "lingo.db",
     fun reset() {
         cardCache.clear(); xpCache.clear(); doneCache.clear()
         prefs.edit().clear().apply()
+        themeState = 0
         changed()
         persist { db -> db.execSQL("DELETE FROM cards"); db.execSQL("DELETE FROM xp"); db.execSQL("DELETE FROM done") }
     }

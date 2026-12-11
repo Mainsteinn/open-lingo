@@ -260,15 +260,15 @@ fun QuizRunner(
         onAnswer(item, ok)
     }
 
-    Column(Modifier.fillMaxSize()) {
-        LinearProgressIndicator(
+    val fold = LocalFold.current
+    val header: @Composable ColumnScope.() -> Unit = {
+    LinearProgressIndicator(
             progress = { index / items.size.toFloat() },
             modifier = Modifier.fillMaxWidth().height(8.dp).clip(CircleShape), drawStopIndicator = {}
         )
         Spacer(Modifier.height(4.dp))
         Text("${index + 1} / ${items.size}", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()).padding(top = 12.dp, bottom = 12.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            val prompt = when (item) { is QuizItem.Choice -> item.prompt; is QuizItem.Typing -> item.prompt; is QuizItem.Order -> item.prompt }
+    val prompt = when (item) { is QuizItem.Choice -> item.prompt; is QuizItem.Typing -> item.prompt; is QuizItem.Order -> item.prompt }
             val hint = when (item) { is QuizItem.Choice -> item.hint; is QuizItem.Typing -> item.hint; is QuizItem.Order -> item.hint }
             if (hint != null) Text(hint, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
             if (speakText != null) {
@@ -280,8 +280,9 @@ fun QuizRunner(
             } else {
                 Text(prompt, style = MaterialTheme.typography.headlineSmall)
             }
-            Spacer(Modifier.height(6.dp))
-            when (item) {
+    }
+    val controls: @Composable ColumnScope.() -> Unit = {
+    when (item) {
                 is QuizItem.Choice -> shuffled.forEach { opt ->
                     OptionButton(opt, when {
                         picked == null -> OptState.Idle
@@ -319,8 +320,11 @@ fun QuizRunner(
                     if (picked == null) Button(onClick = { submit(typed) }, enabled = typed.isNotBlank(), modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Kontrol et") }
                 }
             }
-        }
-        AnimatedVisibility(picked != null) {
+    }
+    val feedbackPanel: @Composable ColumnScope.() -> Unit = {
+    if (picked != null) {
+            // Plain if (no exit animation): an animated exit kept rendering the panel with the next question's answer.
+    
             val ok = picked?.let { isCorrect(item, it) } ?: false
             Column(
                 Modifier.fillMaxWidth().padding(bottom = 16.dp).clip(RoundedCornerShape(20.dp))
@@ -336,6 +340,26 @@ fun QuizRunner(
                     colors = ButtonDefaults.buttonColors(containerColor = if (ok) Good else Bad)
                 ) { Text(if (index + 1 >= items.size) "Bitir" else "Devam") }
             }
+        }
+    }
+    when {
+        // Foldable half-open like a laptop: question on the upper half, answers on the lower half.
+        fold.tabletop -> Column(Modifier.fillMaxSize()) {
+            Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(10.dp), content = header)
+            Spacer(Modifier.height(fold.hingeDp))
+            Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(10.dp)) { controls(); feedbackPanel() }
+        }
+        // Half-open like a book (or a separating vertical hinge): question left, answers right.
+        fold.book -> Row(Modifier.fillMaxSize()) {
+            Column(Modifier.weight(1f).fillMaxHeight().verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(10.dp), content = header)
+            Spacer(Modifier.width(fold.hingeDp + 16.dp))
+            Column(Modifier.weight(1f).fillMaxHeight().verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(10.dp)) { controls(); feedbackPanel() }
+        }
+        else -> Column(Modifier.fillMaxSize()) {
+            Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()).padding(bottom = 12.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                header(); Spacer(Modifier.height(6.dp)); controls()
+            }
+            feedbackPanel()
         }
     }
 }

@@ -7,6 +7,7 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavType
@@ -34,7 +35,6 @@ private val TABS = listOf(
 fun App(store: Store, speech: Speech) {
     val ctx = LocalContext.current
     val content by produceState<Content?>(null) { value = withContext(Dispatchers.IO) { store.warmUp(); Content.load(ctx) } }
-    @Suppress("UNUSED_VARIABLE") val t = store.tick
     LingoTheme(store.theme) {
         val c = content
         if (c == null) {
@@ -45,14 +45,16 @@ fun App(store: Store, speech: Speech) {
         }
         val nav = rememberNavController()
         val env = remember(c, nav) { Env(c, store, speech, nav) }
-        CompositionLocalProvider(LocalEnv provides env) {
+        val fold = rememberFoldState()
+        val wide = LocalConfiguration.current.screenWidthDp >= 600
+        CompositionLocalProvider(LocalEnv provides env, LocalFold provides fold) {
             val entry by nav.currentBackStackEntryAsState()
             val current = entry?.destination?.route
             Scaffold(
                 containerColor = MaterialTheme.colorScheme.background,
                 contentWindowInsets = WindowInsets(0),
                 bottomBar = {
-                    if (TABS.any { it.route == current }) {
+                    if (!wide && TABS.any { it.route == current }) {
                         NavigationBar(containerColor = MaterialTheme.colorScheme.surface) {
                             TABS.forEach { tab ->
                                 NavigationBarItem(
@@ -76,7 +78,25 @@ fun App(store: Store, speech: Speech) {
                     }
                 }
             ) { pad ->
-                NavHost(nav, startDestination = if (store.onboarded) "home" else "welcome", modifier = Modifier.padding(pad)) {
+              // Tablets and unfolded foldables get a side rail instead of a bottom bar.
+              Row(Modifier.padding(pad)) {
+                if (wide && TABS.any { it.route == current }) {
+                    NavigationRail(Modifier.fillMaxHeight().systemBarsPadding(), containerColor = MaterialTheme.colorScheme.surface) {
+                        Spacer(Modifier.weight(1f))
+                        TABS.forEach { tab ->
+                            NavigationRailItem(
+                                selected = current == tab.route,
+                                onClick = {
+                                    nav.navigate(tab.route) { popUpTo("home") { saveState = true }; launchSingleTop = true; restoreState = true }
+                                },
+                                icon = { Icon(tab.icon, null) },
+                                label = { Text(tab.label) }
+                            )
+                        }
+                        Spacer(Modifier.weight(1f))
+                    }
+                }
+                NavHost(nav, startDestination = if (store.onboarded) "home" else "welcome", modifier = Modifier.weight(1f)) {
                     composable("welcome") { WelcomeScreen() }
                     composable("home") { HomeScreen() }
                     composable("learn") { LearnScreen() }
@@ -108,6 +128,7 @@ fun App(store: Store, speech: Speech) {
                     composable("mistakes") { MistakesScreen() }
                     composable("levelquiz/{lvl}") { LevelExamScreen(it.arguments?.getString("lvl") ?: "A1") }
                 }
+              }
             }
         }
     }

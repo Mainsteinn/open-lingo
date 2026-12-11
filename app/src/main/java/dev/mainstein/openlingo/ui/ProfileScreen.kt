@@ -167,7 +167,7 @@ fun ProfileScreen() {
         onDismissRequest = { confirmReset = false },
         title = { Text("İlerleme sıfırlansın mı?") },
         text = { Text("Kelime destesi, XP, seri ve tamamlanan dersler silinir. Bu işlem geri alınamaz.") },
-        confirmButton = { TextButton(onClick = { s.reset(); confirmReset = false; env.nav.navigate("welcome") { popUpTo(0) } }) { Text("Sıfırla", color = Bad) } },
+        confirmButton = { TextButton(onClick = { s.reset(); Reminder.schedule(ctx); remindOn = false; confirmReset = false; env.nav.navigate("welcome") { popUpTo(0) } }) { Text("Sıfırla", color = Bad) } },
         dismissButton = { TextButton(onClick = { confirmReset = false }) { Text("Vazgeç") } }
     )
 }

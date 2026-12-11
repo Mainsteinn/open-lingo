@@ -1,6 +1,6 @@
 package dev.mainstein.openlingo.ui
 
-import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.rememberScrollState
@@ -93,7 +93,11 @@ fun FlashcardScreen(level: String, index: Int) {
         }
         val w = words[i]
         LaunchedEffect(i) { if (env.store.autoPlay) env.say(w.en) }
-        val rot by animateFloatAsState(if (flipped) 180f else 0f, tween(350), label = "flip")
+        // A fresh animation per card: animating back from the previous card's flipped side would
+        // briefly reveal the next word's meaning.
+        val anim = remember(i) { Animatable(0f) }
+        LaunchedEffect(i, flipped) { anim.animateTo(if (flipped) 180f else 0f, tween(350)) }
+        val rot = anim.value
         LinearProgressIndicator(progress = { i / words.size.toFloat() }, Modifier.fillMaxWidth(), drawStopIndicator = {})
         Spacer(Modifier.height(16.dp))
         Card(

@@ -199,7 +199,7 @@ fun LessonQuizScreen(id: String) {
 fun ReadingScreen(id: String) {
     val env = LocalEnv.current
     val r = env.content.reading(id) ?: return
-    var playing by remember { mutableStateOf(false) }
+    val playing = env.speech.speaking
     var showTr by rememberSaveable { mutableStateOf(false) }
     DisposableEffect(Unit) { onDispose { env.speech.stop() } }
     val glossary = remember(id) {
@@ -213,7 +213,6 @@ fun ReadingScreen(id: String) {
     Screen(r.title, subtitle = "${r.level} · ${r.titleTr}", actions = {
         IconButton(onClick = {
             if (playing) env.speech.stop() else r.paragraphs.forEachIndexed { i, p -> env.say(p, queue = i > 0) }
-            playing = !playing
         }) { Icon(if (playing) Icons.Rounded.Stop else Icons.Rounded.PlayArrow, "Sesli oku") }
     }) {
         item {
