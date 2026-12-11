@@ -1,6 +1,9 @@
 <p align="center"><img src="docs/banner.svg" alt="Open Lingo" width="100%"></p>
 
 <p align="center">
+  <a href="https://github.com/Mainsteinn/open-lingo/releases/latest"><img alt="Sürüm" src="https://img.shields.io/github/v/release/Mainsteinn/open-lingo?label=s%C3%BCr%C3%BCm&color=3949D6"></a>
+  <a href="https://github.com/Mainsteinn/open-lingo/actions/workflows/android.yml"><img alt="Derleme" src="https://img.shields.io/github/actions/workflow/status/Mainsteinn/open-lingo/android.yml?branch=main&label=derleme"></a>
+  <a href="LICENSE"><img alt="Lisans: MIT" src="https://img.shields.io/badge/lisans-MIT-FF8A3D"></a>
   <img alt="Android 8+" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white">
   <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-2.5-7F52FF?logo=kotlin&logoColor=white">
   <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white">
@@ -84,6 +87,10 @@ Kotlin 2.5 · Jetpack Compose (Material 3) · AGP 9.5 · minSdk 26 · targetSdk 
 **Sürüm çıkarmak:** `version.txt` içindeki numarayı artırıp `main`'e göndermek yeterli; GitHub Actions imzalı APK'yı derleyip Release açar.
 
 ---
-Başlık yazı tipi: [Space Grotesk](https://github.com/floriankarsten/space-grotesk) (SIL Open Font License 1.1), APK içinde gömülüdür.
+## Katkı ve lisans
+
+Hata bildirimi ve önerilere açığız: [issue aç](https://github.com/Mainsteinn/open-lingo/issues). Güvenlik açıkları için [SECURITY.md](.github/SECURITY.md).
+
+Kod [MIT lisansı](LICENSE) ile dağıtılır. Başlık yazı tipi: [Space Grotesk](https://github.com/floriankarsten/space-grotesk) (SIL Open Font License 1.1), APK içinde gömülüdür.
 
 <p align="center">Mainstein</p>
