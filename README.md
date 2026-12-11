@@ -82,4 +82,6 @@ Kotlin 2.5 · Jetpack Compose (Material 3) · AGP 9.5 · minSdk 26 · targetSdk 
 **Sürüm çıkarmak:** `version.txt` içindeki numarayı artırıp `main`'e göndermek yeterli; GitHub Actions imzalı APK'yı derleyip Release açar.
 
 ---
+Başlık yazı tipi: [Space Grotesk](https://github.com/floriankarsten/space-grotesk) (SIL Open Font License 1.1), APK içinde gömülüdür.
+
 <p align="center">Mainstein</p>
