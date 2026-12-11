@@ -1,5 +1,6 @@
 package dev.mainstein.openlingo.data
 
+import androidx.compose.runtime.Immutable
 import android.content.Context
 
 val LEVELS = listOf("A1", "A2", "B1", "B2", "C1", "C2")
@@ -13,15 +14,19 @@ val LEVEL_INFO = mapOf(
     "C2" to "Ustalık: üslup, nüans, edebi ve resmi ifade."
 )
 
+@Immutable
 data class Word(
     val id: String, val level: String, val topic: String,
     val en: String, val tr: String, val example: String
 )
 
+@Immutable
 data class Topic(val level: String, val index: Int, val name: String, val words: List<Word>)
 
+@Immutable
 data class Question(val prompt: String, val answer: String, val options: List<String>)
 
+@Immutable
 sealed class Block {
     data class Para(val text: String) : Block()
     data class Bullet(val text: String) : Block()
@@ -29,20 +34,25 @@ sealed class Block {
     data class Heading(val text: String) : Block()
 }
 
+@Immutable
 data class Lesson(
     val id: String, val level: String, val titleEn: String, val titleTr: String,
     val blocks: List<Block>, val questions: List<Question>
 )
 
+@Immutable
 data class Reading(
     val id: String, val level: String, val title: String, val titleTr: String,
     val paragraphs: List<String>, val questions: List<Question>
 )
 
+@Immutable
 data class Phrase(val category: String, val en: String, val tr: String)
 
+@Immutable
 data class Verb(val base: String, val past: String, val participle: String, val tr: String)
 
+@Immutable
 data class PlacementItem(val level: String, val q: Question)
 
 class Content(

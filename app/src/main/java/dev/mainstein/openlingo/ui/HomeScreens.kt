@@ -9,6 +9,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.MenuBook
+import androidx.compose.material.icons.automirrored.rounded.VolumeUp
 import androidx.compose.material.icons.rounded.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -25,6 +26,8 @@ import androidx.compose.ui.unit.sp
 import dev.mainstein.openlingo.data.LEVELS
 import dev.mainstein.openlingo.data.LEVEL_INFO
 import java.time.LocalDate
+import java.time.format.DateTimeFormatter
+import java.util.Locale
 
 @Composable
 fun WelcomeScreen() {
@@ -82,69 +85,115 @@ fun HomeScreen() {
         if (words.isEmpty()) null else words[(LocalDate.now().toEpochDay() % words.size).toInt()]
     }
 
-    Screen("Bugün", back = false, actions = {
-        Row(Modifier.padding(end = 12.dp), verticalAlignment = Alignment.CenterVertically) {
-            Icon(Icons.Rounded.LocalFireDepartment, null, tint = if (streak > 0) Accent else MaterialTheme.colorScheme.outline)
-            Text("$streak", fontWeight = FontWeight.Bold)
-            Spacer(Modifier.width(10.dp))
-            LevelBadge(level, 32)
-        }
+    val week = remember(tick) {
+        val xp = s.xpByDay(); val now = LocalDate.now()
+        (6 downTo 0).map { xp[now.minusDays(it.toLong()).toString()] ?: 0 }
+    }
+    val lesson = remember(tick, level) { env.content.lessons[level].orEmpty().firstOrNull { it.id !in done } }
+    val topic = remember(tick, level) { env.content.topics[level].orEmpty().firstOrNull { t -> t.words.any { it.id !in known } } }
+    val levelProgress = remember(tick, level) {
+        val w = env.content.words(level); val l = env.content.lessons[level].orEmpty()
+        val total = w.size + l.size
+        if (total == 0) 0f else (w.count { it.id in known } + l.count { it.id in done }) / total.toFloat()
+    }
+    val dateLabel = remember { LocalDate.now().format(DateTimeFormatter.ofPattern("EEEE · d MMMM", Locale.forLanguageTag("tr"))) }
+    val goalPct = (today.toFloat() / s.dailyGoal).coerceIn(0f, 1f)
+
+    Screen("Bugün", subtitle = dateLabel, back = false, actions = {
+        Box(Modifier.padding(end = 12.dp)) { LevelBadge(level, 34) }
     }) {
+        // Hero: the next step, one tap away.
         item {
-            Panel(color = MaterialTheme.colorScheme.primary) {
+            val (kicker, title, meta, route) = when {
+                topic != null -> listOf("SIRADAKİ KELİMELER · $level", topic.name,
+                    "${topic.words.count { it.id in known }}/${topic.words.size} öğrenildi", "topic/$level/${topic.index}")
+                lesson != null -> listOf("SIRADAKİ DERS · $level", lesson.titleTr.ifEmpty { lesson.titleEn }, lesson.titleEn, "lesson/${lesson.id}")
+                else -> listOf("SEVİYE SINAVI · $level", "$level seviyesini bitirdin", "Sınava gir, bir üst seviyeye geç", "levelquiz/$level")
+            }
+            Bento(color = MaterialTheme.colorScheme.primary, onClick = { env.go(route) }) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Box(contentAlignment = Alignment.Center) {
-                        CircularProgressIndicator(
-                            progress = { (today.toFloat() / s.dailyGoal).coerceIn(0f, 1f) },
-                            modifier = Modifier.size(76.dp), strokeWidth = 8.dp,
-                            color = Accent, trackColor = Color.White.copy(alpha = 0.25f)
-                        )
-                        Text("${(today * 100 / s.dailyGoal).coerceAtMost(100)}%", color = Color.White, fontWeight = FontWeight.Bold)
+                    Column(Modifier.weight(1f)) {
+                        Text(kicker, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onPrimary.copy(alpha = 0.8f))
+                        Spacer(Modifier.height(4.dp))
+                        Text(title, style = MaterialTheme.typography.headlineSmall, color = MaterialTheme.colorScheme.onPrimary, maxLines = 2)
+                        Spacer(Modifier.height(2.dp))
+                        Text(meta, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onPrimary.copy(alpha = 0.85f), maxLines = 1)
                     }
-                    Spacer(Modifier.width(18.dp))
-                    Column {
-                        Text("Günlük hedef", color = Color.White.copy(alpha = 0.8f))
-                        Text("$today / ${s.dailyGoal} XP", color = Color.White, style = MaterialTheme.typography.headlineSmall)
-                        Text(
-                            if (today >= s.dailyGoal) "Hedef tamam, serin devam ediyor!" else if (streak > 0) "$streak günlük serini koru" else "Bugün ilk adımı at",
-                            color = Color.White.copy(alpha = 0.85f), style = MaterialTheme.typography.bodySmall
-                        )
+                    Spacer(Modifier.width(12.dp))
+                    Box(Modifier.size(52.dp).clip(CircleShape).background(MaterialTheme.colorScheme.onPrimary), contentAlignment = Alignment.Center) {
+                        Icon(Icons.Rounded.PlayArrow, "Başla", tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(28.dp))
                     }
                 }
             }
         }
-        item {
-            RowItem(
-                "Tekrar zamanı", if (due > 0) "$due kart seni bekliyor" else "Bekleyen kart yok, harika!",
-                icon = Icons.Rounded.Style,
-                trailing = { if (due > 0) FilledTonalButton(onClick = { env.go("reviewsession") }) { Text("Başla") } }
-            ) { env.go(if (due > 0) "reviewsession" else "review") }
+        if (topic != null && lesson != null) item {
+            RowItem("Gramer: ${lesson.titleTr.ifEmpty { lesson.titleEn }}", "$level · ${lesson.titleEn}", icon = Icons.AutoMirrored.Rounded.MenuBook) { env.go("lesson/${lesson.id}") }
         }
         item {
-            val lesson = env.content.lessons[level].orEmpty().firstOrNull { it.id !in done }
-            val topic = env.content.topics[level].orEmpty().firstOrNull { t -> t.words.any { it.id !in known } }
-            SectionTitle("Kaldığın yerden devam et")
-            Spacer(Modifier.height(8.dp))
-            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                if (topic != null) RowItem(
-                    "Kelimeler: ${topic.name}", "$level · ${topic.words.count { it.id in known }}/${topic.words.size} öğrenildi",
-                    icon = Icons.Rounded.Translate,
-                    progress = topic.words.count { it.id in known } / topic.words.size.toFloat()
-                ) { env.go("topic/$level/${topic.index}") }
-                if (lesson != null) RowItem("Gramer: ${lesson.titleTr.ifEmpty { lesson.titleEn }}", "$level · ${lesson.titleEn}", icon = Icons.AutoMirrored.Rounded.MenuBook) { env.go("lesson/${lesson.id}") }
-                if (topic == null && lesson == null) RowItem("$level seviyesini bitirdin!", "Seviye sınavına gir ve bir üst seviyeye geç", icon = Icons.Rounded.EmojiEvents) { env.go("levelquiz/$level") }
+            Row(Modifier.height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                Bento(Modifier.weight(1f).fillMaxHeight()) {
+                    TileLabel("Günlük hedef")
+                    Spacer(Modifier.height(10.dp))
+                    Box(contentAlignment = Alignment.Center) {
+                        CircularProgressIndicator(
+                            progress = { goalPct }, modifier = Modifier.size(64.dp), strokeWidth = 7.dp,
+                            color = MaterialTheme.colorScheme.secondary, trackColor = MaterialTheme.colorScheme.surfaceVariant
+                        )
+                        Text("${(goalPct * 100).toInt()}%", style = MaterialTheme.typography.labelLarge)
+                    }
+                    Spacer(Modifier.height(8.dp))
+                    Text("$today / ${s.dailyGoal} XP", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+                Bento(Modifier.weight(1f).fillMaxHeight()) {
+                    TileLabel("Seri")
+                    Spacer(Modifier.height(4.dp))
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text("$streak", style = MaterialTheme.typography.displaySmall, color = MaterialTheme.colorScheme.secondary)
+                        Spacer(Modifier.width(6.dp))
+                        Icon(Icons.Rounded.LocalFireDepartment, null, tint = if (streak > 0) MaterialTheme.colorScheme.secondary else MaterialTheme.colorScheme.outline)
+                    }
+                    Text(if (streak > 0) "gün üst üste" else "bugün başla", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Spacer(Modifier.weight(1f))
+                    Spacer(Modifier.height(8.dp))
+                    WeekBars(week, Modifier.fillMaxWidth().height(36.dp))
+                }
+            }
+        }
+        item {
+            Row(Modifier.height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                Bento(Modifier.weight(1f).fillMaxHeight(), onClick = { env.go(if (due > 0) "reviewsession" else "review") }) {
+                    TileLabel("Tekrar")
+                    Spacer(Modifier.height(4.dp))
+                    Text("$due", style = MaterialTheme.typography.displaySmall)
+                    Text(if (due > 0) "Başla →" else "Bekleyen yok", style = MaterialTheme.typography.labelLarge,
+                        color = if (due > 0) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+                Bento(Modifier.weight(1f).fillMaxHeight(), onClick = { env.go("level/$level") }) {
+                    TileLabel("Seviye")
+                    Spacer(Modifier.height(4.dp))
+                    Text(level, style = MaterialTheme.typography.displaySmall, color = MaterialTheme.colorScheme.primary)
+                    Spacer(Modifier.height(8.dp))
+                    LinearProgressIndicator(
+                        progress = { levelProgress }, modifier = Modifier.fillMaxWidth().height(6.dp).clip(CircleShape),
+                        color = MaterialTheme.colorScheme.primary, trackColor = MaterialTheme.colorScheme.surfaceVariant, drawStopIndicator = {}
+                    )
+                    Spacer(Modifier.height(4.dp))
+                    Text("%${(levelProgress * 100).toInt()} tamamlandı", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
             }
         }
         if (wotd != null) item {
-            SectionTitle("Günün kelimesi")
-            Spacer(Modifier.height(8.dp))
-            Panel {
+            Bento {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Column(Modifier.weight(1f)) {
+                        TileLabel("Günün kelimesi")
+                        Spacer(Modifier.height(4.dp))
                         Text(wotd.en, style = MaterialTheme.typography.headlineSmall)
-                        Text(wotd.tr, color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.titleMedium)
+                        Text(wotd.tr, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
-                    SpeakButton(wotd.en)
+                    FilledTonalIconButton(onClick = { env.say(wotd.en) }, modifier = Modifier.size(48.dp), shape = RoundedCornerShape(14.dp)) {
+                        Icon(Icons.AutoMirrored.Rounded.VolumeUp, "Dinle")
+                    }
                 }
                 if (wotd.example.isNotEmpty()) {
                     Spacer(Modifier.height(6.dp))
@@ -162,7 +211,7 @@ fun HomeScreen() {
                 Triple("Dinleme", Icons.Rounded.Headphones, "listen/$level"),
                 Triple("Cümle kurma", Icons.Rounded.Extension, "order/$level"),
                 Triple("Düzensiz fiiller", Icons.Rounded.TableChart, "irregular"),
-                Triple("Seviye testi", Icons.Rounded.Quiz, "placement")
+                Triple("Zor kelimeler", Icons.Rounded.Psychology, "mistakes")
             )
             Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 tiles.chunked(2).forEach { row ->
@@ -176,11 +225,33 @@ fun HomeScreen() {
 }
 
 @Composable
+private fun TileLabel(text: String) =
+    Text(text, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+
+/** Seven-day XP bars; today is highlighted with the accent colour. */
+@Composable
+private fun WeekBars(values: List<Int>, modifier: Modifier) {
+    val max = (values.maxOrNull() ?: 0).coerceAtLeast(1)
+    val base = MaterialTheme.colorScheme.surfaceVariant
+    val hi = MaterialTheme.colorScheme.secondary
+    Row(modifier, horizontalArrangement = Arrangement.spacedBy(4.dp), verticalAlignment = Alignment.Bottom) {
+        values.forEachIndexed { i, v ->
+            Box(
+                Modifier.weight(1f).fillMaxHeight((v / max.toFloat()).coerceAtLeast(0.12f))
+                    .clip(RoundedCornerShape(4.dp)).background(if (i == values.lastIndex) hi else base)
+            )
+        }
+    }
+}
+
+@Composable
 private fun QuickTile(label: String, icon: ImageVector, modifier: Modifier, onClick: () -> Unit) {
-    Panel(modifier, onClick = onClick) {
-        Icon(icon, null, tint = MaterialTheme.colorScheme.primary)
+    Bento(modifier, onClick = onClick) {
+        Box(Modifier.size(40.dp).clip(RoundedCornerShape(12.dp)).background(MaterialTheme.colorScheme.primaryContainer), contentAlignment = Alignment.Center) {
+            Icon(icon, null, tint = MaterialTheme.colorScheme.primary)
+        }
         Spacer(Modifier.height(10.dp))
-        Text(label, style = MaterialTheme.typography.titleMedium)
+        Text(label, style = MaterialTheme.typography.titleMedium, maxLines = 1)
     }
 }
 
@@ -237,7 +308,7 @@ fun LevelScreen(level: String) {
             0 -> {
                 val topics = env.content.topics[level].orEmpty()
                 if (topics.isEmpty()) item { EmptyNote("Bu seviyede kelime yok.") }
-                items(topics) { t ->
+                items(topics, key = { it.index }) { t ->
                     val k = t.words.count { it.id in known }
                     RowItem(t.name, "${t.words.size} kelime · $k öğrenildi", icon = Icons.Rounded.Translate,
                         progress = k / t.words.size.toFloat(),
@@ -259,7 +330,7 @@ fun LevelScreen(level: String) {
             2 -> {
                 val rs = env.content.readings[level].orEmpty()
                 if (rs.isEmpty()) item { EmptyNote("Bu seviyede okuma yok.") }
-                items(rs) { r ->
+                items(rs, key = { it.id }) { r ->
                     RowItem(r.title, r.titleTr + " · ${r.paragraphs.joinToString(" ").split(" ").size} kelime", icon = Icons.Rounded.AutoStories,
                         trailing = { if (r.id in done) Icon(Icons.Rounded.CheckCircle, null, tint = Good) }
                     ) { env.go("reading/${r.id}") }

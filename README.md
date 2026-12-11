@@ -1,6 +1,9 @@
 <p align="center"><img src="docs/banner.svg" alt="Open Lingo" width="100%"></p>
 
 <p align="center">
+  <a href="https://github.com/Mainsteinn/open-lingo/releases/latest"><img alt="Sürüm" src="https://img.shields.io/github/v/release/Mainsteinn/open-lingo?label=s%C3%BCr%C3%BCm&color=3949D6"></a>
+  <a href="https://github.com/Mainsteinn/open-lingo/actions/workflows/android.yml"><img alt="Derleme" src="https://img.shields.io/github/actions/workflow/status/Mainsteinn/open-lingo/android.yml?branch=main&label=derleme"></a>
+  <a href="LICENSE"><img alt="Lisans: MIT" src="https://img.shields.io/badge/lisans-MIT-FF8A3D"></a>
   <img alt="Android 8+" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white">
   <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-2.5-7F52FF?logo=kotlin&logoColor=white">
   <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white">
@@ -49,6 +52,8 @@ Kelime, gramer, okuma, dinleme ve konuşma kalıpları tek uygulamada; her şey 
 - **İnternet izni yok.** Uygulama ağa hiç bağlanamaz; tüm içerik APK'nın içindedir.
 - Hesap, reklam, analitik ya da takip kodu yoktur. İlerleme yalnızca cihazda (SQLite) tutulur.
 - Sürümler R8 ile küçültülür, kayıt (log) çağrıları silinir, APK imzalıdır (sertifika: `CN=Mainstein`).
+- İmza sertifikası SHA-256 parmak izi: `9F:75:84:0E:6E:63:41:FD:35:35:08:76:EA:9D:FB:4E:7B:BE:FF:38:79:17:CE:09:E5:81:49:92:05:CF:9E:7A`. CI her sürümde bunu doğrular; her Release'te APK'nın SHA-256 özeti (`.sha256` dosyası ve sürüm notu) bulunur.
+- CI'daki tüm GitHub Actions adımları commit SHA'sına sabitlenmiştir; Dependabot yalnızca yama (patch) güncellemelerini otomatik birleştirir.
 - Bağımlılıklar Dependabot ile haftalık güncellenir.
 
 ## Kurulum
@@ -82,4 +87,10 @@ Kotlin 2.5 · Jetpack Compose (Material 3) · AGP 9.5 · minSdk 26 · targetSdk 
 **Sürüm çıkarmak:** `version.txt` içindeki numarayı artırıp `main`'e göndermek yeterli; GitHub Actions imzalı APK'yı derleyip Release açar.
 
 ---
+## Katkı ve lisans
+
+Hata bildirimi ve önerilere açığız: [issue aç](https://github.com/Mainsteinn/open-lingo/issues). Güvenlik açıkları için [SECURITY.md](.github/SECURITY.md).
+
+Kod [MIT lisansı](LICENSE) ile dağıtılır. Başlık yazı tipi: [Space Grotesk](https://github.com/floriankarsten/space-grotesk) (SIL Open Font License 1.1), APK içinde gömülüdür.
+
 <p align="center">Mainstein</p>
