@@ -139,3 +139,30 @@ Hikayelerde past simple (ana olaylar), past continuous (arka plan) ve past perfe
 ? She was taken to ___ hospital after the accident. | - | the a | a the | an
 ? ___ honesty is the best policy. | - | The | A | An
 ? We climbed ___ Mount Erciyes. | - | the | a | an
+
+## b2-formal-writing | Formal emails and letters | Resmi e-posta ve mektup
+Resmi yazıda kısaltma (I'm, don't) ve günlük ifadeler kullanılmaz.
+- Açılış: Dear Mr Smith, (isim biliniyorsa) / Dear Sir or Madam, (bilinmiyorsa)
+- Amaç: I am writing to enquire about / to apply for / to complain about...
+- Rica: I would be grateful if you could...
+- Kapanış: I look forward to hearing from you. Yours sincerely, (isim biliniyorsa) / Yours faithfully, (bilinmiyorsa)
+> I am writing to apply for the position of sales assistant. = Satış asistanı pozisyonuna başvurmak için yazıyorum.
+> I would be grateful if you could send me further details. = Daha fazla ayrıntı gönderebilirseniz minnettar olurum.
+? You start with "Dear Sir or Madam". You end with ___. | Yours faithfully, | Yours sincerely, | Love, | Cheers,
+? I am writing to ___ about the delay. | complain | complaining | complained | be complain
+? I would be grateful if you ___ reply soon. | could | can | will | would to
+? Which is the most formal? | I would appreciate a prompt reply. | Write back fast. | Get back to me ASAP. | Answer me soon, OK?
+
+## b2-turkish-mistakes | Common mistakes of Turkish speakers (3) | Türklerin sık yaptığı hatalar (3)
+- "If I would know" yanlış → If I knew...
+- "I wish I can" yanlış → I wish I could...
+- "Since three years" yanlış → for three years
+- "It depends of" yanlış → It depends on...
+- "Discuss about" yanlış → discuss something (about yok)
+- "Married with" yanlış → married to
+- "Make a mistake" doğru, "do a mistake" yanlış.
+? We need to ___ the problem. | discuss | discuss about | discuss on | discussing about
+? She is married ___ a doctor. | to | with | by | at
+? It depends ___ the weather. | on | of | from | to
+? If I ___ his address, I would visit him. | knew | would know | know | had know
+? I've been waiting ___ two hours. | for | since | during | from

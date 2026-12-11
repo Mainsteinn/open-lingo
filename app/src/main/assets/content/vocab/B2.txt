@@ -131,3 +131,14 @@ hardly | neredeyse hiç | I could hardly hear him.
 obviously | açıkça | Obviously, he was lying.
 recently | son zamanlarda | I've been busy recently.
 roughly | aşağı yukarı | It costs roughly a hundred euros.
+# İlham veren insanlar ve değerler
+inspire | ilham vermek | Her story inspired millions of people.
+achievement | başarı | Winning the prize was a great achievement.
+overcome | üstesinden gelmek | He overcame many difficulties.
+courage | cesaret | It takes courage to speak the truth.
+dedication | adanmışlık | She showed great dedication to her work.
+role model | örnek alınan kişi | Teachers can be role models for children.
+tolerance | hoşgörü | Tolerance is essential in a diverse society.
+honesty | dürüstlük | Honesty is the best policy.
+empathy | empati | Empathy helps us understand others.
+humility | alçakgönüllülük | Despite his fame, he showed great humility.

@@ -116,3 +116,14 @@ merger | birleşme | The merger created a giant firm.
 volatile | oynak, değişken | The market is very volatile.
 lucrative | kazançlı | It's a lucrative business.
 downturn | gerileme | Sales fell during the downturn.
+# Akademik kelime listesi (AWL)
+approach | yaklaşım | We need a new approach to the problem.
+concept | kavram | The concept is difficult to explain.
+establish | kurmak, tespit etmek | The company was established in 1990.
+indicate | göstermek, işaret etmek | The results indicate a clear trend.
+principle | ilke | It's against my principles.
+require | gerektirmek | The job requires experience.
+specific | belirli, özgül | Can you give me a specific example?
+consequent | sonuç olarak ortaya çıkan | The storm and the consequent flooding.
+distribution | dağıtım, dağılım | The distribution of wealth is unequal.
+emerge | ortaya çıkmak | New problems emerged during the project.

@@ -211,3 +211,33 @@ Dil ucu dişlerin arasına konur. "think" (sert, sessiz) ile "this" (yumuşak, s
 ? Which word has a long "ee" sound? | sheep | ship | sit | live
 ? In "listen", which letter is silent? | t | s | l | n
 ? Which word starts with a "th" sound? | three | tree | free | see
+
+## a1-time-dates | Telling the time, dates and numbers | Saat, tarih ve sayılar
+### Saat
+> It's three o'clock. = Saat üç.
+> It's half past six. = Saat altı buçuk.
+> It's quarter past nine. = Dokuzu çeyrek geçiyor.
+> It's quarter to eleven. = On bire çeyrek var.
+> It's ten past two. = İkiyi on geçiyor.
+- past = geçiyor, to = var. Dijital söyleyiş de yaygındır: 7:45 → seven forty-five.
+### Tarihler
+Tarihlerde sıra sayıları kullanılır: first, second, third, fourth... twenty-first.
+> My birthday is on the fifth of May. = Doğum günüm 5 Mayıs'ta.
+> She was born in 1995 (nineteen ninety-five). = 1995'te doğdu.
+- Yıllar ikişer okunur: 1990 → nineteen ninety, 2024 → twenty twenty-four.
+? 8:30 → It's ___ eight. | half past | half to | thirty to | half
+? 4:45 → It's quarter ___ five. | to | past | before | at
+? 3 → ___ (sıra sayısı) | third | threeth | thirth | three
+? 22 → ___ (sıra sayısı) | twenty-second | twenty-two | twenty-twoth | twenty-twond
+? 1999 is read as ___. | nineteen ninety-nine | one thousand ninety-nine | nineteen nine nine | one nine nine nine
+
+## a1-spelling | The alphabet and spelling | Alfabe ve kelime heceleme
+İngilizce harflerin okunuşu Türkçeden farklıdır. İsim ve adres hecelerken çok gerekir.
+> A (ey), E (i), I (ay), O (ou), U (yu) = sesli harflerin adları
+> G (ci), J (cey), H (eyç), Y (vay), W (dabılyu), R (ar) = karıştırılan harfler
+> How do you spell your name? = Adınızı nasıl hecelersiniz?
+> Double L = iki tane L (ll)
+? The letter "I" is pronounced like ___. | "ay" | "i" | "ey" | "ı"
+? The letter "E" is pronounced like ___. | "i" | "e" | "ey" | "ay"
+? The letter "J" is pronounced like ___. | "cey" | "ci" | "jey" | "je"
+? The letter "G" is pronounced like ___. | "ci" | "ge" | "cey" | "gi"

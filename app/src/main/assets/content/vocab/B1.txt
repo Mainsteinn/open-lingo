@@ -143,3 +143,21 @@ ordinary | sıradan | It was just an ordinary day.
 strange | tuhaf | Something strange happened.
 useful | yararlı | This app is really useful.
 various | çeşitli | There are various ways to learn.
+# Yanıltıcı kelimeler (false friends)
+actually | aslında (şu an değil!) | Actually, I've never been to Paris.
+sympathetic | anlayışlı, şefkatli (sempatik değil) | She was very sympathetic when I lost my job.
+eventually | sonunda (muhtemelen değil) | He eventually found a job.
+sensible | mantıklı (hassas değil) | That's a sensible decision.
+pension | emekli maaşı (pansiyon değil) | My grandfather lives on his pension.
+camping | kamp yapma | We went camping by the lake.
+control | kontrol etmek, yönetmek (denetlemek değil) | She can't control her anger.
+prospect | olasılık, beklenti (broşür değil) | There is little prospect of success.
+# Kültür ve miras
+heritage | miras | Ephesus is part of our cultural heritage.
+tradition | gelenek | It's a tradition to drink tea after dinner.
+custom | örf, âdet | Every country has its own customs.
+ancient | antik, çok eski | We visited the ancient city of Troy.
+monument | anıt | The monument was built in 1920.
+festival | festival, bayram | The festival attracts thousands of visitors.
+belief | inanç | People have different beliefs.
+generation | nesil | Each generation has its own music.

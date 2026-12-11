@@ -168,3 +168,40 @@ Fiil + edat birleşerek yeni anlam kazanır.
 ? I ___ smoking last year. | gave up | gave in | gave out | gave off
 ? Please ___ the TV. I'm trying to sleep. | turn off | turn up | turn in | turn over
 ? I need to ___ what time the train leaves. | find out | find up | find in | find off
+
+## b1-turkish-mistakes | Common mistakes of Turkish speakers (2) | Türklerin sık yaptığı hatalar (2)
+- "I don't know what is it" yanlış → I don't know what it is. (dolaylı soruda düz sıra)
+- "Despite of" yanlış → despite / in spite of
+- "He said me" yanlış → He told me / He said (to me)
+- "I look forward to see you" yanlış → I look forward to seeing you.
+- "Informations, advices, furnitures" yanlış → information, advice, furniture (sayılamaz)
+- "I'm boring" (sıkıcıyım) ile "I'm bored" (sıkıldım) farklıdır.
+- "Explain me" yanlış → Explain to me / Explain it.
+> I'm bored. This film is boring. = Sıkıldım. Bu film sıkıcı.
+? Which is correct? | Can you give me some advice? | Can you give me some advices? | Can you give me an advices? | Can you give me many advice?
+? I look forward to ___ from you. | hearing | hear | heard | be hearing
+? The lesson was so long that I got ___. | bored | boring | bore | boredom
+? Which is correct? | I don't know where she lives. | I don't know where does she live. | I don't know where lives she. | I don't know where she does live.
+? ___ the rain, we went out. | Despite | Despite of | In spite | Although of
+
+## b1-giving-opinions | Functions: opinions, advice and suggestions | Fikir, tavsiye ve öneri bildirme
+Fikir: I think / I believe / In my view / As far as I'm concerned
+Katılma: I agree / Exactly / That's true. Katılmama: I'm not sure about that / I see what you mean, but...
+Tavsiye: You should... / If I were you, I'd... / Why don't you...?
+Öneri: How about + -ing? / What about + -ing? / Let's...
+> Why don't you take a break? = Neden biraz ara vermiyorsun?
+> How about going to the beach? = Sahile gitmeye ne dersin?
+? How about ___ a film tonight? | watching | watch | to watch | watched
+? Why don't you ___ a doctor? | see | seeing | to see | saw
+? ___ I were you, I'd apologise. | If | When | As | Unless
+? I see what you mean, ___ I don't agree. | but | so | and | because
+
+## b1-email | Writing an informal email | Samimi e-posta yazmak
+Açılış: Hi Sam, / Dear Sam,  Giriş: Thanks for your email. / It was great to hear from you.
+Konuya geçiş: I'm writing to tell you... / Guess what!
+Kapanış: Write back soon. / Can't wait to see you. / Take care, / Best wishes,
+> Thanks for your email. It was great to hear from you. = E-postan için teşekkürler, haber almak harikaydı.
+> I'm writing to tell you about my new job. = Sana yeni işimden bahsetmek için yazıyorum.
+? Which is a good opening for an informal email? | Hi Emma, | Dear Sir or Madam, | To whom it may concern, | Respected Emma,
+? Which is a good ending for an informal email? | Take care, | Yours faithfully, | Respectfully yours, | Regards from the company,
+? "___ from you soon." | Hope to hear | Hope hearing | Hoping hear | Hope to hearing
