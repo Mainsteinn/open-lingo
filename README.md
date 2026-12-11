@@ -1,34 +1,38 @@
 <p align="center"><img src="docs/banner.svg" alt="Open Lingo" width="100%"></p>
 
 <p align="center">
-  <img alt="Android 8+" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white">
-  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-2.5-7F52FF?logo=kotlin&logoColor=white">
-  <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white">
-  <img alt="Offline" src="https://img.shields.io/badge/internet-gerekmez-1FA971">
-  <img alt="No tracking" src="https://img.shields.io/badge/reklam%20%26%20takip-yok-E0457B">
+  <b>Türkçe konuşanlar için tamamen çevrimdışı, reklamsız İngilizce öğrenme uygulaması.</b><br>
+  Kelime, gramer, okuma, dinleme ve konuşma kalıpları tek uygulamada; her şey telefonunda kalır.
 </p>
-
-<p align="center"><b>Türkçe konuşanlar için tamamen çevrimdışı, reklamsız İngilizce öğrenme uygulaması.</b><br>
-Kelime, gramer, okuma, dinleme ve konuşma kalıpları tek uygulamada; her şey telefonunda kalır.</p>
-
-<p align="center"><a href="../../releases/latest"><b>⬇ Son APK'yı indir</b></a></p>
-
----
-
-## Ekran görüntüleri
 
 <p align="center">
-  <img src="docs/screenshots/phone-vocab-00.png" width="24%" alt="Bugün">
-  <img src="docs/screenshots/phone-vocab-01.png" width="24%" alt="Seviyeler">
-  <img src="docs/screenshots/phone-grammar-04.png" width="24%" alt="Gramer dersi">
-  <img src="docs/screenshots/phone-vocab-04.png" width="24%" alt="Kelime testi">
+  <a href="https://github.com/Mainsteinn/open-lingo/releases/latest"><strong>APK'yı indir</strong></a> ·
+  <a href="#neler-var">Özellikler</a> ·
+  <a href="#kurulum">Kurulum</a> ·
+  <a href="#geliştirme">Geliştirme</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Mainsteinn/open-lingo/releases/latest"><img alt="Sürüm" src="https://img.shields.io/github/v/release/Mainsteinn/open-lingo?label=s%C3%BCr%C3%BCm&color=3949D6"></a>
+  <a href="https://github.com/Mainsteinn/open-lingo/actions/workflows/android.yml"><img alt="Derleme" src="https://img.shields.io/github/actions/workflow/status/Mainsteinn/open-lingo/android.yml?branch=main&label=derleme"></a>
+  <a href="LICENSE"><img alt="Lisans: MIT" src="https://img.shields.io/badge/lisans-MIT-lightgrey"></a>
+  <img alt="Android 8 ve üzeri" src="https://img.shields.io/badge/Android-8%2B-3949D6">
+  <img alt="İnternet gerekmez" src="https://img.shields.io/badge/internet-gerekmez-3949D6">
+  <img alt="Reklam ve takip yok" src="https://img.shields.io/badge/reklam%20%26%20takip-yok-3949D6">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/vocab-00.webp" width="24%" alt="Bugün ekranı">
+  <img src="docs/screenshots/vocab-03.webp" width="24%" alt="Kelime listesi ve telaffuz">
+  <img src="docs/screenshots/vocab-04.webp" width="24%" alt="Kelime testi">
+  <img src="docs/screenshots/reading-04.webp" width="24%" alt="Okuma metni">
 </p>
 <p align="center">
-  <img src="docs/screenshots/phone-reading-04.png" width="24%" alt="Okuma">
-  <img src="docs/screenshots/phone-practice-02.png" width="24%" alt="Aralıklı tekrar">
-  <img src="docs/screenshots/phone-grammar-05.png" width="24%" alt="Koyu tema alıştırma">
+  <img src="docs/screenshots/home-dark-00.webp" width="24%" alt="Koyu tema: Bugün">
+  <img src="docs/screenshots/grammar-04.webp" width="24%" alt="Koyu tema: gramer dersi">
+  <img src="docs/screenshots/grammar-05.webp" width="24%" alt="Koyu tema: alıştırma">
+  <img src="docs/screenshots/home-dark-01.webp" width="24%" alt="Koyu tema: profil ve ilerleme">
 </p>
-<p align="center"><img src="docs/screenshots/tablet-00.png" width="60%" alt="Tablet ve katlanabilir"></p>
 
 ## Neler var?
 
@@ -47,9 +51,21 @@ Kelime, gramer, okuma, dinleme ve konuşma kalıpları tek uygulamada; her şey 
 ## Gizlilik ve güvenlik
 
 - **İnternet izni yok.** Uygulama ağa hiç bağlanamaz; tüm içerik APK'nın içindedir.
-- Hesap, reklam, analitik ya da takip kodu yoktur. İlerleme yalnızca cihazda (SQLite) tutulur.
-- Sürümler R8 ile küçültülür, kayıt (log) çağrıları silinir, APK imzalıdır (sertifika: `CN=Mainstein`).
-- Bağımlılıklar Dependabot ile haftalık güncellenir.
+- Hesap, reklam, analitik ya da takip kodu yoktur. İlerleme yalnızca cihazda tutulur.
+
+<details>
+<summary><strong>İmza ve derleme ayrıntıları</strong></summary>
+
+- Sürümler GitHub Actions'ta derlenir, R8 ile küçültülür, kayıt (log) çağrıları silinir ve `CN=Mainstein` sertifikasıyla imzalanır. İmza sertifikasının SHA-256 parmak izi:
+
+  ```
+  9F:75:84:0E:6E:63:41:FD:35:35:08:76:EA:9D:FB:4E:7B:BE:FF:38:79:17:CE:09:E5:81:49:92:05:CF:9E:7A
+  ```
+
+  CI her sürümde bunu doğrular; her Release'te APK'nın SHA-256 özeti (`.sha256` dosyası ve sürüm notu) bulunur.
+- Tüm GitHub Actions adımları commit SHA'sına sabitlenmiştir. Bağımlılıklar Dependabot ile haftalık güncellenir; yalnızca yama (patch) güncellemeleri otomatik birleşir.
+
+</details>
 
 ## Kurulum
 
@@ -61,7 +77,7 @@ Kelime, gramer, okuma, dinleme ve konuşma kalıpları tek uygulamada; her şey 
 
 ## Geliştirme
 
-Kotlin 2.5 · Jetpack Compose (Material 3) · AGP 9.5 · minSdk 26 · targetSdk 36
+Kotlin · Jetpack Compose (Material 3) · AGP 9.5 · minSdk 26 · targetSdk 36
 
 ```bash
 ./gradlew testDebugUnitTest   # içerik doğrulama + ekran görüntüsü testleri (Robolectric/Roborazzi)
@@ -81,5 +97,8 @@ Kotlin 2.5 · Jetpack Compose (Material 3) · AGP 9.5 · minSdk 26 · targetSdk 
 
 **Sürüm çıkarmak:** `version.txt` içindeki numarayı artırıp `main`'e göndermek yeterli; GitHub Actions imzalı APK'yı derleyip Release açar.
 
----
-<p align="center">Mainstein</p>
+## Katkı ve lisans
+
+Hata bildirimi ve önerilere açığız: [issue aç](https://github.com/Mainsteinn/open-lingo/issues). Güvenlik açıkları için [SECURITY.md](.github/SECURITY.md).
+
+Kod [MIT lisansı](LICENSE) ile dağıtılır, © 2026 Mainstein. Başlık yazı tipi: [Space Grotesk](https://github.com/floriankarsten/space-grotesk) (SIL Open Font License 1.1), APK içinde gömülüdür.

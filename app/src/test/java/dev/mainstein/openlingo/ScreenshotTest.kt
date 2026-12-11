@@ -8,6 +8,7 @@ import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
 import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
+import androidx.compose.ui.test.onAllNodesWithContentDescription
 import com.github.takahirom.roborazzi.captureRoboImage
 import org.junit.Rule
 import org.junit.Test
@@ -34,13 +35,18 @@ class ScreenshotTest {
         waitFor("Bugün")
     }
 
+    private fun byText(text: String) = compose.onAllNodesWithText(text, substring = true)
+    private fun byDesc(text: String) = compose.onAllNodesWithContentDescription(text)
+
     private fun waitFor(text: String) = compose.waitUntil(15_000) {
-        compose.onAllNodesWithText(text, substring = true).fetchSemanticsNodes().isNotEmpty()
+        byText(text).fetchSemanticsNodes().isNotEmpty() || byDesc(text).fetchSemanticsNodes().isNotEmpty()
     }
 
+    /** Taps a visible label, or an icon-only control (such as an unselected nav tab) by its description. */
     private fun tap(text: String) {
         waitFor(text)
-        compose.onAllNodesWithText(text, substring = true).onFirst().performClick()
+        val nodes = if (byDesc(text).fetchSemanticsNodes().isNotEmpty()) byDesc(text) else byText(text)
+        nodes.onFirst().performClick()
         compose.waitForIdle()
     }
 
@@ -59,6 +65,9 @@ class ScreenshotTest {
 
     @Test @Config(qualifiers = "w393dp-h852dp-xxhdpi")
     fun phoneVocab() = walk("phone-vocab", "Öğren", "A2 · Temel", "Alışveriş", "Test et")
+
+    @Test @Config(qualifiers = "w393dp-h852dp-night-xxhdpi")
+    fun phoneHomeDark() = walk("phone-home-dark", "Profil")
 
     @Test @Config(qualifiers = "w393dp-h852dp-night-xxhdpi")
     fun phoneGrammarDark() = walk("phone-grammar", "Öğren", "A1 · Başlangıç", "Gramer", "Olmak", "Alıştırmalara geç")
