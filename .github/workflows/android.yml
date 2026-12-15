@@ -57,7 +57,7 @@ jobs:
           ./gradlew --no-daemon testDebugUnitTest -Proborazzi.test.record=true assembleRelease
           mkdir -p out
           cp app/build/outputs/apk/release/*.apk "out/open-lingo-${OL_VERSION_NAME#v}.apk"
-      - name: Verify signature and write checksums
+      - name: Verify signature and write release notes
         env:
           EXPECTED_CERT: 9f75840e6e6341fd35350876ea9dfb4e7bbeff387917ce09e581499205cf9e7a
         run: |
@@ -69,15 +69,12 @@ jobs:
             echo "::error::Release APK is not signed with the Open Lingo key"; exit 1
           fi
           SUM=$(sha256sum "$APK" | cut -d' ' -f1)
-          echo "$SUM  $(basename "$APK")" > "$APK.sha256"
           printf '**APK SHA-256:** `%s`\n\n**İmza sertifikası SHA-256:** `%s`\n\nDoğrulama: `sha256sum %s` ve `apksigner verify --print-certs %s`\n' \
             "$SUM" "$CERT" "$(basename "$APK")" "$(basename "$APK")" > out/notes.md
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: open-lingo-apk
-          path: |
-            out/*.apk
-            out/*.sha256
+          path: out/*.apk
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:
@@ -101,8 +98,6 @@ jobs:
           tag_name: v${{ steps.ver.outputs.name }}
           target_commitish: ${{ github.sha }}
           name: Open Lingo ${{ steps.ver.outputs.name }}
-          files: |
-            out/*.apk
-            out/*.sha256
+          files: out/*.apk
           body_path: out/notes.md
           generate_release_notes: true
