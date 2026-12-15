@@ -53,7 +53,7 @@ fun TopicScreen(level: String, index: Int) {
                 }
             }
         }
-        items(topic.words) { w -> WordRow(w, w.id in known) }
+        items(topic.words, key = { it.id }) { w -> WordRow(w, w.id in known) }
     }
 }
 

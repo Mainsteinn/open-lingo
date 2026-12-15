@@ -139,7 +139,7 @@ fun LevelBadge(level: String, size: Int = 40) {
 
 @Composable
 fun Panel(modifier: Modifier = Modifier, onClick: (() -> Unit)? = null, color: Color = MaterialTheme.colorScheme.surface, content: @Composable ColumnScope.() -> Unit) {
-    val shape = RoundedCornerShape(20.dp)
+    val shape = RoundedCornerShape(22.dp)
     val m = modifier.fillMaxWidth()
     if (onClick != null) {
         Card(onClick = onClick, modifier = m, shape = shape, colors = CardDefaults.cardColors(containerColor = color)) {
@@ -150,6 +150,16 @@ fun Panel(modifier: Modifier = Modifier, onClick: (() -> Unit)? = null, color: C
             Column(Modifier.padding(16.dp), content = content)
         }
     }
+}
+
+/** Bento tile: a large-radius card whose content column can stretch to the row height. */
+@Composable
+fun Bento(modifier: Modifier = Modifier, color: Color = MaterialTheme.colorScheme.surface, onClick: (() -> Unit)? = null, content: @Composable ColumnScope.() -> Unit) {
+    val shape = RoundedCornerShape(24.dp)
+    val colors = CardDefaults.cardColors(containerColor = color)
+    val inner = Modifier.fillMaxWidth().fillMaxHeight().padding(16.dp)
+    if (onClick != null) Card(onClick = onClick, modifier = modifier.fillMaxWidth(), shape = shape, colors = colors) { Column(inner, content = content) }
+    else Card(modifier = modifier.fillMaxWidth(), shape = shape, colors = colors) { Column(inner, content = content) }
 }
 
 @Composable

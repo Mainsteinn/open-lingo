@@ -1,6 +1,14 @@
 package dev.mainstein.openlingo.ui
 
+import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.animateContentSize
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.semantics.Role
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.*
 import androidx.compose.material3.*
@@ -55,24 +63,10 @@ fun App(store: Store, speech: Speech) {
                 contentWindowInsets = WindowInsets(0),
                 bottomBar = {
                     if (!wide && TABS.any { it.route == current }) {
-                        NavigationBar(containerColor = MaterialTheme.colorScheme.surface) {
-                            TABS.forEach { tab ->
-                                NavigationBarItem(
-                                    selected = current == tab.route,
-                                    onClick = {
-                                        nav.navigate(tab.route) {
-                                            popUpTo("home") { saveState = true }
-                                            launchSingleTop = true; restoreState = true
-                                        }
-                                    },
-                                    icon = {
-                                        if (tab.route == "review") {
-                                            val due = remember(store.tick) { store.dueCount() }
-                                            BadgedBox(badge = { if (due > 0) Badge { Text(if (due > 99) "99+" else "$due") } }) { Icon(tab.icon, null) }
-                                        } else Icon(tab.icon, null)
-                                    },
-                                    label = { Text(tab.label) }
-                                )
+                        PillNavBar(current) { route ->
+                            nav.navigate(route) {
+                                popUpTo("home") { saveState = true }
+                                launchSingleTop = true; restoreState = true
                             }
                         }
                     }
@@ -129,6 +123,41 @@ fun App(store: Store, speech: Speech) {
                     composable("levelquiz/{lvl}") { LevelExamScreen(it.arguments?.getString("lvl") ?: "A1") }
                 }
               }
+            }
+        }
+    }
+}
+
+/** Floating capsule navigation: the selected tab expands into a filled pill with its label. */
+@Composable
+private fun PillNavBar(current: String?, onSelect: (String) -> Unit) {
+    val store = LocalEnv.current.store
+    val cs = MaterialTheme.colorScheme
+    Box(Modifier.fillMaxWidth().navigationBarsPadding().padding(start = 16.dp, end = 16.dp, bottom = 12.dp, top = 4.dp), contentAlignment = Alignment.Center) {
+        Surface(shape = CircleShape, color = cs.surface, shadowElevation = 6.dp, tonalElevation = 0.dp, modifier = Modifier.widthIn(max = 480.dp).fillMaxWidth()) {
+            Row(Modifier.padding(6.dp), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+                TABS.forEach { tab ->
+                    val selected = current == tab.route
+                    val bg by animateColorAsState(if (selected) cs.onSurface else Color.Transparent, label = "pill")
+                    val fg = if (selected) cs.surface else cs.onSurfaceVariant
+                    Row(
+                        Modifier.clip(CircleShape).background(bg)
+                            .selectable(selected = selected, role = Role.Tab, onClick = { onSelect(tab.route) })
+                            .heightIn(min = 48.dp).padding(horizontal = if (selected) 18.dp else 14.dp)
+                            .animateContentSize(),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        val icon = @Composable { Icon(tab.icon, if (selected) null else tab.label, tint = fg) }
+                        if (tab.route == "review") {
+                            val due = remember(store.tick) { store.dueCount() }
+                            BadgedBox(badge = { if (due > 0 && !selected) Badge { Text(if (due > 99) "99+" else "$due") } }) { icon() }
+                        } else icon()
+                        if (selected) {
+                            Spacer(Modifier.width(8.dp))
+                            Text(tab.label, color = fg, style = MaterialTheme.typography.labelLarge, maxLines = 1)
+                        }
+                    }
+                }
             }
         }
     }
