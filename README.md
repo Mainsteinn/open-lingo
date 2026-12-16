@@ -95,7 +95,7 @@ Kotlin · Jetpack Compose (Material 3) · AGP 9.5 · minSdk 26 · targetSdk 36
 | `irregular.txt` | `base \| past \| participle \| türkçe` |
 | `placement.txt` | `SEVİYE \| soru \| doğru \| yanlış...` |
 
-**Sürüm çıkarmak:** `version.txt` içindeki numarayı artırıp `main`'e göndermek yeterli; GitHub Actions imzalı APK'yı derleyip Release açar.
+**Sürüm çıkarmak:** `app/build.gradle.kts` içindeki `versionName` ve `versionCode` değerlerini artırıp (`versionCode` = ana×10000 + ara×100 + yama, örn. 1.0.3 → 10003) `main`'e göndermek yeterli; GitHub Actions imzalı APK'yı derleyip Release açar.
 
 ## Katkı ve lisans
 

@@ -1,0 +1,14 @@
+Open Lingo, Türkçe konuşanlar için tamamen çevrimdışı ve reklamsız bir İngilizce öğrenme uygulamasıdır. Kelime, gramer, okuma, dinleme ve konuşma kalıpları tek uygulamada; her şey telefonunda kalır.
+
+<b>Neler var?</b>
+<ul>
+<li>A1'den C2'ye CEFR seviyelerine göre kelime, gramer ve okuma dersleri</li>
+<li>Aralıklı tekrar ile kelime kartları</li>
+<li>Seviye belirleme testi</li>
+<li>Türklerin sık yaptığı hatalara özel dersler</li>
+<li>Cihazın metin okuma motoruyla Amerikan ve İngiliz telaffuzu</li>
+<li>Açık ve koyu tema, tablet ve katlanabilir telefon desteği</li>
+</ul>
+
+<b>Gizlilik</b>
+Uygulamanın internet izni yoktur; tüm içerik APK'nın içindedir. Hesap, reklam, analitik ya da takip kodu yoktur.

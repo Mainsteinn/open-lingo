@@ -1,0 +1,12 @@
+Open Lingo is a fully offline, ad-free English learning app for Turkish speakers (the interface is in Turkish). Vocabulary, grammar, reading, listening and everyday phrases in one app; everything stays on your phone.
+
+<ul>
+<li>Vocabulary, grammar and reading lessons from A1 to C2 (CEFR)</li>
+<li>Spaced-repetition flashcards</li>
+<li>Placement test</li>
+<li>Lessons on mistakes Turkish speakers often make</li>
+<li>US and UK pronunciation with the device's text-to-speech</li>
+<li>Light and dark theme, tablet and foldable support</li>
+</ul>
+
+The app has no internet permission; all content ships inside the APK. No account, ads, analytics or tracking.

@@ -16,8 +16,12 @@ android {
         applicationId = "dev.mainstein.openlingo"
         minSdk = 26
         targetSdk = 36
-        versionCode = (System.getenv("OL_VERSION_CODE") ?: "1").toInt()
-        versionName = System.getenv("OL_VERSION_NAME") ?: "0.1.0"
+        // Kept as plain literals so app stores (F-Droid) can read them.
+        // versionCode = major * 10000 + minor * 100 + patch; CI checks that the two agree.
+        versionCode = 10002
+        versionName = "1.0.2"
+        // Builds that are not releases get a suffix such as "-dev.42".
+        System.getenv("OL_VERSION_SUFFIX")?.let { versionNameSuffix = it }
     }
 
     signingConfigs {

@@ -29,9 +29,15 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          V=$(tr -d ' \n' < version.txt)
+          G=app/build.gradle.kts
+          V=$(sed -nE 's/^ *versionName = "([0-9]+\.[0-9]+\.[0-9]+)"$/\1/p' $G)
+          CODE=$(sed -nE 's/^ *versionCode = ([0-9]+)$/\1/p' $G)
+          IFS=. read -r A B C <<< "$V"
+          if [ -z "$V" ] || [ "$CODE" != "$((A * 10000 + B * 100 + C))" ]; then
+            echo "::error::$G: versionCode must be major*10000 + minor*100 + patch of versionName (now $V / $CODE)"; exit 1
+          fi
           echo "name=$V" >> "$GITHUB_OUTPUT"
-          # Publish a release when version.txt names a version that has no release yet.
+          # Publish a release when versionName names a version that has no release yet.
           if [ "${{ github.ref }}" = refs/heads/main ] && ! gh release view "v$V" -R "${{ github.repository }}" >/dev/null 2>&1; then
             echo "publish=true" >> "$GITHUB_OUTPUT"
           fi
@@ -50,7 +56,7 @@ jobs:
           OL_KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
           OL_KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
           OL_KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
-          OL_VERSION_CODE: ${{ github.run_number }}
+          OL_VERSION_SUFFIX: ${{ steps.ver.outputs.publish != 'true' && !startsWith(github.ref, 'refs/tags/v') && format('-dev.{0}', github.run_number) || '' }}
           OL_VERSION_NAME: ${{ steps.ver.outputs.publish == 'true' && steps.ver.outputs.name || format('{0}-dev.{1}', steps.ver.outputs.name, github.run_number) }}
         run: |
           chmod +x gradlew
