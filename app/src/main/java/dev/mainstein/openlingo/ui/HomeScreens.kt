@@ -1,5 +1,6 @@
 package dev.mainstein.openlingo.ui
 
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -25,6 +26,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import dev.mainstein.openlingo.data.LEVELS
 import dev.mainstein.openlingo.data.LEVEL_INFO
+import androidx.compose.ui.res.painterResource
+import dev.mainstein.openlingo.R
 import java.time.LocalDate
 import java.time.format.DateTimeFormatter
 import java.util.Locale
@@ -38,9 +41,7 @@ fun WelcomeScreen() {
                 .wrapContentWidth(Alignment.CenterHorizontally).widthIn(max = 560.dp).padding(24.dp),
             verticalArrangement = Arrangement.Center
         ) {
-            Box(Modifier.size(72.dp).clip(RoundedCornerShape(22.dp)).background(Brand), contentAlignment = Alignment.Center) {
-                Text("Ab", color = Color.White, fontSize = 30.sp, fontWeight = FontWeight.Bold)
-            }
+            Image(painterResource(R.drawable.ic_logo), contentDescription = "Open Lingo", modifier = Modifier.size(72.dp))
             Spacer(Modifier.height(24.dp))
             Text("İngilizceyi kendi hızında öğren", style = MaterialTheme.typography.headlineLarge)
             Spacer(Modifier.height(12.dp))
