@@ -1,1 +1,2 @@
-<resources><color name="bg">#F5F6FB</color><color name="brand">#3949D6</color></resources>
+<resources><color name="bg">#F5F6FB</color><color name="brand">#3949D6</color>    <color name="logo_bg">#1F3A5F</color>
+</resources>
